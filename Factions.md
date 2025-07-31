@@ -1,5 +1,5 @@
 ## Obsidia Empire
-An ultratech colonists society from Obsidia planet, organized along military lines. They lived for thousands of years in their home solar system, researching and using the rarest materials in their technologies. But having reached a peak in researchment, it was time for them to leave their homeworld and begin a galactic expansion!
+![Obsidia Empire](https://i.imgur.com/2KeaDFY.png)An ultratech colonists society from Obsidia planet, organized along military lines. They lived for thousands of years in their home solar system, researching and using the rarest materials in their technologies. But having reached a peak in researchment, it was time for them to leave their homeworld and begin a galactic expansion!
 They also reject the rest of the factions, and in order to open trade, you must first gain their trust.
 
 ## Obsidia Drifter Clans
