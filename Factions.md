@@ -2,7 +2,7 @@
 
 <table>
   <tr>
-    <td style="width:256px; vertical-align:top;">
+    <td style="width:512px; vertical-align:top;">
       <img src="https://i.imgur.com/2KeaDFY.png" alt="Obsidia Empire" width="256"/>
     </td>
     <td style="vertical-align:top;">
