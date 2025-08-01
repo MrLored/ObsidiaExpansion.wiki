@@ -31,7 +31,7 @@ The cult completely rejects any relationship, other than hostility, with other f
 ## Obsidia Mercenary Gangs
 ![Obsidia Mercenary Gangs](https://i.imgur.com/ETdztCH.png)
 
-The Obsidia Mercenary Gangs were once the elite force of the Obsidia Empire Heroes. Forsaking vengeance, they splintered into gangs, embracing the life of mercenaries far from the heart of Obsidia. Centuries later, their influence can no longer be ignored, even by the Empire that discarded them. They employ any means necessary—technological, tactical, or raw power—to serve their trusted clientele, securing their place among the galaxy’s most feared and reliable soldiers of fortune.
+The Obsidia Mercenary Gangs were once the elite force of the Obsidia Empire Heroes. Forsaking vengeance, they splintered into gangs, embracing the life of mercenaries far from the heart of Obsidia. Centuries later, their influence can no longer be ignored, even by the Empire that discarded them. They employ any means necessary-technological, tactical, or raw power-to serve their trusted clientele, securing their place among the galaxy’s most feared and reliable soldiers of fortune.
 
 ## Obsidia Empire Sins
 ![Obsidia Empire Sins](https://i.imgur.com/cmW23QF.png)
