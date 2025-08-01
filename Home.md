@@ -7,7 +7,7 @@ Explore the factions, gear, genetics, fauna, buildings, and much more that shape
 
 ## Contents
 
-### Factions
+### [Factions](Factions)
 - [Factions](Factions)
 
 ### Storytelling
