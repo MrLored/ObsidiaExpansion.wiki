@@ -1,0 +1,549 @@
+## Obsidia Colonists
+<table>
+  <tr>
+    <td>
+	  <p><b>Summary</b></p>
+	</td>
+	<td colspan="2">
+	  <p>A group of Obsidia Empire colonists - the classic Obsidia Expansion experience.</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Description</b></p>
+	</td>
+	<td colspan="2">
+	  <p>Your culony is part of the Interplanetary Expansion Program of Obsidia Empire. You have to survive and build a thriving culony with a basic support package.</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Scenario Type</b></p>
+	</td>
+	<td colspan="2">
+	  <p>Obsidia Colony</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Pawns</b></p>
+	</td>
+	<td colspan="2">
+	  <p>Start with three pawns, chosen from eight.</p>
+	  <ul>
+	    <li>Arrive in drop pods</li>
+	    <li>25% chance of having cryptosleep sickness</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Pets</b></p>
+	</td>
+	<td colspan="2">
+	  <p>-</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Techs</b></p>
+	</td>
+	<td colspan="2">
+	  <ul>
+	    <li>New Arrival Package</li>
+		<li>OE - Core</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Supplies</b></p>
+	</td>
+	<td>
+	  <p>Various resources:</p>
+	  <ul>
+	    <li>1x Obsidia Synthesis Printer</li>
+		<li>1000x Silver</li>
+	    <li>500x Steel</li>
+	    <li>500x Wood</li>
+		<li>30x Components</li>
+		<li>5x Advanced component</li>
+	    <li>25x Yellow Tionant Jelly</li>
+	    <li>15x Blue Tionant Jelly</li>
+	  </ul>
+	</td>
+	<td>
+	  <p>Various resources scattered around the map:</p>
+	  <ul>
+		<li>5x Ship Chunks</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Gear</b></p>
+	</td>
+	<td>
+	  <p>Various armor:</p>
+	  <ul>
+	    <p>-</p>
+	  </ul>
+	</td>
+	<td>
+	  <p>Various weapons:</p>
+	  <ul>
+	    <li>2x Delimiter</li>
+	    <li>1x Impaler</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Others</b></p>
+	</td>
+	<td colspan="2">
+	  <p>-</p>
+	</td>
+  </tr>
+</table>
+
+## Obsidia Agent
+<table>
+  <tr>
+    <td>
+	  <p><b>Summary</b></p>
+	</td>
+	<td colspan="2">
+	  <p>One of the Obsidia Empire agents - the advanced Obsidia Expansion experience.</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Description</b></p>
+	</td>
+	<td colspan="2">
+	  <p>You're one of the surviving agents after a shipwreck on an unknown planet. You have to survive and create a colony for further implementation your mission.</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Scenario Type</b></p>
+	</td>
+	<td colspan="2">
+	  <p>Obsidia Colony</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Pawns</b></p>
+	</td>
+	<td colspan="2">
+	  <p>Start with one pawn, chosen from five.</p>
+	  <ul>
+	    <li>Arrive in drop pods</li>
+	    <li>25% chance of having cryptosleep sickness</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Pets</b></p>
+	</td>
+	<td colspan="2">
+	  <p>-</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Techs</b></p>
+	</td>
+	<td colspan="2">
+	  <ul>
+	    <li>New Arrival Package</li>
+		<li>OE - Core</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Supplies</b></p>
+	</td>
+	<td>
+	  <p>Various resources:</p>
+	  <ul>
+	    <li>1x Obsidia Synthesis Printer</li>
+		<li>2000x Silver</li>
+	    <li>15x Yellow Tionant Jelly</li>
+	    <li>5x Blue Tionant Jelly</li>
+	  </ul>
+	</td>
+	<td>
+	  <p>Various resources scattered around the map:</p>
+	  <ul>
+		<li>9x Ship Chunks</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Gear</b></p>
+	</td>
+	<td>
+	  <p>Various armor:</p>
+	  <ul>
+	    <li>1x OMC Soldier Helmet</li>
+	    <li>1x OMC Soldier Armor</li>
+	  </ul>
+	</td>
+	<td>
+	  <p>Various weapons:</p>
+	  <ul>
+	    <li>1x Delimiter</li>
+	    <li>1x Impaler</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Others</b></p>
+	</td>
+	<td colspan="2">
+	  <p>-</p>
+	</td>
+  </tr>
+</table>
+
+## Lich Awakening
+<table>
+  <tr>
+    <td>
+	  <p><b>Summary</b></p>
+	</td>
+	<td colspan="2">
+	  <p>One crashlanded lich needing blood to survive, and one human colonist.</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Description</b></p>
+	</td>
+	<td colspan="2">
+	  <p>In the cold abyss of space, where light is a distant memory, an ancient ship drifts near an unknown planet. This forgotten relic, once a vessel of unimaginable power, has been abandoned for centuries, its halls silent, its crew long dead. But deep within its darkened core, something stirs—a presence neither alive nor dead, waiting for the right moment to awaken.</p>
+	  <p>Cosmic pirates, driven by greed and desperation, have boarded the ghostly ship, unaware of the unspeakable terror they’ve unleashed. As they breach the final chamber, ancient seals break, and you, a Lich of immense power, are pulled from your deathless slumber. The centuries of silence are shattered, and with the echo of your awakening, the corridors of the ship fill with screams. The pirates stand no chance against your wrath. All perish except one—a lowly laborer who flees in terror, escaping in a single lifeboat to the planet below.</p>
+	  <p>With your ship ruined and your vengeance incomplete, you too must descend to the surface of this unknown world. The stars whisper of dark secrets buried in the shadows, and the time has come for you to reclaim your strength and continue your ancient purpose. The galaxy will soon tremble before you once again.</p>
+	  <p>Note: Liches have unique strengths and weaknesses, which makes this a difficult scenario.</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Scenario Type</b></p>
+	</td>
+	<td colspan="2">
+	  <p>New Arrivals</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Pawns</b></p>
+	</td>
+	<td colspan="2">
+	  <p>Start with two pawns.</p>
+	  <ul>
+	    <li>One adult or child lich and one other colonist of any age</li>
+		<li>Arrive in drop pods</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Pets</b></p>
+	</td>
+	<td colspan="2">
+	  <p>-</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Techs</b></p>
+	</td>
+	<td colspan="2">
+	  <ul>
+	    <li>New Arrival Package</li>
+		<li>Deathrest</li>
+		<li>OE - Core</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Supplies</b></p>
+	</td>
+	<td>
+	  <p>Various resources:</p>
+	  <ul>
+		<li>500x Silver</li>
+		<li>200x Steel</li>
+	    <li>200x Wood</li>
+		<li>10x Component</li>
+		<li>40x Hemogen Pack</li>
+	    <li>25x Packaged Survival Meal</li>
+		<li>10x Medicine</li>
+	  </ul>
+	</td>
+	<td>
+	  <p>Various resources scattered around the map:</p>
+	  <ul>
+		<p>-</p>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Gear</b></p>
+	</td>
+	<td>
+	  <p>Various armor:</p>
+	  <ul>
+	    <p>-</p>
+	  </ul>
+	</td>
+	<td>
+	  <p>Various weapons:</p>
+	  <ul>
+	    <li>1x Masterwork Steel Gladius</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Others</b></p>
+	</td>
+	<td colspan="2">
+	  <p>-</p>
+	</td>
+  </tr>
+</table>
+
+## Archlich of the Void
+<table>
+  <tr>
+    <td>
+	  <p><b>Summary</b></p>
+	</td>
+	<td colspan="2">
+	  <p>One crashlanded archlich needing blood to survive.</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Description</b></p>
+	</td>
+	<td colspan="2">
+	  <p>In the void between galaxies, where even starlight fears to tread, an ancient relic drifts, lost to time and memory. This ship, a monument to forgotten power, has been entombed in darkness for millennia. Its halls are filled with the silence of the ages, and deep within its core, a being of unimaginable might lies dormant—a presence neither truly dead nor alive, bound by ancient rites to slumber for eternity.</p>
+	  <p>But eternity is a fragile concept. An ambitious research team, driven by the hunger for discovery, has stumbled upon this ghost ship, unaware of the terror sealed within. As they pry open the last vault, they break the bindings of time itself. You, an Archlich of unspeakable power, are torn from the Deathsleep that has held you for thousands of years. The void quakes with your awakening, and the ship's cold corridors are soon filled with the cries of those who dared disturb you. The researchers are annihilated, their souls consumed, their lives extinguished in an instant.</p>
+	  <p>Now free, you find yourself adrift in the vast emptiness between galaxies. Your ancient vessel, though intact, is but a shadow of its former glory, and the universe you once knew is unrecognizable. But you are far from powerless. The darkness of the void whispers ancient secrets, and the time has come to forge a new path through the stars. The cosmic balance shall once again be disrupted by your return.</p>
+	  <p>Note: Archliches have unique strengths and weaknesses, which makes this a extremely difficult scenario.</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Scenario Type</b></p>
+	</td>
+	<td colspan="2">
+	  <p>New Arrivals</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Pawns</b></p>
+	</td>
+	<td colspan="2">
+	  <p>Start with one pawn.</p>
+	  <ul>
+	    <li>One adult or child Archlich</li>
+		<li>Arrive in drop pods</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Pets</b></p>
+	</td>
+	<td colspan="2">
+	  <p>-</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Techs</b></p>
+	</td>
+	<td colspan="2">
+	  <ul>
+	    <li>New Arrival Package</li>
+		<li>Deathrest</li>
+		<li>OE - Core</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Supplies</b></p>
+	</td>
+	<td>
+	  <p>Various resources:</p>
+	  <ul>
+		<li>1500x Silver</li>
+		<li>350x Steel</li>
+	    <li>100x Wood</li>
+		<li>15x Component</li>
+		<li>50x Hemogen Pack</li>
+	    <li>25x Packaged Survival Meal</li>
+		<li>10x Medicine</li>
+	  </ul>
+	</td>
+	<td>
+	  <p>Various resources scattered around the map:</p>
+	  <ul>
+		<p>-</p>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Gear</b></p>
+	</td>
+	<td>
+	  <p>Various armor:</p>
+	  <ul>
+	    <p>-</p>
+	  </ul>
+	</td>
+	<td>
+	  <p>Various weapons:</p>
+	  <ul>
+	    <li>1x Revolver</li>
+		<li>1x Masterwork Steel Knife</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Others</b></p>
+	</td>
+	<td colspan="2">
+	  <p>-</p>
+	</td>
+  </tr>
+</table>
+
+## The Unfinished Experiments
+<table>
+  <tr>
+    <td>
+	  <p><b>Summary</b></p>
+	</td>
+	<td colspan="2">
+	  <p>Two escaped test subjects, stolen mutations, and a race against time to survive.</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Description</b></p>
+	</td>
+	<td colspan="2">
+	  <p>You were never meant to leave. Subjects designated E-42 and R-17, you were just two more test cases in Dr. Alexander Isaacs’ hidden orbital facility. But something changed. A breach, a fleeting chance—and you took it. Yet, the thought lingers: was it truly an accident? Or were you meant to escape? The idea gnaws at you, a whisper in the back of your mind, unsettling and persistent.</p>
+	  <p>A damaged escape pod barely carried you away, crashing onto the surface of an unknown planet. Supplies are scarce, the atmosphere is hostile, and survival is uncertain. But you didn’t escape empty-handed. Among the stolen rations and medical kits, you secured something far more valuable: amalgam-technological mutations, enhancements designed to evolve your Symbiont beyond its intended limits.</p>
+	  <p>Now, survival is not your only concern. Without Timbium, your bodies will soon fail. You must adapt, explore, and find the means to endure—before it’s too late. But the question remains: did you escape, or were you released?</p>
+	  <p>Note: Amalgamas have unique strengths and weaknesses, which makes this a difficult scenario.</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Scenario Type</b></p>
+	</td>
+	<td colspan="2">
+	  <p>New Arrivals</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Pawns</b></p>
+	</td>
+	<td colspan="2">
+	  <p>Start with two pawns.</p>
+	  <ul>
+	    <li>All pawns adult or child of any amalgama xenotype</li>
+		<li>Arrive in drop pods</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Pets</b></p>
+	</td>
+	<td colspan="2">
+	  <p>-</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Techs</b></p>
+	</td>
+	<td colspan="2">
+	  <ul>
+	    <li>New Arrival Package</li>
+		<li>OE - Core</li>
+		<li>OE - Farm</li>
+		<li>OE - Synthesis</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Supplies</b></p>
+	</td>
+	<td>
+	  <p>Various resources:</p>
+	  <ul>
+		<li>50x Obsidian</li>
+		<li>35x Mythril</li>
+		<li>25x Syntherius</li>
+		<li>10x Component</li>
+	    <li>20x Packaged Survival Meal</li>
+		<li>10x Medicine</li>
+		<li>8x Timbium</li>
+	  </ul>
+	</td>
+	<td>
+	  <p>Various resources scattered around the map:</p>
+	  <ul>
+		<p>-</p>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Starting Gear</b></p>
+	</td>
+	<td>
+	  <p>Various armor:</p>
+	  <ul>
+	    <p>-</p>
+	  </ul>
+	</td>
+	<td>
+	  <p>Various weapons:</p>
+	  <ul>
+	    <p>-</p>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Others</b></p>
+	</td>
+	<td colspan="2">
+	  <p>-</p>
+	</td>
+  </tr>
+</table>
