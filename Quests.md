@@ -2,13 +2,13 @@
 A mysterious and ancient creature approaches your colony. Will you flee, fight, or tame the legend?
 
 ### Overview
-The Elder Beast quest begins automatically without player input-it is an auto-accept quest, meaning it doesn't appear in the standard quest offering window and has no expiration. Colonists start by hearing strange, echoing sounds across the land, and within a randomized delay (between 0,5 and 4 days), an Elder Beast will appear near the colony.
+The Elder Beast quest begins automatically without player input-it is an auto-accept quest, meaning it doesn't appear in the standard quest offering window and has no expiration. Colonists start by hearing strange, echoing sounds across the land, and within a randomized delay(between 0,5 and 4 days), an Elder Beast will appear near the colony.
 
 The arriving beast is chosen at random from a pool of powerful creatures:
 * Elder Direwolf
 * Elder Raptor
 * Elder Ogren
-* One of the four Elder Tionants (Blue, Green, Red, Yellow)
+* One of the four Elder Tionants(Blue, Green, Red, Yellow)
 
 Once the beast arrives, a letter is sent to the player titled "Elder Beast Approaching", describing the creature as dangerous but not currently hostile. The player must then decide how to interact with the beast:
 * Leave it alone
@@ -30,18 +30,66 @@ This quest centers around a diversion: your colony becomes the bait while an unk
 ### Overview
 You receive a mysterious message-either from an anonymous contact or a named faction leader. The sender needs your colony to act as a decoy, luring a hostile threat away so they can complete a covert operation linked to Dr. Alexander Isaacs.
 
-Once accepted, a random threat will arrive at your colony after a short delay (1 to 4 in-game days). Possible threats include:
+Once accepted, a random threat will arrive at your colony after a short delay(1 to 4 in-game days). Possible threats include:
 * A standard raid from a permanent enemy faction
 * A raid from the Crimson Arachna Cult
 * A manhunter animal pack
-* A mechanoid cluster (Biotech required)
-* A raid by the Horax Cult (Anomaly required)
+* A mechanoid cluster(Biotech required)
+* A raid by the Horax Cult(Anomaly required)
 
-The quest has a time-limited window for acceptance (between 2 and 8 days). After the threat is triggered and handled, rewards will be granted shortly afterward.
+The quest has a time-limited window for acceptance(between 2 and 8 days). After the threat is triggered and handled, rewards will be granted shortly afterward.
 
 The quest ends automatically after the threat is resolved.
 
 ### Possible Rewards
-* Items (gear, resources, or artifacts)
+* Items(gear, resources, or artifacts)
 * Goodwill increase with the asker faction
-* Royal Favor (if applicable)
+* Royal Favor(if applicable)
+
+## Weird Bandit Camp
+A suspicious camp has been discovered - possibly tied to the Crimson Arachna Cult.
+
+### Overview
+This quest can appear during regular world exploration and will remain available for 6 to 7 in-game days before expiring if ignored.
+
+A leader from a non-hostile or neutral faction sends word of a strange outpost, reportedly tied to Crimson Arachna Cult activities. You are tasked with launching a preemptive strike on this bandit-controlled site, eliminating all hostiles and structures. The site is generated dynamically and can appear in various special landmarks, such as lakes, ruins, or lava craters(if you have the Odyssey DLC).
+
+Shortly after accepting the quest, a cultist raid may target your colony, attempting to retaliate. If you ignore the site or leave it unclaimed for too long, it may disappear or self-destruct. The quest fails if the camp vanishes or is destroyed before being cleared.
+
+If you successfully defeat all enemies at the site, you will receive a reward, and the quest is marked as a success.
+
+### Possible Rewards
+* Loot from the camp
+* Items(gear, resources, or artifacts)
+* Goodwill increase with the asker faction
+* Royal Favor(if applicable)
+
+## Hunted Messenger (Royalty DLC req.)
+A panicked courier from the Obsidia Empire seeks refuge in your colony while being hunted by deadly pursuers.
+
+### Overview
+This quest begins when a courier from the Obsidia Empire arrives at your colony, frantic and wounded after surviving a deadly ambush. All of their escorts were slain, and now the messenger is being relentlessly pursued by a hostile faction. Once you accept the quest, the courier joins your colony temporarily as a guest - not a permanent colonist - and must be protected at all costs.
+
+This guest is always a fragile "Wimp" pawn, emphasizing their vulnerability and need for protection. Shortly after their arrival, a raid is launched by a randomly selected enemy faction, specifically targeting the messenger. This creates an urgent need to defend them until rescue arrives.
+
+After several in-game hours, a shuttle is dispatched to extract the courier. It remains available for a limited window, during which the guest must board to complete the quest. If they are killed, arrested, or otherwise harmed(including undergoing surgery or xenogerm implantation), the mission fails, resulting in a goodwill loss with the Obsidia Empire. However, if the courier survives and departs safely aboard the shuttle, the quest is a success and rewards are granted.
+
+### Possible Rewards
+* Guaranteed +5 Royal Favor from the Obsidia Empire
+* Goodwill increase with the asker faction
+
+## Hunted Agent (Royalty DLC req.)
+A desperate agent from the Obsidia Mercenary Gangs seeks refuge while being hunted by enemies.
+
+### Overview
+In this quest, a fleeing agent from the Obsidia Mercenary Gangs arrives at your colony, urgently requesting shelter. They are being pursued by hostile forces and need protection until a transport shuttle can arrive for extraction. The agent will temporarily join your colony upon accepting the quest, and it is your responsibility to keep them alive during this critical period.
+
+Not long after their arrival, a raid is triggered by a permanent enemy faction. These attackers are specifically after the agent and will do whatever it takes to capture or kill them. You’ll have a short window of time to prepare for the assault, so immediate action is vital.
+
+Once enough time has passed, a shuttle will land to extract the agent. You must ensure the agent reaches the shuttle safely. Any failure to protect them—whether through death, arrest, mental break, organ harvesting, or simply failing to board the shuttle-will result in the mission failing and a loss of goodwill with their faction.
+
+The quest has a limited acceptance window, typically between 1 and 5 in-game days. Once accepted, the stakes are high, but so are the rewards for a successful defense and safe extraction.
+
+### Possible Rewards
+* Guaranteed +5 Royal Favor from the Obsidia Mercenary Gangs
+* Goodwill increase with the asker faction
