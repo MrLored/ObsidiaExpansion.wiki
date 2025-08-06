@@ -31,18 +31,18 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Animals +3</li>
-		<li>Cooking +3</li>
-		<li>Plants +3</li>
-		<li>Crafting -2</li>
-		<li>Intellectual -2</li>
+	    <li>$\color{Green}{\textsf{Animals +3}}$</li>
+		<li>$\color{Green}{\textsf{Cooking +3}}$</li>
+		<li>$\color{Green}{\textsf{Plants +3}}$</li>
+		<li>$\color{Red}{\textsf{Crafting -2}}$</li>
+		<li>$\color{Red}{\textsf{Intellectual -2}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Animals</li>
-		<li>+Cooking</li>
-		<li>+Plant Work</li>
+	    <li>$\color{Green}{\textsf{+Animals}}$</li>
+		<li>$\color{Green}{\textsf{+Cooking}}$</li>
+		<li>$\color{Green}{\textsf{+Plant Work}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -66,18 +66,18 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Construction +3</li>
-		<li>Crafting +3</li>
-		<li>Mining +3</li>
-		<li>Animals -2</li>
-		<li>Social -2</li>
+	    <li>$\color{Green}{\textsf{Construction +3}}$</li>
+		<li>$\color{Green}{\textsf{Crafting +3}}$</li>
+		<li>$\color{Green}{\textsf{Mining +3}}$</li>
+		<li>$\color{Red}{\textsf{Animals -2}}$</li>
+		<li>$\color{Red}{\textsf{Social -2}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Constructing</li>
-		<li>+Crafting</li>
-		<li>+Mining</li>
+	    <li>$\color{Green}{\textsf{+Constructing}}$</li>
+		<li>$\color{Green}{\textsf{+Crafting}}$</li>
+		<li>$\color{Green}{\textsf{+Mining}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -101,18 +101,18 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Intellectual +3</li>
-		<li>Medicine +3</li>
-		<li>Social +3</li>
-		<li>Cooking -2</li>
-		<li>Mining -2</li>
+	    <li>$\color{Green}{\textsf{Intellectual +3}}$</li>
+		<li>$\color{Green}{\textsf{Medicine +3}}$</li>
+		<li>$\color{Green}{\textsf{Social +3}}$</li>
+		<li>$\color{Red}{\textsf{Cooking -2}}$</li>
+		<li>$\color{Red}{\textsf{Mining -2}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Intellectual</li>
-		<li>+Caring</li>
-		<li>+Social</li>
+	    <li>$\color{Green}{\textsf{+Intellectual}}$</li>
+		<li>$\color{Green}{\textsf{+Caring}}$</li>
+		<li>$\color{Green}{\textsf{+Social}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -137,17 +137,17 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Artistic +6</li>
-		<li>Crafting +3</li>
-		<li>Plants -2</li>
-		<li>Mining -2</li>
+	    <li>$\color{Green}{\textsf{Artistic +6}}$</li>
+		<li>$\color{Green}{\textsf{Crafting +3}}$</li>
+		<li>$\color{Red}{\textsf{Plants -2}}$</li>
+		<li>$\color{Red}{\textsf{Mining -2}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Artistic</li>
-		<li>+Crafting</li>
-		<li>-Cleaning</li>
+	    <li>$\color{Green}{\textsf{+Artistic}}$</li>
+		<li>$\color{Green}{\textsf{+Crafting}}$</li>
+		<li>$\color{Red}{\textsf{-Cleaning}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -172,19 +172,19 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Social +6</li>
-		<li>Intellectual +2</li>
-		<li>Animals +1</li>
-		<li>Construction -2</li>
-		<li>Melee -2</li>
+	    <li>$\color{Green}{\textsf{Social +6}}$</li>
+		<li>$\color{Green}{\textsf{Intellectual +2}}$</li>
+		<li>$\color{Green}{\textsf{Animals +1}}$</li>
+		<li>$\color{Red}{\textsf{Construction -2}}$</li>
+		<li>$\color{Red}{\textsf{Melee -2}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Social</li>
-		<li>+Intellectual</li>
-		<li>+Animals</li>
-		<li>-Cooking</li>
+	    <li>$\color{Green}{\textsf{+Social}}$</li>
+		<li>$\color{Green}{\textsf{+Intellectual}}$</li>
+		<li>$\color{Green}{\textsf{+Animals}}$</li>
+		<li>$\color{Red}{\textsf{-Cooking}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -209,17 +209,17 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Medicine +4</li>
-		<li>Animals +3</li>
-		<li>Social +1</li>
+	    <li>$\color{Green}{\textsf{Medicine +4}}$</li>
+		<li>$\color{Green}{\textsf{Animals +3}}$</li>
+		<li>$\color{Green}{\textsf{Social +1}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Caring</li>
-		<li>+Social</li>
-		<li>+Animals</li>
-		<li>-Violent</li>
+	    <li>$\color{Green}{\textsf{+Caring}}$</li>
+		<li>$\color{Green}{\textsf{+Social}}$</li>
+		<li>$\color{Green}{\textsf{+Animals}}$</li>
+		<li>$\color{Red}{\textsf{-Violent}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -244,17 +244,17 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Intellectual +6</li>
-		<li>Crafting +3</li>
-		<li>Social -2</li>
-		<li>Construction -2</li>
+	    <li>$\color{Green}{\textsf{Intellectual +6}}$</li>
+		<li>$\color{Green}{\textsf{Crafting +3}}$</li>
+		<li>$\color{Red}{\textsf{Social -2}}$</li>
+		<li>$\color{Red}{\textsf{Construction -2}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Intellectual</li>
-		<li>+Crafting</li>
-		<li>-Caring</li>
+	    <li>$\color{Green}{\textsf{+Intellectual}}$</li>
+		<li>$\color{Green}{\textsf{+Crafting}}$</li>
+		<li>$\color{Red}{\textsf{-Caring}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -279,19 +279,19 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Construction +5</li>
-		<li>Crafting +3</li>
-		<li>Intellectual +1</li>
-		<li>Social -2</li>
-		<li>Artistic -1</li>
+	    <li>$\color{Green}{\textsf{Construction +5}}$</li>
+		<li>$\color{Green}{\textsf{Crafting +3}}$</li>
+		<li>$\color{Green}{\textsf{Intellectual +1}}$</li>
+		<li>$\color{Red}{\textsf{Social -2}}$</li>
+		<li>$\color{Red}{\textsf{Artistic -1}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Constructing</li>
-		<li>+Crafting</li>
-		<li>+Intellectual</li>
-		<li>-Animals</li>
+	    <li>$\color{Green}{\textsf{+Constructing}}$</li>
+		<li>$\color{Green}{\textsf{+Crafting}}$</li>
+		<li>$\color{Green}{\textsf{+Intellectual}}$</li>
+		<li>$\color{Red}{\textsf{-Animals}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -316,15 +316,15 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Melee +5</li>
-		<li>Medicine +3</li>
-		<li>Shooting -3</li>
+	    <li>$\color{Green}{\textsf{Melee +5}}$</li>
+		<li>$\color{Green}{\textsf{Medicine +3}}$</li>
+		<li>$\color{Red}{\textsf{Shooting -3}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Caring</li>
-		<li>+Violent</li>
+	    <li>$\color{Green}{\textsf{+Caring}}$</li>
+		<li>$\color{Green}{\textsf{+Violent}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -350,15 +350,15 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Shooting +5</li>
-		<li>Construction +3</li>
-		<li>Melee -3</li>
+	    <li>$\color{Green}{\textsf{Shooting +5}}$</li>
+		<li>$\color{Green}{\textsf{Construction +3}}$</li>
+		<li>$\color{Red}{\textsf{Melee -3}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Constructing</li>
-		<li>+Violent</li>
+	    <li>$\color{Green}{\textsf{+Constructing}}$</li>
+		<li>$\color{Green}{\textsf{+Violent}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -384,16 +384,16 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Artistic +4</li>
-		<li>Intellectual +4</li>
-		<li>Construction -4</li>
+	    <li>$\color{Green}{\textsf{Artistic +4}}$</li>
+		<li>$\color{Green}{\textsf{Intellectual +4}}$</li>
+		<li>$\color{Red}{\textsf{Construction -4}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Artistic</li>
-		<li>+Intellectual</li>
-		<li>-Cleaning</li>
+	    <li>$\color{Green}{\textsf{+Artistic}}$</li>
+		<li>$\color{Green}{\textsf{+Intellectual}}$</li>
+		<li>$\color{Red}{\textsf{-Cleaning}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -417,16 +417,16 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Social +4</li>
-		<li>Medicine +4</li>
-		<li>Construction -4</li>
+	    <li>$\color{Green}{\textsf{Social +4}}$</li>
+		<li>$\color{Green}{\textsf{Medicine +4}}$</li>
+		<li>$\color{Red}{\textsf{Construction -4}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Social</li>
-		<li>+Intellectual</li>
-		<li>-Cleaning</li>
+	    <li>$\color{Green}{\textsf{+Social}}$</li>
+		<li>$\color{Green}{\textsf{+Intellectual}}$</li>
+		<li>$\color{Red}{\textsf{-Cleaning}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -450,16 +450,16 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Melee +3</li>
-		<li>Social +4</li>
-		<li>Shooting -3</li>
+	    <li>$\color{Green}{\textsf{Melee +3}}$</li>
+		<li>$\color{Green}{\textsf{Social +4}}$</li>
+		<li>$\color{Red}{\textsf{Shooting -3}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Social</li>
-		<li>+Violent</li>
-		<li>-Caring</li>
+	    <li>$\color{Green}{\textsf{+Social}}$</li>
+		<li>$\color{Green}{\textsf{+Violent}}$</li>
+		<li>$\color{Red}{\textsf{-Caring}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -482,16 +482,16 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Shooting +3</li>
-		<li>Intellectual +4</li>
-		<li>Melee -3</li>
+	    <li>$\color{Green}{\textsf{Shooting +3}}$</li>
+		<li>$\color{Green}{\textsf{Intellectual +4}}$</li>
+		<li>$\color{Red}{\textsf{Melee -3}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Intellectual</li>
-		<li>+Violent</li>
-		<li>-Caring</li>
+	    <li>$\color{Green}{\textsf{+Intellectual}}$</li>
+		<li>$\color{Green}{\textsf{+Violent}}$</li>
+		<li>$\color{Red}{\textsf{-Caring}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -514,16 +514,16 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Construction +4</li>
-		<li>Crafting +4</li>
-		<li>Artistic -4</li>
+	    <li>$\color{Green}{\textsf{Construction +4}}$</li>
+		<li>$\color{Green}{\textsf{Crafting +4}}$</li>
+		<li>$\color{Red}{\textsf{Artistic -4}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Constructing</li>
-		<li>+Crafting</li>
-		<li>-Cleaning</li>
+	    <li>$\color{Green}{\textsf{+Constructing}}$</li>
+		<li>$\color{Green}{\textsf{+Crafting}}$</li>
+		<li>$\color{Red}{\textsf{-Cleaning}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -550,16 +550,16 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Artistic +4</li>
-		<li>Crafting +4</li>
-		<li>Construction -4</li>
+	    <li>$\color{Green}{\textsf{Artistic +4}}$</li>
+		<li>$\color{Green}{\textsf{Crafting +4}}$</li>
+		<li>$\color{Red}{\textsf{Construction -4}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Artistic</li>
-		<li>+Crafting</li>
-		<li>-Cleaning</li>
+	    <li>$\color{Green}{\textsf{+Artistic}}$</li>
+		<li>$\color{Green}{\textsf{+Crafting}}$</li>
+		<li>$\color{Red}{\textsf{-Cleaning}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -586,17 +586,17 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Animals +5</li>
-		<li>Cooking +5</li>
-		<li>Mining -2</li>
-		<li>Plants -2</li>
+	    <li>$\color{Green}{\textsf{Animals +5}}$</li>
+		<li>$\color{Green}{\textsf{Cooking +5}}$</li>
+		<li>$\color{Red}{\textsf{Mining -2}}$</li>
+		<li>$\color{Red}{\textsf{Plants -2}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Animals</li>
-		<li>+Cooking</li>
-		<li>+Hauling</li>
+	    <li>$\color{Green}{\textsf{+Animals}}$</li>
+		<li>$\color{Green}{\textsf{+Cooking}}$</li>
+		<li>$\color{Green}{\textsf{+Hauling}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -622,18 +622,18 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Shooting +2</li>
-		<li>Plants +3</li>
-		<li>Crafting +2</li>
-		<li>Social -2</li>
-		<li>Intellectual -1</li>
+	    <li>$\color{Green}{\textsf{Shooting +2}}$</li>
+		<li>$\color{Green}{\textsf{Plants +3}}$</li>
+		<li>$\color{Green}{\textsf{Crafting +2}}$</li>
+		<li>$\color{Red}{\textsf{Social -2}}$</li>
+		<li>$\color{Red}{\textsf{Intellectual -1}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Violent</li>
-		<li>+PlantWork</li>
-		<li>+Crafting</li>
+	    <li>$\color{Green}{\textsf{+Violent}}$</li>
+		<li>$\color{Green}{\textsf{+PlantWork}}$</li>
+		<li>$\color{Green}{\textsf{+Crafting}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -659,18 +659,18 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Crafting +4</li>
-		<li>Intellectual +2</li>
-		<li>Mining +2</li>
-		<li>Social -2</li>
-		<li>Animals -1</li>
+	    <li>$\color{Green}{\textsf{Crafting +4}}$</li>
+		<li>$\color{Green}{\textsf{Intellectual +2}}$</li>
+		<li>$\color{Green}{\textsf{Mining +2}}$</li>
+		<li>$\color{Red}{\textsf{Social -2}}$</li>
+		<li>$\color{Red}{\textsf{Animals -1}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Crafting</li>
-		<li>+Intellectual</li>
-		<li>+Mining</li>
+	    <li>$\color{Green}{\textsf{+Crafting}}$</li>
+		<li>$\color{Green}{\textsf{+Intellectual}}$</li>
+		<li>$\color{Green}{\textsf{+Mining}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -696,18 +696,18 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Shooting +3</li>
-		<li>Plants +2</li>
-		<li>Animals +2</li>
-		<li>Intellectual -2</li>
-		<li>Artistic -1</li>
+	    <li>$\color{Green}{\textsf{Shooting +3}}$</li>
+		<li>$\color{Green}{\textsf{Plants +2}}$</li>
+		<li>$\color{Green}{\textsf{Animals +2}}$</li>
+		<li>$\color{Red}{\textsf{Intellectual -2}}$</li>
+		<li>$\color{Red}{\textsf{Artistic -1}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Violent</li>
-		<li>+PlantWork</li>
-		<li>+Animals</li>
+	    <li>$\color{Green}{\textsf{+Violent}}$</li>
+		<li>$\color{Green}{\textsf{+PlantWork}}$</li>
+		<li>$\color{Green}{\textsf{+Animals}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -733,16 +733,16 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Artistic +5</li>
-		<li>Crafting +5</li>
-		<li>Intellectual -2</li>
-		<li>Social -2</li>
+	    <li>$\color{Green}{\textsf{Artistic +5}}$</li>
+		<li>$\color{Green}{\textsf{Crafting +5}}$</li>
+		<li>$\color{Red}{\textsf{Intellectual -2}}$</li>
+		<li>$\color{Red}{\textsf{Social -2}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Artistic</li>
-		<li>+Crafting</li>
+	    <li>$\color{Green}{\textsf{+Artistic}}$</li>
+		<li>$\color{Green}{\textsf{+Crafting}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -766,19 +766,19 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Intellectual +5</li>
-		<li>Medicine +3</li>
-		<li>Crafting +2</li>
-		<li>Social -2</li>
-		<li>Plants -1</li>
+	    <li>$\color{Green}{\textsf{Intellectual +5}}$</li>
+		<li>$\color{Green}{\textsf{Medicine +3}}$</li>
+		<li>$\color{Green}{\textsf{Crafting +2}}$</li>
+		<li>$\color{Red}{\textsf{Social -2}}$</li>
+		<li>$\color{Red}{\textsf{Plants -1}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Intellectual</li>
-		<li>+Caring</li>
-		<li>+Crafting</li>
-		<li>+Cleaning</li>
+	    <li>$\color{Green}{\textsf{+Intellectual}}$</li>
+		<li>$\color{Green}{\textsf{+Caring}}$</li>
+		<li>$\color{Green}{\textsf{+Crafting}}$</li>
+		<li>$\color{Green}{\textsf{+Cleaning}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -802,17 +802,17 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Social +5</li>
-		<li>Intellectual +3</li>
-		<li>Artistic +2</li>
-		<li>Melee -3</li>
+	    <li>$\color{Green}{\textsf{Social +5}}$</li>
+		<li>$\color{Green}{\textsf{Intellectual +3}}$</li>
+		<li>$\color{Green}{\textsf{Artistic +2}}$</li>
+		<li>$\color{Red}{\textsf{Melee -3}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Social</li>
-		<li>+Intellectual</li>
-		<li>+Artistic</li>
+	    <li>$\color{Green}{\textsf{+Social}}$</li>
+		<li>$\color{Green}{\textsf{+Intellectual}}$</li>
+		<li>$\color{Green}{\textsf{+Artistic}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -836,18 +836,18 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Social +5</li>
-		<li>Melee +3</li>
-		<li>Artistic +2</li>
-		<li>Intellectual -2</li>
-		<li>Mining -1</li>
+	    <li>$\color{Green}{\textsf{Social +5}}$</li>
+		<li>$\color{Green}{\textsf{Melee +3}}$</li>
+		<li>$\color{Green}{\textsf{Artistic +2}}$</li>
+		<li>$\color{Red}{\textsf{Intellectual -2}}$</li>
+		<li>$\color{Red}{\textsf{Mining -1}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Social</li>
-		<li>+Violent</li>
-		<li>+Artistic</li>
+	    <li>$\color{Green}{\textsf{+Social}}$</li>
+		<li>$\color{Green}{\textsf{+Violent}}$</li>
+		<li>$\color{Green}{\textsf{+Artistic}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -871,18 +871,18 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Melee +6</li>
-		<li>Shooting +6</li>
-		<li>Social +6</li>
-		<li>Medicine -6</li>
+	    <li>$\color{Green}{\textsf{Melee +6}}$</li>
+		<li>$\color{Green}{\textsf{Shooting +6}}$</li>
+		<li>$\color{Green}{\textsf{Social +6}}$</li>
+		<li>$\color{Red}{\textsf{Medicine -6}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Social</li>
-		<li>+Violent</li>
-		<li>-Cleaning</li>
-		<li>-Hauling</li>
+	    <li>$\color{Green}{\textsf{+Social}}$</li>
+		<li>$\color{Green}{\textsf{+Violent}}$</li>
+		<li>$\color{Red}{\textsf{-Cleaning}}$</li>
+		<li>$\color{Red}{\textsf{-Hauling}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -907,19 +907,19 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Intellectual +6</li>
-		<li>Shooting +6</li>
-		<li>Social +6</li>
-		<li>Artistic -6</li>
+	    <li>$\color{Green}{\textsf{Intellectual +6}}$</li>
+		<li>$\color{Green}{\textsf{Shooting +6}}$</li>
+		<li>$\color{Green}{\textsf{Social +6}}$</li>
+		<li>$\color{Red}{\textsf{Artistic -6}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Social</li>
-		<li>+Intellectual</li>
-		<li>+Violent</li>
-		<li>-Cleaning</li>
-		<li>-Hauling</li>
+	    <li>$\color{Green}{\textsf{+Social}}$</li>
+		<li>$\color{Green}{\textsf{+Intellectual}}$</li>
+		<li>$\color{Green}{\textsf{+Violent}}$</li>
+		<li>$\color{Red}{\textsf{-Cleaning}}$</li>
+		<li>$\color{Red}{\textsf{-Hauling}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -944,19 +944,19 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Artistic +6</li>
-		<li>Crafting +6</li>
-		<li>Intellectual +6</li>
-		<li>Social -6</li>
+	    <li>$\color{Green}{\textsf{Artistic +6}}$</li>
+		<li>$\color{Green}{\textsf{Crafting +6}}$</li>
+		<li>$\color{Green}{\textsf{Intellectual +6}}$</li>
+		<li>$\color{Red}{\textsf{Social -6}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Artistic</li>
-		<li>+Crafting</li>
-		<li>+Intellectual</li>
-		<li>-Cleaning</li>
-		<li>-Hauling</li>
+	    <li>$\color{Green}{\textsf{+Artistic}}$</li>
+		<li>$\color{Green}{\textsf{+Crafting}}$</li>
+		<li>$\color{Green}{\textsf{+Intellectual}}$</li>
+		<li>$\color{Red}{\textsf{-Cleaning}}$</li>
+		<li>$\color{Red}{\textsf{-Hauling}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -981,19 +981,19 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <ul>
-	    <li>Intellectual +6</li>
-		<li>Crafting +6</li>
-		<li>Social +6</li>
-		<li>Animals -6</li>
+	    <li>$\color{Green}{\textsf{Intellectual +6}}$</li>
+		<li>$\color{Green}{\textsf{Crafting +6}}$</li>
+		<li>$\color{Green}{\textsf{Social +6}}$</li>
+		<li>$\color{Red}{\textsf{Animals -6}}$</li>
 	  </ul>
 	</td>
 	<td>
 	  <ul>
-	    <li>+Intellectual</li>
-		<li>+Crafting</li>
-		<li>+Social</li>
-		<li>-Cleaning</li>
-		<li>-Hauling</li>
+	    <li>$\color{Green}{\textsf{+Intellectual}}$</li>
+		<li>$\color{Green}{\textsf{+Crafting}}$</li>
+		<li>$\color{Green}{\textsf{+Social}}$</li>
+		<li>$\color{Red}{\textsf{-Cleaning}}$</li>
+		<li>$\color{Red}{\textsf{-Hauling}}$</li>
 	  </ul>
 	</td>
 	<td>
