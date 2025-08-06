@@ -601,7 +601,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>noble blood</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /> Noble Blood</p>
 	</td>
 	<td>
 	  <p>{PAWN_nameDef} heir to an ancient and noble family. The presence of {PAWN_pronoun} gives an innate talent for psy abilities.</p>
@@ -620,7 +620,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Monk</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /> Monk</p>
 	</td>
 	<td>
 	  <p>{PAWN_nameDef} finds unusual clarity in stillness, drawing power from every moment of reflection.</p>
@@ -639,7 +639,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Psy-Warrior</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /> Psy-Warrior</p>
 	</td>
 	<td>
 	  <p>Battle comes naturally to {PAWN_nameDef}, whose strikes carry both physical strength and psychic force.</p>
@@ -659,7 +659,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Psy-Marksman</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /> Psy-Marksman</p>
 	</td>
 	<td>
 	  <p>{PAWN_nameDef}'s aim is guided by both steady hands and a sharpened psychic sense.</p>
@@ -679,7 +679,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Ardent Preacher</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/9/94/IdeologyIcon.png/16px-IdeologyIcon.png" /> Ardent Preacher</p>
 	</td>
 	<td>
 	  <p>{PAWN_nameDef} spreads beliefs with burning zeal—but sometimes burns too hot, even for {PAWN_pronoun}self.</p>
@@ -700,10 +700,10 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Quiet Soul</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/9/94/IdeologyIcon.png/16px-IdeologyIcon.png" /> Quiet Soul</p>
 	</td>
 	<td>
-	  <p>>Calm and steady, {PAWN_nameDef} rarely stirs conflict—but struggles to inspire deep conviction in others.</p>
+	  <p>Calm and steady, {PAWN_nameDef} rarely stirs conflict—but struggles to inspire deep conviction in others.</p>
 	</td>
 	<td>
 	  <ul>
@@ -721,7 +721,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Lawbringer</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/9/94/IdeologyIcon.png/16px-IdeologyIcon.png" /> Lawbringer</p>
 	</td>
 	<td>
 	  <p>With a gaze like a loaded rifle, {PAWN_nameDef} brings order to chaos—but the burden of justice weighs heavy.</p>
@@ -742,7 +742,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Soft-spoken Deputy</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/9/94/IdeologyIcon.png/16px-IdeologyIcon.png" /> Soft-spoken Deputy</p>
 	</td>
 	<td>
 	  <p>{PAWN_nameDef} keeps the peace with a light touch, avoiding conflict—but lacks the grit to lay down the law.</p>
@@ -763,7 +763,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Netrunner</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/9/94/IdeologyIcon.png/16px-IdeologyIcon.png" /> Netrunner</p>
 	</td>
 	<td>
 	  <p>{PAWN_nameDef} flows through firewalls and protocols like water—faster than most can blink.</p>
@@ -784,7 +784,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Cyber Tinker</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/9/94/IdeologyIcon.png/16px-IdeologyIcon.png" /> Cyber Tinker</p>
 	</td>
 	<td>
 	  <p>Curious and clever, {PAWN_nameDef} can pull systems apart and put them back better than before—most of the time.</p>
@@ -805,7 +805,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Script Kiddie</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/9/94/IdeologyIcon.png/16px-IdeologyIcon.png" /> Script Kiddie</p>
 	</td>
 	<td>
 	  <p>{PAWN_nameDef} knows just enough to poke at systems—but lacks the chops to crack the real code.</p>
@@ -826,7 +826,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Terminal Hazard</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/9/94/IdeologyIcon.png/16px-IdeologyIcon.png" /> Terminal Hazard</p>
 	</td>
 	<td>
 	  <p>When {PAWN_nameDef} touches a console, it’s only a matter of time before something breaks—badly.</p>
@@ -847,7 +847,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Mech Fan</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" /> Mech Fan</p>
 	</td>
 	<td>
 	  <p>{PAWN_nameDef} is a big fan of mechanoids. As a {PAWN_pronoun} can control a larger number of mechanoids.</p>
@@ -866,7 +866,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Mechtech Instinct</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" /> Mechtech Instinct</p>
 	</td>
 	<td>
 	  <p>{PAWN_nameDef} works with mechanoids as if born to it, quickly building, tuning, and restoring every mech.</p>
@@ -886,7 +886,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Ritual Master</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" /> Ritual Master</p>
 	</td>
 	<td>
 	  <p>Rituals energize {PAWN_nameDef}, who executes them with precision and passion.</p>
@@ -906,7 +906,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Ceremonial Adept</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" /> Ceremonial Adept</p>
 	</td>
 	<td>
 	  <p>{PAWN_nameDef} performs rituals efficiently and without hesitation.</p>
@@ -926,7 +926,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Unsteady Speaker</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" /> Unsteady Speaker</p>
 	</td>
 	<td>
 	  <p>Rituals don’t come naturally to {PAWN_nameDef}, who often falters in rhythm.</p>
@@ -946,7 +946,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Reluctant Vessel</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" /> Reluctant Vessel</p>
 	</td>
 	<td>
 	  <p>{PAWN_nameDef} resents the sacred rites and performs them poorly.</p>
@@ -966,7 +966,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Deep Catcher</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" /> Deep Catcher</p>
 	</td>
 	<td>
 	  <p>{PAWN_nameDef} fishes with care and focus, often reeling in more with every cast.</p>
@@ -988,7 +988,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Quick Hook</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" /> Quick Hook</p>
 	</td>
 	<td>
 	  <p>{PAWN_nameDef} casts fast and often, though some fish may slip the hook.</p>
@@ -1010,7 +1010,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Ace Pilot</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" /> Ace Pilot</p>
 	</td>
 	<td>
 	  <p>Born to fly, {PAWN_nameDef} turns even the most stubborn ship into a dancing starbird.</p>
@@ -1030,7 +1030,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
   </tr>
   <tr>
     <td>
-	  <p>Clumsy Flier</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" /> Clumsy Flier</p>
 	</td>
 	<td>
 	  <p>Every time {PAWN_nameDef} touches the controls, someone checks the escape pods-just in case.</p>
