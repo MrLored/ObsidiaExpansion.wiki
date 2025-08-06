@@ -376,7 +376,7 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
   </tr>
   <tr>
     <td>
-	  <p>Obsidia Psycaster</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /> Obsidia Psycaster</p>
 	  <p>(Psycaster)</p>
 	</td>
 	<td>
@@ -409,7 +409,7 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
   </tr>
   <tr>
     <td>
-	  <p>Obsidia Mindseeker</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /> Obsidia Mindseeker</p>
 	  <p>(Mindseeker)</p>
 	</td>
 	<td>
@@ -442,7 +442,7 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
   </tr>
   <tr>
     <td>
-	  <p>Obsidia Warpriest</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /> Obsidia Warpriest</p>
 	  <p>(Warpriest)</p>
 	</td>
 	<td>
@@ -474,7 +474,7 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
   </tr>
   <tr>
     <td>
-	  <p>Obsidia Reaver</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /> Obsidia Reaver</p>
 	  <p>(Reaver)</p>
 	</td>
 	<td>
@@ -506,7 +506,7 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
   </tr>
   <tr>
     <td>
-	  <p>Obsidia Mechanitor</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" /> Obsidia Mechanitor</p>
 	  <p>(Mechanitor)</p>
 	</td>
 	<td>
@@ -528,6 +528,42 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
 	</td>
 	<td>
 	  <li>Mech Fan</li>
+	</td>
+	<td>
+	  <ul>
+	    <li>OECivilians</li>
+		<li>OEFighters</li>
+		<li>OEDrifters</li>
+		<li>ImperialCommon</li>
+		<li>Offworld</li>
+		<li>Outlander</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" /> Obsidia Mech-Architect</p>
+	  <p>(Mech-Architect)</p>
+	</td>
+	<td>
+	  <p>[PAWN_nameDef] former employee of Obsidia robotics foundries. Specialized in chassis design and autonomous systems. Possesses outstanding artistic talent.</p>
+	</td>
+	<td>
+	  <ul>
+	    <li>Artistic +4</li>
+		<li>Crafting +4</li>
+		<li>Construction -4</li>
+	  </ul>
+	</td>
+	<td>
+	  <ul>
+	    <li>+Artistic</li>
+		<li>+Crafting</li>
+		<li>-Cleaning</li>
+	  </ul>
+	</td>
+	<td>
+	  <li>Mechtech Instinct</li>
 	</td>
 	<td>
 	  <ul>
@@ -758,7 +794,7 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
   </tr>
   <tr>
     <td>
-	  <p>Crimson Arachna Herald</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/9/94/IdeologyIcon.png/16px-IdeologyIcon.png" /> Crimson Arachna Herald</p>
 	  <p>(Herald)</p>
 	</td>
 	<td>
@@ -792,7 +828,7 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
   </tr>
   <tr>
     <td>
-	  <p>Crimson Arachna Zealot</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" /> Crimson Arachna Zealot</p>
 	  <p>(Zealot)</p>
 	</td>
 	<td>
@@ -937,7 +973,7 @@ Backstories unique to the world of Obsidia Expansion define a colonist’s backg
   </tr>
   <tr>
     <td>
-	  <p>Obsidia Empire Datasplicer</p>
+	  <p><img src="https://rimworldwiki.com/images/thumb/9/94/IdeologyIcon.png/16px-IdeologyIcon.png" /> Obsidia Empire Datasplicer</p>
 	  <p>(Datasplicer)</p>
 	</td>
 	<td>
