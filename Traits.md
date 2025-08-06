@@ -23,8 +23,8 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-	    <li>Global Work Speed: +15%</li>
-		<li>Global Learning Factor: +15%</li>
+	    <li>$\color{Green}{\textsf{Global Work Speed: +15\%}}$</li>
+		<li>$\color{Green}{\textsf{Global Learning Factor: +15\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -42,9 +42,9 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-	    <li>Requires pawn work tags: Violence</li>
-		<li>Melee Dodge Chance: +8</li>
-		<li>Shooting Accuracy: +8</li>
+	    <li>Requires pawn work tags: $\color{Orange}{\textsf{Violence}}$</li>
+		<li>$\color{Green}{\textsf{Melee Dodge Chance: +8}}$</li>
+		<li>$\color{Green}{\textsf{Shooting Accuracy: +8}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -62,8 +62,8 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-	    <li>Rest Rate Multiplier: x70%</li>
-		<li>Hunger Rate Factor: x70%</li>
+	    <li>$\color{Green}{\textsf{Rest Rate Multiplier: x70\%}}$</li>
+		<li>$\color{Green}{\textsf{Hunger Rate Factor: x70\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -81,11 +81,11 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-	    <li>Mental Break Threshold: -10%</li>
-		<li>Pain Shock Threshold: +25%</li>
-		<li>Global Work Speed: -10%</li>
-		<li>Global Learning Factor: -10%</li>
-		<li>Global Certainty Loss Factor: x25%</li>
+	    <li>$\color{Green}{\textsf{Mental Break Threshold: -10\%}}$</li>
+		<li>$\color{Green}{\textsf{Pain Shock Threshold: +25\%}}$</li>
+		<li>$\color{Red}{\textsf{Global Work Speed: -10\%}}$</li>
+		<li>$\color{Red}{\textsf{Global Learning Factor: -10\%}}$</li>
+		<li>$\color{Blue}{\textsf{Global Certainty Loss Factor: x25\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -103,10 +103,10 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-	    <li>Requires pawn work tags: Violence</li>
-		<li>Pawn Beauty: +5</li>
-		<li>Global Certainty Loss Factor: x25%</li>
-		<li>Market Value: +25%</li>
+	    <li>Requires pawn work tags: $\color{Orange}{\textsf{Violence}}$</li>
+		<li>$\color{Green}{\textsf{Pawn Beauty: +5}}$</li>
+		<li>$\color{Blue}{\textsf{Market Value: +25\%}}$</li>
+		<li>$\color{Blue}{\textsf{Global Certainty Loss Factor: x25\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -125,8 +125,8 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Mental Break Threshold: +30%</li>
-		<li>−8 Unstable thoughts (permanent)</li>
+		<li>$\color{Red}{\textsf{Mental Break Threshold: +30\%}}$</li>
+		<li>$\color{Red}{\textsf{−8 Unstable thoughts}}$ (permanent)</li>
 		<li>75% chance of receiving the random mental inspiration after a mood-caused mental break.</li>
 	  </ul>
 	</td>
@@ -153,8 +153,8 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Mental Break Threshold: +15%</li>
-		<li>−8 Unstable thoughts (permanent)</li>
+		<li>$\color{Red}{\textsf{Mental Break Threshold: +15\%}}$</li>
+		<li>$\color{Red}{\textsf{−8 Unstable thoughts}}$ (permanent)</li>
 		<li>50% chance of receiving the mental inspiration "Work Frenzy" after a mood-caused mental break.</li>
 	  </ul>
 	</td>
@@ -181,8 +181,8 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Mental Break Threshold: +15%</li>
-		<li>−8 Unstable thoughts (permanent)</li>
+		<li>$\color{Red}{\textsf{Mental Break Threshold: +15\%}}$</li>
+		<li>$\color{Red}{\textsf{−8 Unstable thoughts}}$ (permanent)</li>
 		<li>50% chance of receiving the mental inspiration "Go Frenzy" after a mood-caused mental break.</li>
 	  </ul>
 	</td>
@@ -209,9 +209,9 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Violence</li>
-		<li>Mental Break Threshold: +15%</li>
-		<li>−8 Unstable thoughts (permanent)</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Violence}}$</li>
+		<li>$\color{Red}{\textsf{Mental Break Threshold: +15\%}}$</li>
+		<li>$\color{Red}{\textsf{−8 Unstable thoughts}}$ (permanent)</li>
 		<li>50% chance of receiving the mental inspiration "Shooting Frenzy" after a mood-caused mental break.</li>
 	  </ul>
 	</td>
@@ -238,9 +238,9 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Social</li>
-		<li>Mental Break Threshold: +15%</li>
-		<li>−8 Unstable thoughts (permanent)</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Social}}$</li>
+		<li>$\color{Red}{\textsf{Mental Break Threshold: +15\%}}$</li>
+		<li>$\color{Red}{\textsf{−8 Unstable thoughts}}$ (permanent)</li>
 		<li>50% chance of receiving the mental inspiration "Inspired Trade" after a mood-caused mental break.</li>
 	  </ul>
 	</td>
@@ -267,9 +267,9 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Social</li>
-		<li>Mental Break Threshold: +15%</li>
-		<li>−8 Unstable thoughts (permanent)</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Social}}$</li>
+		<li>$\color{Red}{\textsf{Mental Break Threshold: +15\%}}$</li>
+		<li>$\color{Red}{\textsf{−8 Unstable thoughts}}$ (permanent)</li>
 		<li>50% chance of receiving the mental inspiration "Inspired Recruitment" after a mood-caused mental break.</li>
 	  </ul>
 	</td>
@@ -296,9 +296,9 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Animals</li>
-		<li>Mental Break Threshold: +15%</li>
-		<li>−8 Unstable thoughts (permanent)</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Animals}}$</li>
+		<li>$\color{Red}{\textsf{Mental Break Threshold: +15\%}}$</li>
+		<li>$\color{Red}{\textsf{−8 Unstable thoughts}}$ (permanent)</li>
 		<li>50% chance of receiving the mental inspiration "Inspired Taming" after a mood-caused mental break.</li>
 	  </ul>
 	</td>
@@ -325,9 +325,9 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Caring</li>
-		<li>Mental Break Threshold: +15%</li>
-		<li>−8 Unstable thoughts (permanent)</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Caring}}$</li>
+		<li>$\color{Red}{\textsf{Mental Break Threshold: +15\%}}$</li>
+		<li>$\color{Red}{\textsf{−8 Unstable thoughts}}$ (permanent)</li>
 		<li>50% chance of receiving the mental inspiration "Inspired Surgery" after a mood-caused mental break.</li>
 	  </ul>
 	</td>
@@ -354,9 +354,9 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Caring</li>
-		<li>Mental Break Threshold: +15%</li>
-		<li>−8 Unstable thoughts (permanent)</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Caring}}$</li>
+		<li>$\color{Red}{\textsf{Mental Break Threshold: +15\%}}$</li>
+		<li>$\color{Red}{\textsf{−8 Unstable thoughts}}$ (permanent)</li>
 		<li>50% chance of receiving the mental inspiration "Inspired Creativity" after a mood-caused mental break.</li>
 	  </ul>
 	</td>
@@ -382,18 +382,18 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-	    <li>Shooting: +2</li>
-		<li>Melee: +2</li>
-		<li>Construction: +2</li>
-		<li>Mining: +2</li>
-		<li>Cooking: +2</li>
-		<li>Plants: +2</li>
-		<li>Animals: +2</li>
-		<li>Crafting: +2</li>
-		<li>Artistic: +2</li>
-		<li>Medicine: +2</li>
-		<li>Social: +2</li>
-		<li>Intellectual: +2</li>
+	    <li>$\color{Green}{\textsf{Shooting: +2}}$</li>
+		<li>$\color{Green}{\textsf{Melee: +2}}$</li>
+		<li>$\color{Green}{\textsf{Construction: +2}}$</li>
+		<li>$\color{Green}{\textsf{Mining: +2}}$</li>
+		<li>$\color{Green}{\textsf{Cooking: +2}}$</li>
+		<li>$\color{Green}{\textsf{Plants: +2}}$</li>
+		<li>$\color{Green}{\textsf{Animals: +2}}$</li>
+		<li>$\color{Green}{\textsf{Crafting: +2}}$</li>
+		<li>$\color{Green}{\textsf{Artistic: +2}}$</li>
+		<li>$\color{Green}{\textsf{Medicine: +2}}$</li>
+		<li>$\color{Green}{\textsf{Social: +2}}$</li>
+		<li>$\color{Green}{\textsf{Intellectual: +2}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -411,18 +411,18 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-	    <li>Shooting: -2</li>
-		<li>Melee: -2</li>
-		<li>Construction: -2</li>
-		<li>Mining: -2</li>
-		<li>Cooking: -2</li>
-		<li>Plants: -2</li>
-		<li>Animals: -2</li>
-		<li>Crafting: -2</li>
-		<li>Artistic: -2</li>
-		<li>Medicine: -2</li>
-		<li>Social: -2</li>
-		<li>Intellectual: -2</li>
+	    <li>$\color{Red}{\textsf{Shooting: -2}}$</li>
+		<li>$\color{Red}{\textsf{Melee: -2}}$</li>
+		<li>$\color{Red}{\textsf{Construction: -2}}$</li>
+		<li>$\color{Red}{\textsf{Mining: -2}}$</li>
+		<li>$\color{Red}{\textsf{Cooking: -2}}$</li>
+		<li>$\color{Red}{\textsf{Plants: -2}}$</li>
+		<li>$\color{Red}{\textsf{Animals: -2}}$</li>
+		<li>$\color{Red}{\textsf{Crafting: -2}}$</li>
+		<li>$\color{Red}{\textsf{Artistic: -2}}$</li>
+		<li>$\color{Red}{\textsf{Medicine: -2}}$</li>
+		<li>$\color{Red}{\textsf{Social: -2}}$</li>
+		<li>$\color{Red}{\textsf{Intellectual: -2}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -440,10 +440,10 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-	    <li>Requires pawn work tags: Mining</li>
-		<li>Mining: +3</li>
-		<li>Mining Speed: -15%</li>
-		<li>Mining Yield: +25%</li>
+	    <li>Requires pawn work tags: $\color{Orange}{\textsf{Mining}}$</li>
+		<li>$\color{Green}{\textsf{Mining: +3}}$</li>
+		<li>$\color{Red}{\textsf{Mining Speed: -15\%}}$</li>
+		<li>$\color{Green}{\textsf{Mining Yield: +25\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -461,10 +461,10 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-	    <li>Requires pawn work tags: Mining</li>
-		<li>Mining: +3</li>
-		<li>Mining Speed: +25%</li>
-		<li>Mining Yield: -15%</li>
+	    <li>Requires pawn work tags: $\color{Orange}{\textsf{Mining}}$</li>
+		<li>$\color{Green}{\textsf{Mining: +3}}$</li>
+		<li>$\color{Green}{\textsf{Mining Speed: +25\%}}$</li>
+		<li>$\color{Red}{\textsf{Mining Yield: -15\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -482,10 +482,10 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-	    <li>Requires pawn work tags: Cooking</li>
-		<li>Cooking: +3</li>
-		<li>Cooking Speed: -3</li>
-		<li>Food Poison Chance: -25%</li>
+	    <li>Requires pawn work tags: $\color{Orange}{\textsf{Cooking}}$</li>
+		<li>$\color{Green}{\textsf{Cooking: +3}}$</li>
+		<li>$\color{Red}{\textsf{Cooking Speed: -3}}$</li>
+		<li>$\color{Green}{\textsf{Food Poison Chance: -25\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -503,10 +503,10 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-	    <li>Requires pawn work tags: Cooking</li>
-		<li>Cooking: +3</li>
-		<li>Cooking Speed: +4</li>
-		<li>Food Poison Chance: +15%</li>
+	    <li>Requires pawn work tags: $\color{Orange}{\textsf{Cooking}}$</li>
+		<li>$\color{Green}{\textsf{Cooking: +3}}$</li>
+		<li>$\color{Green}{\textsf{Cooking Speed: +4}}$</li>
+		<li>$\color{Red}{\textsf{Food Poison Chance: +15\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -524,10 +524,10 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-	    <li>Requires pawn work tags: Plants</li>
-		<li>Plants: +3</li>
-		<li>Plant Work Speed: -15%</li>
-		<li>Plant Harvest Yield: +25%</li>
+	    <li>Requires pawn work tags: $\color{Orange}{\textsf{Plants}}$</li>
+		<li>$\color{Green}{\textsf{Plants: +3}}$</li>
+		<li>$\color{Red}{\textsf{Plant Work Speed: -15\%}}$</li>
+		<li>$\color{Green}{\textsf{Plant Harvest Yield: +25\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -545,10 +545,10 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-	    <li>Requires pawn work tags: Plants</li>
-		<li>Plants: +3</li>
-		<li>Plant Work Speed: +25%</li>
-		<li>Plant Harvest Yield: -15%</li>
+	    <li>Requires pawn work tags: $\color{Orange}{\textsf{Plants}}$</li>
+		<li>$\color{Green}{\textsf{Plants: +3}}$</li>
+		<li>$\color{Green}{\textsf{Plant Work Speed: +25\%}}$</li>
+		<li>$\color{Red}{\textsf{Plant Harvest Yield: -15\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -566,10 +566,10 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-	    <li>Requires pawn work tags: Animals</li>
-		<li>Animals: +3</li>
-		<li>Animal Gather Speed: -15%</li>
-		<li>Animal Gather Yield: +25%</li>
+	    <li>Requires pawn work tags: $\color{Orange}{\textsf{Animals}}$</li>
+		<li>$\color{Green}{\textsf{Animals: +3}}$</li>
+		<li>$\color{Red}{\textsf{Animal Gather Speed: -15\%}}$</li>
+		<li>$\color{Green}{\textsf{Animal Gather Yield: +25\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -587,10 +587,10 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-	    <li>Requires pawn work tags: Animals</li>
-		<li>Animals: +3</li>
-		<li>Animal Gather Speed: +25%</li>
-		<li>Animal Gather Yield: -15%</li>
+	    <li>Requires pawn work tags: $\color{Orange}{\textsf{Animals}}$</li>
+		<li>$\color{Green}{\textsf{Animals: +3}}$</li>
+		<li>$\color{Green}{\textsf{Animal Gather Speed: +25\%}}$</li>
+		<li>$\color{Red}{\textsf{Animal Gather Yield: -15\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -608,8 +608,8 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Psychic Sensitivity: +30%</li>
-		<li>Neural Heat Recovery Rate: +0.05</li>
+		<li>$\color{Green}{\textsf{Psychic Sensitivity: +30\%}}$</li>
+		<li>$\color{Green}{\textsf{Neural Heat Recovery Rate: +0.05}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -627,8 +627,8 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Psychic Sensitivity: +30%</li>
-		<li>Meditation Psyfocus Gain: +30% / day</li>
+		<li>$\color{Green}{\textsf{Psychic Sensitivity: +30\%}}$</li>
+		<li>$\color{Green}{\textsf{Meditation Psyfocus Gain: +30\%/day}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -646,9 +646,9 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Violence</li>
-		<li>Psychic Sensitivity: +30%</li>
-		<li>Melee Hit Chance: +4</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Violence}}$</li>
+		<li>$\color{Green}{\textsf{Psychic Sensitivity: +30\%}}$</li>
+		<li>$\color{Green}{\textsf{Melee Hit Chance: +4}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -666,9 +666,9 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Violence</li>
-		<li>Psychic Sensitivity: +30%</li>
-		<li>Shooting Accuracy: +4</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Violence}}$</li>
+		<li>$\color{Green}{\textsf{Psychic Sensitivity: +30\%}}$</li>
+		<li>$\color{Green}{\textsf{Shooting Accuracy: +4}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -686,10 +686,10 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Social</li>
-		<li>Conversion Power: +25%</li>
-		<li>Ideoligion Spread Chance: +25%</li>
-		<li>Mental Break Threshold: +15%</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Social}}$</li>
+		<li>$\color{Green}{\textsf{Conversion Power: +25\%}}$</li>
+		<li>$\color{Green}{\textsf{Ideoligion Spread Chance: +25\%}}$</li>
+		<li>$\color{Red}{\textsf{Mental Break Threshold: +15\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -707,10 +707,10 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Social</li>
-		<li>Conversion Power: -25%</li>
-		<li>Ideoligion Spread Chance: -25%</li>
-		<li>Mental Break Threshold: -15%</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Social}}$</li>
+		<li>$\color{Red}{\textsf{Conversion Power: -25\%}}$</li>
+		<li>$\color{Red}{\textsf{Ideoligion Spread Chance: -25\%}}$</li>
+		<li>$\color{Green}{\textsf{Mental Break Threshold: -15\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -728,10 +728,10 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Social</li>
-		<li>Arrest Success Chance: +25%</li>
-		<li>Suppression Power: +25%</li>
-		<li>Mental Break Threshold: +15%</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Social}}$</li>
+		<li>$\color{Green}{\textsf{Arrest Success Chance: +25\%}}$</li>
+		<li>$\color{Green}{\textsf{Suppression Power: +25\%}}$</li>
+		<li>$\color{Red}{\textsf{Mental Break Threshold: +15\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -749,10 +749,10 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Social</li>
-		<li>Arrest Success Chance: -25%</li>
-		<li>Suppression Power: -25%</li>
-		<li>Mental Break Threshold: -15%</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Social}}$</li>
+		<li>$\color{Red}{\textsf{Arrest Success Chance: -25\%}}$</li>
+		<li>$\color{Red}{\textsf{Suppression Power: -25\%}}$</li>
+		<li>$\color{Green}{\textsf{Mental Break Threshold: -15\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -770,8 +770,8 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Intellectual</li>
-		<li>Hacking Speed: +100%</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Intellectual}}$</li>
+		<li>$\color{Green}{\textsf{Hacking Speed: +100\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -791,8 +791,8 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Intellectual</li>
-		<li>Hacking Speed: +50%</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Intellectual}}$</li>
+		<li>$\color{Green}{\textsf{Hacking Speed: +50\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -812,8 +812,8 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Intellectual</li>
-		<li>Hacking Speed: -50%</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Intellectual}}$</li>
+		<li>$\color{Red}{\textsf{Hacking Speed: -50\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -833,8 +833,8 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Intellectual</li>
-		<li>Hacking Speed: -100%</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Intellectual}}$</li>
+		<li>$\color{Red}{\textsf{Hacking Speed: -100\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -854,8 +854,8 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Mech Control Groups: +1</li>
-		<li>Mech Bandwidth: +3</li>
+		<li>$\color{Green}{\textsf{Mech Control Groups: +1}}$</li>
+		<li>$\color{Green}{\textsf{Mech Bandwidth: +3}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -873,9 +873,9 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Mech Work Speed Offset: +25%</li>
-		<li>Mech Gestation Speed: +25%</li>
-		<li>Mech Repair Speed: +25%</li>
+		<li>$\color{Green}{\textsf{Mech Work Speed Offset: +25\%}}$</li>
+		<li>$\color{Green}{\textsf{Mech Gestation Speed: +25\%}}$</li>
+		<li>$\color{Green}{\textsf{Mech Repair Speed: +25\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -893,7 +893,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Psychic Ritual Quality Offset: +25%</li>
+		<li>$\color{Green}{\textsf{Psychic Ritual Quality Offset: +25\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -913,7 +913,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Psychic Ritual Quality Offset: +15%</li>
+		<li>$\color{Green}{\textsf{Psychic Ritual Quality Offset: +15\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -933,7 +933,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Psychic Ritual Quality Offset: -15%</li>
+		<li>$\color{Red}{\textsf{Psychic Ritual Quality Offset: -15\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -953,7 +953,7 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Psychic Ritual Quality Offset: -25%</li>
+		<li>$\color{Red}{\textsf{Psychic Ritual Quality Offset: -25\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -973,11 +973,11 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Animals</li>
-		<li>Requires pawn work tags: Violent</li>
-		<li>Animals: +3</li>
-		<li>Fishing Speed: -15%</li>
-		<li>Fishing Yield: +25%</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Animals}}$</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Violent}}$</li>
+		<li>$\color{Green}{\textsf{Animals: +3}}$</li>
+		<li>$\color{Red}{\textsf{Fishing Speed: -15\%}}$</li>
+		<li>$\color{Green}{\textsf{Fishing Yield: +25\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -995,11 +995,11 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Animals</li>
-		<li>Requires pawn work tags: Violent</li>
-		<li>Animals: +3</li>
-		<li>Fishing Speed: +25%</li>
-		<li>Fishing Yield: -15%</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Animals}}$</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Violent}}$</li>
+		<li>$\color{Green}{\textsf{Animals: +3}}$</li>
+		<li>$\color{Green}{\textsf{Fishing Speed: +25\%}}$</li>
+		<li>$\color{Red}{\textsf{Fishing Yield: -15\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -1017,9 +1017,9 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Intellectual</li>
-		<li>Intellectual: +2</li>
-		<li>Piloting Ability: +30%</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Intellectual}}$</li>
+		<li>$\color{Green}{\textsf{Intellectual: +2}}$</li>
+		<li>$\color{Green}{\textsf{Piloting Ability: +30\%}}$</li>
 	  </ul>
 	</td>
 	<td>
@@ -1037,9 +1037,9 @@ Traits in the Obsidia Expansion enrich colonist identity by introducing psycholo
 	</td>
 	<td>
 	  <ul>
-		<li>Requires pawn work tags: Intellectual</li>
-		<li>Intellectual: -2</li>
-		<li>Piloting Ability: -30%</li>
+		<li>Requires pawn work tags: $\color{Orange}{\textsf{Intellectual}}$</li>
+		<li>$\color{Red}{\textsf{Intellectual: -2}}$</li>
+		<li>$\color{Red}{\textsf{Piloting Ability: -30\%}}$</li>
 	  </ul>
 	</td>
 	<td>
