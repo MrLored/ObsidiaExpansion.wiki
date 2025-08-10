@@ -213,7 +213,9 @@
   </tr>
 </table>
 
-## Lich Awakening (mod req. Liches Xenotype)
+## Lich Awakening
+> [!IMPORTANT]
+> Mod required: [Obsidia Expansion - Liches Xenotype](https://steamcommunity.com/sharedfiles/filedetails/?id=3318124376)
 <table>
   <tr>
     <td>
@@ -324,7 +326,9 @@
   </tr>
 </table>
 
-## Archlich of the Void (mod req. Liches Xenotype)
+## Archlich of the Void
+> [!IMPORTANT]
+> Mod required: [Obsidia Expansion - Liches Xenotype](https://steamcommunity.com/sharedfiles/filedetails/?id=3318124376)
 <table>
   <tr>
     <td>
@@ -436,7 +440,9 @@
   </tr>
 </table>
 
-## The Unfinished Experiments (mod req. Amalgams Xenotype)
+## The Unfinished Experiments
+> [!IMPORTANT]
+> Mod required: [Obsidia Expansion - Amalgams Xenotype](https://steamcommunity.com/sharedfiles/filedetails/?id=3476134915)
 <table>
   <tr>
     <td>
@@ -548,7 +554,9 @@
   </tr>
 </table>
 
-## Shards of Memory (mod req. Nanomorph Xenotype)
+## Shards of Memory
+> [!IMPORTANT]
+> Mod required: [Obsidia Expansion - Nanomorph Xenotype](https://steamcommunity.com/sharedfiles/filedetails/?id=3539818574)
 <table>
   <tr>
     <td>
