@@ -410,7 +410,7 @@
   </tr>
 </table>
 
-## Hootie egg (fert.)
+### Hootie egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -614,7 +614,7 @@
   </tr>
 </table>
 
-## Snapper caviar (fert.)
+### Snapper caviar (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -821,7 +821,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Bruul (Any kind)
 
-## Acid Bruul caviar (fert.)
+### Acid Bruul caviar (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -924,7 +924,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Acid Bruul
 
-## Cryo Bruul caviar (fert.)
+### Cryo Bruul caviar (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1027,7 +1027,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Cryo Bruul
 
-## Fire Bruul caviar (fert.)
+### Fire Bruul caviar (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1130,7 +1130,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Fire Bruul
 
-## EMP Bruul caviar (fert.)
+### EMP Bruul caviar (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1334,7 +1334,7 @@
   </tr>
 </table>
 
-## Raptor egg (fert.)
+### Raptor egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1537,7 +1537,7 @@
   </tr>
 </table>
 
-## Elder Raptor egg (fert.)
+### Elder Raptor egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1744,7 +1744,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Bruul (Any kind)
 
-## Blue Tionant egg (fert.)
+### Blue Tionant egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1847,7 +1847,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Blue tionant
 
-## Green Tionant egg (fert.)
+### Green Tionant egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1950,7 +1950,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Green tionant
 
-## Red Tionant egg (fert.)
+### Red Tionant egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -2053,7 +2053,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Red tionant
 
-## Yellow Tionant egg (fert.)
+### Yellow Tionant egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -2259,7 +2259,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Elder Tionant (Any kind)
 
-## Elder Blue Tionant egg (fert.)
+### Elder Blue Tionant egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -2362,7 +2362,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Elder Blue tionant
 
-## Elder Green Tionant egg (fert.)
+### Elder Green Tionant egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -2465,7 +2465,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Elder Green tionant
 
-## Elder Red Tionant egg (fert.)
+### Elder Red Tionant egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -2568,7 +2568,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Elder Red tionant
 
-## Elder Yellow Tionant egg (fert.)
+### Elder Yellow Tionant egg (fert.)
 <table>
   <tr>
     <td colspan="2">
