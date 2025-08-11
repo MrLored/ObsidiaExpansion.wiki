@@ -1,0 +1,1956 @@
+# Mooncloth
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="8">
+	  <p>Fabric spun from microfibers extracted from Moonplants. It is tough, light, strong, luxurious and insulates well.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Textiles</p>
+	</td>
+	<td>
+	  <p><b>Stuff Categories</b></p>
+	</td>
+	<td>
+	  <p>Fabric</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>6.5</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.03 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Beauty</b></p>
+	</td>
+	<td>
+	  <p>-4</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>1.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>40%</p>
+	</td>
+	<td colspan="2" />
+  </tr> 
+  <tr>
+	<td colspan="10">
+	  <p>Stat Modifiers:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Armor - Sharp</b></p>
+	</td>
+	<td>
+	  <p>x1.75</p>
+	</td>
+	<td>
+	  <p><b>Armor - Blunt</b></p>
+	</td>
+	<td>
+	  <p>x0.45</p>
+	</td>
+	<td>
+	  <p><b>Armor - Heat</b></p>
+	</td>
+	<td>
+	  <p>x2.5</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Cold (°C)</b></p>
+	</td>
+	<td>
+	  <p>+30</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Heat (°C)</b></p>
+	</td>
+	<td>
+	  <p>+30</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Work To Make Factor</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Work To Build Factor</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Max Hit Points</b></p>
+	</td>
+	<td>
+	  <p>x2.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>x0.4</p>
+	</td>
+	<td>
+	  <p><b>Beauty Factor</b></p>
+	</td>
+	<td>
+	  <p>x4.0</p>
+	</td>
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> Basic plant-based fabric that can be grown by planting: Moonplant
+
+# Rough obsidia skin
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="8">
+	  <p>Tanned, dried, scraped obsidia fauna skin. It is tough, strong, but insulates bad.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Textiles</p>
+	</td>
+	<td>
+	  <p><b>Stuff Categories</b></p>
+	</td>
+	<td>
+	  <p>Leathers</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>3.0</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.06 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Beauty</b></p>
+	</td>
+	<td>
+	  <p>-4</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>150</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>1.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>50%</p>
+	</td>
+	<td colspan="2" />
+  </tr> 
+  <tr>
+	<td colspan="10">
+	  <p>Stat Modifiers:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Armor - Sharp</b></p>
+	</td>
+	<td>
+	  <p>x1.7</p>
+	</td>
+	<td>
+	  <p><b>Armor - Blunt</b></p>
+	</td>
+	<td>
+	  <p>x0.6</p>
+	</td>
+	<td>
+	  <p><b>Armor - Heat</b></p>
+	</td>
+	<td>
+	  <p>x0.6</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Cold (°C)</b></p>
+	</td>
+	<td>
+	  <p>+2</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Heat (°C)</b></p>
+	</td>
+	<td>
+	  <p>+2</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Work To Make Factor</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Work To Build Factor</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Max Hit Points</b></p>
+	</td>
+	<td>
+	  <p>x2.25</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>x0.5</p>
+	</td>
+	<td>
+	  <p><b>Beauty Factor</b></p>
+	</td>
+	<td>
+	  <p>x1.0</p>
+	</td>
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> Type of textiles produced when a cook butchers: Sharkaradon, Ogren or Elder Ogren
+
+# Obsidia synthleather
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="8">
+	  <p>Lightweight, thin obsidia fauna leather. It is very fragile and weak, but at the same time it perfectly protects against temperature and is incredibly beautiful.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Textiles</p>
+	</td>
+	<td>
+	  <p><b>Stuff Categories</b></p>
+	</td>
+	<td>
+	  <p>Leathers</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>11.5</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.03 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Beauty</b></p>
+	</td>
+	<td>
+	  <p>-4</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>65</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>1.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>40%</p>
+	</td>
+	<td colspan="2" />
+  </tr> 
+  <tr>
+	<td colspan="10">
+	  <p>Stat Modifiers:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Armor - Sharp</b></p>
+	</td>
+	<td>
+	  <p>x0.45</p>
+	</td>
+	<td>
+	  <p><b>Armor - Blunt</b></p>
+	</td>
+	<td>
+	  <p>x0.45</p>
+	</td>
+	<td>
+	  <p><b>Armor - Heat</b></p>
+	</td>
+	<td>
+	  <p>x1.25</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Cold (°C)</b></p>
+	</td>
+	<td>
+	  <p>+55</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Heat (°C)</b></p>
+	</td>
+	<td>
+	  <p>+55</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Work To Make Factor</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Work To Build Factor</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Max Hit Points</b></p>
+	</td>
+	<td>
+	  <p>x0.75</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>x0.5</p>
+	</td>
+	<td>
+	  <p><b>Beauty Factor</b></p>
+	</td>
+	<td>
+	  <p>x12.5</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Beauty Offset</b></p>
+	</td>
+	<td>
+	  <p>+20</p>
+	</td>
+	<td colspan="8" />
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> Type of textiles produced when a cook butchers: any Caterpillar or any Bruul
+
+# Insulated obsidia fur
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="8">
+	  <p>A soft furry pelt harvested from obsidia fauna. It is beautiful, very durable and insulates well against cold.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Textiles</p>
+	</td>
+	<td>
+	  <p><b>Stuff Categories</b></p>
+	</td>
+	<td>
+	  <p>Leathers</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>4.5</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.03 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Beauty</b></p>
+	</td>
+	<td>
+	  <p>-4</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>1.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>100%</p>
+	</td>
+	<td colspan="2" />
+  </tr> 
+  <tr>
+	<td colspan="10">
+	  <p>Stat Modifiers:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Armor - Sharp</b></p>
+	</td>
+	<td>
+	  <p>x1.3</p>
+	</td>
+	<td>
+	  <p><b>Armor - Blunt</b></p>
+	</td>
+	<td>
+	  <p>x0.28</p>
+	</td>
+	<td>
+	  <p><b>Armor - Heat</b></p>
+	</td>
+	<td>
+	  <p>x1.5</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Cold (°C)</b></p>
+	</td>
+	<td>
+	  <p>+38</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Heat (°C)</b></p>
+	</td>
+	<td>
+	  <p>+28</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Work To Make Factor</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Work To Build Factor</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Max Hit Points</b></p>
+	</td>
+	<td>
+	  <p>x1.75</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>x1.0</p>
+	</td>
+	<td>
+	  <p><b>Beauty Factor</b></p>
+	</td>
+	<td>
+	  <p>x3.5</p>
+	</td>
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> Type of textiles produced when a cook butchers: Rosner, Direwolf or Elder Direwolf
+
+# Luxurious obsidia fur
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="8">
+	  <p>A soft furry pelt harvested from obsidia fauna. It is very beautiful, durable and insulates well against heat.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Textiles</p>
+	</td>
+	<td>
+	  <p><b>Stuff Categories</b></p>
+	</td>
+	<td>
+	  <p>Leathers</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>6.5</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.03 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Beauty</b></p>
+	</td>
+	<td>
+	  <p>-4</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>1.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>100%</p>
+	</td>
+	<td colspan="2" />
+  </tr> 
+  <tr>
+	<td colspan="10">
+	  <p>Stat Modifiers:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Armor - Sharp</b></p>
+	</td>
+	<td>
+	  <p>x1.05</p>
+	</td>
+	<td>
+	  <p><b>Armor - Blunt</b></p>
+	</td>
+	<td>
+	  <p>x0.2</p>
+	</td>
+	<td>
+	  <p><b>Armor - Heat</b></p>
+	</td>
+	<td>
+	  <p>x1.75</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Cold (°C)</b></p>
+	</td>
+	<td>
+	  <p>+25</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Heat (°C)</b></p>
+	</td>
+	<td>
+	  <p>+40</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Work To Make Factor</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Work To Build Factor</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Max Hit Points</b></p>
+	</td>
+	<td>
+	  <p>x1.75</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>x1.0</p>
+	</td>
+	<td>
+	  <p><b>Beauty Factor</b></p>
+	</td>
+	<td>
+	  <p>x6.5</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Beauty Offset</b></p>
+	</td>
+	<td>
+	  <p>+10</p>
+	</td>
+	<td colspan="8" />
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> Type of textiles produced when a cook butchers: Hootie or Astrinx
+
+# Thermal obsidia scale
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="8">
+	  <p>Tanned obsidia fauna leather. Very beautiful, strong and protects well from the heat.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Textiles</p>
+	</td>
+	<td>
+	  <p><b>Stuff Categories</b></p>
+	</td>
+	<td>
+	  <p>Leathers</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>8</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.03 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Beauty</b></p>
+	</td>
+	<td>
+	  <p>-4</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>1.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>100%</p>
+	</td>
+	<td colspan="2" />
+  </tr> 
+  <tr>
+	<td colspan="10">
+	  <p>Stat Modifiers:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Armor - Sharp</b></p>
+	</td>
+	<td>
+	  <p>x1.2</p>
+	</td>
+	<td>
+	  <p><b>Armor - Blunt</b></p>
+	</td>
+	<td>
+	  <p>x0.3</p>
+	</td>
+	<td>
+	  <p><b>Armor - Heat</b></p>
+	</td>
+	<td>
+	  <p>x1.5</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Cold (°C)</b></p>
+	</td>
+	<td>
+	  <p>+28</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Heat (°C)</b></p>
+	</td>
+	<td>
+	  <p>+38</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Work To Make Factor</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Work To Build Factor</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Max Hit Points</b></p>
+	</td>
+	<td>
+	  <p>x1.75</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>x1.0</p>
+	</td>
+	<td>
+	  <p><b>Beauty Factor</b></p>
+	</td>
+	<td>
+	  <p>x5.0</p>
+	</td>
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> Type of textiles produced when a cook butchers: Snapper, any Scorpid, Raptor or Elder Raptor
+
+# Obsidian synthweave
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="8">
+	  <p>Fabric synthesized from Obsidian. Synthweave is similar in properties to the original.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Textiles</p>
+	</td>
+	<td>
+	  <p><b>Stuff Categories</b></p>
+	</td>
+	<td>
+	  <ul>
+	    <li>Fabric</li>
+		<li>Leathery</li>
+	  </ul>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>10.5</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.1 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Beauty</b></p>
+	</td>
+	<td>
+	  <p>-4</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>150</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>50%</p>
+	</td>
+	<td colspan="2" />
+  </tr> 
+  <tr>
+	<td colspan="10">
+	  <p>Stat Modifiers:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Armor - Sharp</b></p>
+	</td>
+	<td>
+	  <p>x1.25</p>
+	</td>
+	<td>
+	  <p><b>Armor - Blunt</b></p>
+	</td>
+	<td>
+	  <p>x0.75</p>
+	</td>
+	<td>
+	  <p><b>Armor - Heat</b></p>
+	</td>
+	<td>
+	  <p>x1.2</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Cold (°C)</b></p>
+	</td>
+	<td>
+	  <p>+10</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Heat (°C)</b></p>
+	</td>
+	<td>
+	  <p>+10</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Work To Make Factor</b></p>
+	</td>
+	<td>
+	  <p>x1.5</p>
+	</td>
+	<td>
+	  <p><b>Work To Build Factor</b></p>
+	</td>
+	<td>
+	  <p>x1.5</p>
+	</td>
+	<td>
+	  <p><b>Max Hit Points</b></p>
+	</td>
+	<td>
+	  <p>x1.5</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>x0.25</p>
+	</td>
+	<td>
+	  <p><b>Beauty Factor</b></p>
+	</td>
+	<td>
+	  <p>x5.0</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p>Synthesis Printer</p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>OE - Adv. Synthesis</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>1500</p>
+	</td>
+	<td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>General Labor Speed</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>Intellectual: 12+</li>
+		<li>Crafting: 12+</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>5x Resources to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>5x Mooncloth</li>
+		<li>1x Syntherius</li>
+		<li>1x Obsidian</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+# Mythril synthweave
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="8">
+	  <p>Fabric synthesized from Mythril. Synthweave is similar in properties to the original.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Textiles</p>
+	</td>
+	<td>
+	  <p><b>Stuff Categories</b></p>
+	</td>
+	<td>
+	  <ul>
+	    <li>Fabric</li>
+		<li>Leathery</li>
+	  </ul>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>15.5</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.05 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Beauty</b></p>
+	</td>
+	<td>
+	  <p>-4</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>150</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>50%</p>
+	</td>
+	<td colspan="2" />
+  </tr> 
+  <tr>
+	<td colspan="10">
+	  <p>Stat Modifiers:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Armor - Sharp</b></p>
+	</td>
+	<td>
+	  <p>x0.7</p>
+	</td>
+	<td>
+	  <p><b>Armor - Blunt</b></p>
+	</td>
+	<td>
+	  <p>x0.35</p>
+	</td>
+	<td>
+	  <p><b>Armor - Heat</b></p>
+	</td>
+	<td>
+	  <p>x0.45</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Cold (°C)</b></p>
+	</td>
+	<td>
+	  <p>+10</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Heat (°C)</b></p>
+	</td>
+	<td>
+	  <p>+10</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Work To Make Factor</b></p>
+	</td>
+	<td>
+	  <p>x1.5</p>
+	</td>
+	<td>
+	  <p><b>Work To Build Factor</b></p>
+	</td>
+	<td>
+	  <p>x1.5</p>
+	</td>
+	<td>
+	  <p><b>Max Hit Points</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>x0.25</p>
+	</td>
+	<td>
+	  <p><b>Beauty Factor</b></p>
+	</td>
+	<td>
+	  <p>x10.0</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Beauty Offset</b></p>
+	</td>
+	<td>
+	  <p>+25</p>
+	</td>
+	<td colspan="8" />
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p>Synthesis Printer</p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>OE - Adv. Synthesis</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>1500</p>
+	</td>
+	<td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>General Labor Speed</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>Intellectual: 12+</li>
+		<li>Crafting: 12+</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>5x Resources to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>5x Mooncloth</li>
+		<li>1x Syntherius</li>
+		<li>1x Mythril</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+# Platinum synthweave
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="8">
+	  <p>Fabric synthesized from Platinum. Synthweave is similar in properties to the original.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Textiles</p>
+	</td>
+	<td>
+	  <p><b>Stuff Categories</b></p>
+	</td>
+	<td>
+	  <ul>
+	    <li>Fabric</li>
+		<li>Leathery</li>
+	  </ul>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>12.5</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.05 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Beauty</b></p>
+	</td>
+	<td>
+	  <p>-4</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>150</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>50%</p>
+	</td>
+	<td colspan="2" />
+  </tr> 
+  <tr>
+	<td colspan="10">
+	  <p>Stat Modifiers:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Armor - Sharp</b></p>
+	</td>
+	<td>
+	  <p>x0.65</p>
+	</td>
+	<td>
+	  <p><b>Armor - Blunt</b></p>
+	</td>
+	<td>
+	  <p>x0.3</p>
+	</td>
+	<td>
+	  <p><b>Armor - Heat</b></p>
+	</td>
+	<td>
+	  <p>x0.5</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Cold (°C)</b></p>
+	</td>
+	<td>
+	  <p>+10</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Heat (°C)</b></p>
+	</td>
+	<td>
+	  <p>+10</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Work To Make Factor</b></p>
+	</td>
+	<td>
+	  <p>x1.5</p>
+	</td>
+	<td>
+	  <p><b>Work To Build Factor</b></p>
+	</td>
+	<td>
+	  <p>x1.5</p>
+	</td>
+	<td>
+	  <p><b>Max Hit Points</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>x0.25</p>
+	</td>
+	<td>
+	  <p><b>Beauty Factor</b></p>
+	</td>
+	<td>
+	  <p>x8.0</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Beauty Offset</b></p>
+	</td>
+	<td>
+	  <p>+10</p>
+	</td>
+	<td colspan="8" />
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p>Synthesis Printer</p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>OE - Adv. Synthesis</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>1500</p>
+	</td>
+	<td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>General Labor Speed</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>Intellectual: 12+</li>
+		<li>Crafting: 12+</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>5x Resources to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>5x Mooncloth</li>
+		<li>1x Syntherius</li>
+		<li>1x Platinum</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+# Empyrium synthweave
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="8">
+	  <p>Fabric synthesized from Empyrium. Synthweave is similar in properties to the original.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Textiles</p>
+	</td>
+	<td>
+	  <p><b>Stuff Categories</b></p>
+	</td>
+	<td>
+	  <ul>
+	    <li>Fabric</li>
+		<li>Leathery</li>
+	  </ul>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>22.5</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.1 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Beauty</b></p>
+	</td>
+	<td>
+	  <p>-4</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>150</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>25%</p>
+	</td>
+	<td colspan="2" />
+  </tr> 
+  <tr>
+	<td colspan="10">
+	  <p>Stat Modifiers:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Armor - Sharp</b></p>
+	</td>
+	<td>
+	  <p>x1.45</p>
+	</td>
+	<td>
+	  <p><b>Armor - Blunt</b></p>
+	</td>
+	<td>
+	  <p>x0.95</p>
+	</td>
+	<td>
+	  <p><b>Armor - Heat</b></p>
+	</td>
+	<td>
+	  <p>x1.3</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Cold (°C)</b></p>
+	</td>
+	<td>
+	  <p>+14</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Heat (°C)</b></p>
+	</td>
+	<td>
+	  <p>+14</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Work To Make Factor</b></p>
+	</td>
+	<td>
+	  <p>x2</p>
+	</td>
+	<td>
+	  <p><b>Work To Build Factor</b></p>
+	</td>
+	<td>
+	  <p>x2</p>
+	</td>
+	<td>
+	  <p><b>Max Hit Points</b></p>
+	</td>
+	<td>
+	  <p>x2.5</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>x0.2</p>
+	</td>
+	<td>
+	  <p><b>Beauty Factor</b></p>
+	</td>
+	<td>
+	  <p>x7.0</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Beauty Offset</b></p>
+	</td>
+	<td>
+	  <p>+8</p>
+	</td>
+	<td colspan="8" />
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p>Synthesis Printer</p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>OE - Adv. Synthesis</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>1500</p>
+	</td>
+	<td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>General Labor Speed</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>Intellectual: 12+</li>
+		<li>Crafting: 12+</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>5x Resources to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>5x Mooncloth</li>
+		<li>1x Syntherius</li>
+		<li>1x Empyrium</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+# Orichalcum synthweave
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="8">
+	  <p>Fabric synthesized from Orichalcum. Synthweave is similar in properties to the original.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Textiles</p>
+	</td>
+	<td>
+	  <p><b>Stuff Categories</b></p>
+	</td>
+	<td>
+	  <ul>
+	    <li>Fabric</li>
+		<li>Leathery</li>
+	  </ul>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>27.5</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.05 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Beauty</b></p>
+	</td>
+	<td>
+	  <p>-4</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>150</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>25%</p>
+	</td>
+	<td colspan="2" />
+  </tr> 
+  <tr>
+	<td colspan="10">
+	  <p>Stat Modifiers:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Armor - Sharp</b></p>
+	</td>
+	<td>
+	  <p>x0.8</p>
+	</td>
+	<td>
+	  <p><b>Armor - Blunt</b></p>
+	</td>
+	<td>
+	  <p>x0.5</p>
+	</td>
+	<td>
+	  <p><b>Armor - Heat</b></p>
+	</td>
+	<td>
+	  <p>x0.6</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Cold (°C)</b></p>
+	</td>
+	<td>
+	  <p>+14</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Heat (°C)</b></p>
+	</td>
+	<td>
+	  <p>+14</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Work To Make Factor</b></p>
+	</td>
+	<td>
+	  <p>x1.75</p>
+	</td>
+	<td>
+	  <p><b>Work To Build Factor</b></p>
+	</td>
+	<td>
+	  <p>x1.75</p>
+	</td>
+	<td>
+	  <p><b>Max Hit Points</b></p>
+	</td>
+	<td>
+	  <p>x1.25</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>x0.2</p>
+	</td>
+	<td>
+	  <p><b>Beauty Factor</b></p>
+	</td>
+	<td>
+	  <p>x12.0</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Beauty Offset</b></p>
+	</td>
+	<td>
+	  <p>+30</p>
+	</td>
+	<td colspan="8" />
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p>Synthesis Printer</p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>OE - Adv. Synthesis</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>1500</p>
+	</td>
+	<td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>General Labor Speed</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>Intellectual: 12+</li>
+		<li>Crafting: 12+</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>5x Resources to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>5x Mooncloth</li>
+		<li>1x Syntherius</li>
+		<li>1x Orichalcum</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
