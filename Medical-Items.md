@@ -39,7 +39,7 @@
 	<td>
 	  <p>0.1 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
