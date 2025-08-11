@@ -126,7 +126,7 @@
 	  <p><b>Max Hit Points</b></p>
 	</td>
 	<td>
-	  <p>x2.0</p>
+	  <p>x2</p>
 	</td>
 	<td>
 	  <p><b>Flammability</b></p>
@@ -138,7 +138,7 @@
 	  <p><b>Beauty Factor</b></p>
 	</td>
 	<td>
-	  <p>x4.0</p>
+	  <p>x4</p>
 	</td>
   </tr>
 </table>
@@ -178,7 +178,7 @@
 	  <p><b>Market Value</b></p>
 	</td>
 	<td>
-	  <p>3.0</p>
+	  <p>3</p>
 	</td>
 	<td>
 	  <p><b>Stack Limit</b></p>
@@ -286,7 +286,7 @@
 	  <p><b>Beauty Factor</b></p>
 	</td>
 	<td>
-	  <p>x1.0</p>
+	  <p>x1</p>
 	</td>
   </tr>
 </table>
@@ -585,7 +585,7 @@
 	  <p><b>Flammability</b></p>
 	</td>
 	<td>
-	  <p>x1.0</p>
+	  <p>x1</p>
 	</td>
 	<td>
 	  <p><b>Beauty Factor</b></p>
@@ -733,7 +733,7 @@
 	  <p><b>Flammability</b></p>
 	</td>
 	<td>
-	  <p>x1.0</p>
+	  <p>x1</p>
 	</td>
 	<td>
 	  <p><b>Beauty Factor</b></p>
@@ -750,6 +750,118 @@
 	  <p>+10</p>
 	</td>
 	<td colspan="8" />
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Quality Stat Modifiers:</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="2">
+	  <p><b>Quality</b></p>
+	</td>
+	<td>
+	  <p>Awful</p>
+	</td>
+	<td>
+	  <p>Poor</p>
+	</td>
+	<td>
+	  <p>Normal</p>
+	</td>
+	<td>
+	  <p>Good</p>
+	</td>
+	<td>
+	  <p>Excellent</p>
+	</td>
+	<td>
+	  <p>Masterwork</p>
+	</td>
+	<td>
+	  <p>Legendary</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="2">
+	  <p>Psychic Sensitivity</p>
+	</td>
+	<td>
+	  <p>x1.1</p>
+	</td>
+	<td>
+	  <p>x1.15</p>
+	</td>
+	<td>
+	  <p>x1.2</p>
+	</td>
+	<td>
+	  <p>x1.25</p>
+	</td>
+	<td>
+	  <p>x1.3</p>
+	</td>
+	<td>
+	  <p>x1.35</p>
+	</td>
+	<td>
+	  <p>x1.4</p>
+	</td>
+	<td />
+  </tr>
+  <tr>
+	<td colspan="2">
+	  <p>Neural Heat Limit</p>
+	</td>
+	<td>
+	  <p>10</p>
+	</td>
+	<td>
+	  <p>12</p>
+	</td>
+	<td>
+	  <p>15</p>
+	</td>
+	<td>
+	  <p>17</p>
+	</td>
+	<td>
+	  <p>19</p>
+	</td>
+	<td>
+	  <p>22</p>
+	</td>
+	<td>
+	  <p>25</p>
+	</td>
+	<td />
+  </tr>
+  <tr>
+	<td colspan="2">
+	  <p>Neural Heat Recover Rate</p>
+	</td>
+	<td>
+	  <p>0.066</p>
+	</td>
+	<td>
+	  <p>0.066</p>
+	</td>
+	<td>
+	  <p>0.066</p>
+	</td>
+	<td>
+	  <p>0.083</p>
+	</td>
+	<td>
+	  <p>0.083</p>
+	</td>
+	<td>
+	  <p>0.083</p>
+	</td>
+	<td>
+	  <p>0.091</p>
+	</td>
+	<td />
   </tr>
 </table>
 
@@ -890,13 +1002,13 @@
 	  <p><b>Flammability</b></p>
 	</td>
 	<td>
-	  <p>x1.0</p>
+	  <p>x1</p>
 	</td>
 	<td>
 	  <p><b>Beauty Factor</b></p>
 	</td>
 	<td>
-	  <p>x5.0</p>
+	  <p>x5</p>
 	</td>
   </tr>
 </table>
@@ -1047,7 +1159,7 @@
 	  <p><b>Beauty Factor</b></p>
 	</td>
 	<td>
-	  <p>x5.0</p>
+	  <p>x5</p>
 	</td>
   </tr>
   <tr>
@@ -1250,7 +1362,7 @@
 	  <p><b>Beauty Factor</b></p>
 	</td>
 	<td>
-	  <p>x10.0</p>
+	  <p>x10</p>
 	</td>
   </tr>
   <tr>
@@ -1261,6 +1373,119 @@
 	  <p>+25</p>
 	</td>
 	<td colspan="8" />
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Quality Stat Modifiers:</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="2">
+	  <p><b>Quality</b></p>
+	</td>
+	<td>
+	  <p>Awful</p>
+	</td>
+	<td>
+	  <p>Poor</p>
+	</td>
+	<td>
+	  <p>Normal</p>
+	</td>
+	<td>
+	  <p>Good</p>
+	</td>
+	<td>
+	  <p>Excellent</p>
+	</td>
+	<td>
+	  <p>Masterwork</p>
+	</td>
+	<td>
+	  <p>Legendary</p>
+	</td>
+	<td />
+  </tr>
+  <tr>
+	<td colspan="2">
+	  <p>Psychic Sensitivity</p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p>x1.05</p>
+	</td>
+	<td>
+	  <p>x1.1</p>
+	</td>
+	<td>
+	  <p>x1.15</p>
+	</td>
+	<td>
+	  <p>x1.2</p>
+	</td>
+	<td>
+	  <p>x1.25</p>
+	</td>
+	<td>
+	  <p>x1.3</p>
+	</td>
+	<td />
+  </tr>
+  <tr>
+	<td colspan="2">
+	  <p>Neural Heat Limit</p>
+	</td>
+	<td>
+	  <p>6</p>
+	</td>
+	<td>
+	  <p>8</p>
+	</td>
+	<td>
+	  <p>10</p>
+	</td>
+	<td>
+	  <p>13</p>
+	</td>
+	<td>
+	  <p>15</p>
+	</td>
+	<td>
+	  <p>17</p>
+	</td>
+	<td>
+	  <p>20</p>
+	</td>
+	<td />
+  </tr>
+  <tr>
+	<td colspan="2">
+	  <p>Neural Heat Recover Rate</p>
+	</td>
+	<td>
+	  <p>0.05</p>
+	</td>
+	<td>
+	  <p>0.05</p>
+	</td>
+	<td>
+	  <p>0.05</p>
+	</td>
+	<td>
+	  <p>0.066</p>
+	</td>
+	<td>
+	  <p>0.066</p>
+	</td>
+	<td>
+	  <p>0.066</p>
+	</td>
+	<td>
+	  <p>0.083</p>
+	</td>
+	<td />
   </tr>
   <tr>
 	<td colspan="10">
@@ -1462,7 +1687,7 @@
 	  <p><b>Beauty Factor</b></p>
 	</td>
 	<td>
-	  <p>x8.0</p>
+	  <p>x8</p>
 	</td>
   </tr>
   <tr>
@@ -1674,7 +1899,7 @@
 	  <p><b>Beauty Factor</b></p>
 	</td>
 	<td>
-	  <p>x7.0</p>
+	  <p>x7</p>
 	</td>
   </tr>
   <tr>
@@ -1886,7 +2111,7 @@
 	  <p><b>Beauty Factor</b></p>
 	</td>
 	<td>
-	  <p>x12.0</p>
+	  <p>x12</p>
 	</td>
   </tr>
   <tr>
@@ -1897,6 +2122,118 @@
 	  <p>+30</p>
 	</td>
 	<td colspan="8" />
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Quality Stat Modifiers:</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="2">
+	  <p><b>Quality</b></p>
+	</td>
+	<td>
+	  <p>Awful</p>
+	</td>
+	<td>
+	  <p>Poor</p>
+	</td>
+	<td>
+	  <p>Normal</p>
+	</td>
+	<td>
+	  <p>Good</p>
+	</td>
+	<td>
+	  <p>Excellent</p>
+	</td>
+	<td>
+	  <p>Masterwork</p>
+	</td>
+	<td>
+	  <p>Legendary</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="2">
+	  <p>Psychic Sensitivity</p>
+	</td>
+	<td>
+	  <p>x1.05</p>
+	</td>
+	<td>
+	  <p>x1.1</p>
+	</td>
+	<td>
+	  <p>x1.15</p>
+	</td>
+	<td>
+	  <p>x1.2</p>
+	</td>
+	<td>
+	  <p>x1.25</p>
+	</td>
+	<td>
+	  <p>x1.3</p>
+	</td>
+	<td>
+	  <p>x1.35</p>
+	</td>
+	<td />
+  </tr>
+  <tr>
+	<td colspan="2">
+	  <p>Neural Heat Limit</p>
+	</td>
+	<td>
+	  <p>8</p>
+	</td>
+	<td>
+	  <p>10</p>
+	</td>
+	<td>
+	  <p>12</p>
+	</td>
+	<td>
+	  <p>15</p>
+	</td>
+	<td>
+	  <p>17</p>
+	</td>
+	<td>
+	  <p>19</p>
+	</td>
+	<td>
+	  <p>22</p>
+	</td>
+	<td />
+  </tr>
+  <tr>
+	<td colspan="2">
+	  <p>Neural Heat Recover Rate</p>
+	</td>
+	<td>
+	  <p>0.05</p>
+	</td>
+	<td>
+	  <p>0.05</p>
+	</td>
+	<td>
+	  <p>0.05</p>
+	</td>
+	<td>
+	  <p>0.066</p>
+	</td>
+	<td>
+	  <p>0.066</p>
+	</td>
+	<td>
+	  <p>0.066</p>
+	</td>
+	<td>
+	  <p>0.083</p>
+	</td>
+	<td />
   </tr>
   <tr>
 	<td colspan="10">
