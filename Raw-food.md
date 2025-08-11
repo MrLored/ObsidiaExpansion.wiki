@@ -1,6 +1,5 @@
-# Raw food
-## Vegetarian
-### Jumy berries
+# Vegetarian
+## Jumy berries
 <table>
   <tr>
     <td colspan="2">
@@ -103,7 +102,7 @@
 > [!IMPORTANT]
 > Acquired by growing and harvesting: Jumy or Jumy Bush
 
-### Pearlapple fruit
+## Pearlapple fruit
 <table>
   <tr>
     <td colspan="2">
@@ -206,7 +205,7 @@
 > [!IMPORTANT]
 > Acquired by growing and harvesting: Pearlapple Tree
 
-### <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Pearlpeach fruit
+## <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Pearlpeach fruit
 <table>
   <tr>
     <td colspan="2">
@@ -309,8 +308,8 @@
 > [!IMPORTANT]
 > Acquired by growing and harvesting: Pearlpeach Tree
 
-## Hootie eggs
-### Hootie egg (unfert.)
+# Hootie eggs
+## Hootie egg (unfert.)
 <table>
   <tr>
     <td colspan="2">
@@ -410,7 +409,7 @@
   </tr>
 </table>
 
-### Hootie egg (fert.)
+## Hootie egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -513,8 +512,8 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Hootie
 
-## Snapper caviar
-### Snapper caviar (unfert.)
+# Snapper caviar
+## Snapper caviar (unfert.)
 <table>
   <tr>
     <td colspan="2">
@@ -614,7 +613,7 @@
   </tr>
 </table>
 
-### Snapper caviar (fert.)
+## Snapper caviar (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -717,8 +716,8 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Snapper
 
-## Bruul caviar
-### Bruul caviar (unfert.)
+# Bruul caviar
+## Bruul caviar (unfert.)
 <table>
   <tr>
     <td colspan="2">
@@ -821,7 +820,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Bruul (Any kind)
 
-### Acid Bruul caviar (fert.)
+## Acid Bruul caviar (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -924,7 +923,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Acid Bruul
 
-### Cryo Bruul caviar (fert.)
+## Cryo Bruul caviar (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1027,7 +1026,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Cryo Bruul
 
-### Fire Bruul caviar (fert.)
+## Fire Bruul caviar (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1130,7 +1129,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Fire Bruul
 
-### EMP Bruul caviar (fert.)
+## EMP Bruul caviar (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1233,8 +1232,8 @@
 > [!IMPORTANT]
 > Types of egg laid by female: EMP Bruul
 
-## Raptor eggs
-### Raptor egg (unfert.)
+# Raptor eggs
+## Raptor egg (unfert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1334,7 +1333,7 @@
   </tr>
 </table>
 
-### Raptor egg (fert.)
+## Raptor egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1437,7 +1436,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Raptor
 
-### Elder Raptor egg (unfert.)
+## Elder Raptor egg (unfert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1537,7 +1536,7 @@
   </tr>
 </table>
 
-### Elder Raptor egg (fert.)
+## Elder Raptor egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1640,8 +1639,8 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Elder Raptor
 
-## Tionant eggs
-### Tionant egg (unfert.)
+# Tionant eggs
+## Tionant egg (unfert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1744,7 +1743,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Bruul (Any kind)
 
-### Blue Tionant egg (fert.)
+## Blue Tionant egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1847,7 +1846,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Blue tionant
 
-### Green Tionant egg (fert.)
+## Green Tionant egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -1950,7 +1949,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Green tionant
 
-### Red Tionant egg (fert.)
+## Red Tionant egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -2053,7 +2052,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Red tionant
 
-### Yellow Tionant egg (fert.)
+## Yellow Tionant egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -2156,7 +2155,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Yellow tionant
 
-### Elder Tionant egg (unfert.)
+## Elder Tionant egg (unfert.)
 <table>
   <tr>
     <td colspan="2">
@@ -2259,7 +2258,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Elder Tionant (Any kind)
 
-### Elder Blue Tionant egg (fert.)
+## Elder Blue Tionant egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -2362,7 +2361,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Elder Blue tionant
 
-### Elder Green Tionant egg (fert.)
+## Elder Green Tionant egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -2465,7 +2464,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Elder Green tionant
 
-### Elder Red Tionant egg (fert.)
+## Elder Red Tionant egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -2568,7 +2567,7 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Elder Red tionant
 
-### Elder Yellow Tionant egg (fert.)
+## Elder Yellow Tionant egg (fert.)
 <table>
   <tr>
     <td colspan="2">
@@ -2671,8 +2670,8 @@
 > [!IMPORTANT]
 > Types of egg laid by female: Elder Yellow tionant
 
-## Tionant jelly
-### Green Tionant Jelly
+# Tionant jelly
+## Green Tionant Jelly
 <table>
   <tr>
     <td colspan="2">
@@ -2775,7 +2774,7 @@
 > [!IMPORTANT]
 > An animal product and raw food obtained from tamed adult: Green Tionant or Elder Green Tionant
 
-### Red Tionant Jelly
+## Red Tionant Jelly
 <table>
   <tr>
     <td colspan="2">
@@ -2878,7 +2877,7 @@
 > [!IMPORTANT]
 > An animal product and raw food obtained from tamed adult: Red Tionant or Elder Red Tionant
 
-### Yellow Tionant Jelly
+## Yellow Tionant Jelly
 <table>
   <tr>
     <td colspan="2">
