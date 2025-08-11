@@ -2773,7 +2773,7 @@
 </table>
 
 > [!IMPORTANT]
-> An animal product and raw food obtained from tamed adult female: Green Tionant or Elder Green Tionant
+> An animal product and raw food obtained from tamed adult: Green Tionant or Elder Green Tionant
 
 ### Red Tionant Jelly
 <table>
@@ -2876,7 +2876,7 @@
 </table>
 
 > [!IMPORTANT]
-> An animal product and raw food obtained from tamed adult female: Red Tionant or Elder Red Tionant
+> An animal product and raw food obtained from tamed adult: Red Tionant or Elder Red Tionant
 
 ### Yellow Tionant Jelly
 <table>
@@ -2979,4 +2979,4 @@
 </table>
 
 > [!IMPORTANT]
-> An animal product and raw food obtained from tamed adult female: Yellow Tionant or Elder Yellow Tionant
+> An animal product and raw food obtained from tamed adult: Yellow Tionant or Elder Yellow Tionant
