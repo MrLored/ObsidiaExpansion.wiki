@@ -56,7 +56,7 @@
 	  <p><b>HP</b></p>
 	</td>
 	<td>
-	  <p>150</p>
+	  <p>∞</p>
 	</td>
 	<td>
 	  <p><b>Flammability</b></p>
@@ -140,7 +140,7 @@
 	  <p><b>Max Hit Points</b></p>
 	</td>
 	<td>
-	  <p>x3.0</p>
+	  <p>x3</p>
 	</td>
 	<td>
 	  <p><b>Flammability</b></p>
@@ -152,7 +152,7 @@
 	  <p><b>Beauty Factor</b></p>
 	</td>
 	<td>
-	  <p>x2.0</p>
+	  <p>x2</p>
 	</td>
 	<td>
 	  <p><b>Door Opening Speed</b></p>
@@ -164,7 +164,72 @@
 	  <p><b>Rest Effectiveness</b></p>
 	</td>
 	<td>
-	  <p>x1.0</p>
+	  <p>x1</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p>Synthesis Printer</p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>OE - Synthesis</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>1000</p>
+	</td>
+	<td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>General Labor Speed</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>Intellectual: 6+</li>
+		<li>Crafting: 10+</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>5x Resources to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>5x Syntherius</li>
+		<li>1x Obsidian</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>10x Resources to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>10x Syntherius</li>
+		<li>2x Obsidian</li>
+	  </ul>
 	</td>
   </tr>
   <tr>
@@ -244,7 +309,7 @@
 	  <p><b>HP</b></p>
 	</td>
 	<td>
-	  <p>150</p>
+	  <p>∞</p>
 	</td>
 	<td>
 	  <p><b>Flammability</b></p>
@@ -308,7 +373,7 @@
 	  <p><b>Melee Cooldown</b></p>
 	</td>
 	<td>
-	  <p>x1.0</p>
+	  <p>x1</p>
 	</td>
 	<td>
 	  <p><b>Work To Make Factor</b></p>
@@ -328,7 +393,7 @@
 	  <p><b>Max Hit Points</b></p>
 	</td>
 	<td>
-	  <p>x1.0</p>
+	  <p>x1</p>
 	</td>
 	<td>
 	  <p><b>Flammability</b></p>
@@ -340,7 +405,7 @@
 	  <p><b>Beauty Factor</b></p>
 	</td>
 	<td>
-	  <p>x8.0</p>
+	  <p>x8</p>
 	</td>
 	<td>
 	  <p><b>Door Opening Speed</b></p>
@@ -352,7 +417,7 @@
 	  <p><b>Rest Effectiveness</b></p>
 	</td>
 	<td>
-	  <p>x1.0</p>
+	  <p>x1</p>
 	</td>
   </tr>
   <tr>
@@ -476,6 +541,71 @@
 	</td>
 	<td />
   </tr>
+    <tr>
+	<td colspan="10">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p>Synthesis Printer</p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>OE - Synthesis</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>1000</p>
+	</td>
+	<td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>General Labor Speed</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>Intellectual: 6+</li>
+		<li>Crafting: 10+</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>5x Resources to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>5x Syntherius</li>
+		<li>1x Mythril</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>10x Resources to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>10x Syntherius</li>
+		<li>2x Mythril</li>
+	  </ul>
+	</td>
+  </tr>
   <tr>
 	<td colspan="10">
 	  <p>Building:</p>
@@ -553,7 +683,7 @@
 	  <p><b>HP</b></p>
 	</td>
 	<td>
-	  <p>150</p>
+	  <p>∞</p>
 	</td>
 	<td>
 	  <p><b>Flammability</b></p>
@@ -617,7 +747,7 @@
 	  <p><b>Melee Cooldown</b></p>
 	</td>
 	<td>
-	  <p>x1.0</p>
+	  <p>x1</p>
 	</td>
 	<td>
 	  <p><b>Work To Make Factor</b></p>
@@ -649,13 +779,13 @@
 	  <p><b>Beauty Factor</b></p>
 	</td>
 	<td>
-	  <p>x6.0</p>
+	  <p>x6</p>
 	</td>
 	<td>
 	  <p><b>Door Opening Speed</b></p>
 	</td>
 	<td>
-	  <p>x1.0</p>
+	  <p>x1</p>
 	</td>
 	<td>
 	  <p><b>Rest Effectiveness</b></p>
@@ -672,6 +802,71 @@
 	  <p>+10</p>
 	</td>
 	<td colspan="8" />
+  </tr>
+    <tr>
+	<td colspan="10">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p>Synthesis Printer</p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>OE - Synthesis</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>1000</p>
+	</td>
+	<td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>General Labor Speed</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>Intellectual: 6+</li>
+		<li>Crafting: 10+</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>5x Resources to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>5x Syntherius</li>
+		<li>1x Platinum</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>10x Resources to make</p>
+	</td>
+	<td colspan="8">
+	  <ul>
+	    <li>10x Syntherius</li>
+		<li>2x Platinum</li>
+	  </ul>
+	</td>
   </tr>
   <tr>
 	<td>
@@ -745,7 +940,7 @@
 	  <p><b>HP</b></p>
 	</td>
 	<td>
-	  <p>150</p>
+	  <p>∞</p>
 	</td>
 	<td>
 	  <p><b>Flammability</b></p>
@@ -771,7 +966,7 @@
 	  <p><b>Armor - Blunt</b></p>
 	</td>
 	<td>
-	  <p>x1.0</p>
+	  <p>x1</p>
 	</td>
 	<td>
 	  <p><b>Armor - Heat</b></p>
@@ -841,7 +1036,7 @@
 	  <p><b>Beauty Factor</b></p>
 	</td>
 	<td>
-	  <p>x3.0</p>
+	  <p>x3</p>
 	</td>
 	<td>
 	  <p><b>Door Opening Speed</b></p>
@@ -1006,7 +1201,7 @@
 	  <p><b>HP</b></p>
 	</td>
 	<td>
-	  <p>150</p>
+	  <p>∞</p>
 	</td>
 	<td>
 	  <p><b>Flammability</b></p>
@@ -1102,7 +1297,7 @@
 	  <p><b>Beauty Factor</b></p>
 	</td>
 	<td>
-	  <p>x10.0</p>
+	  <p>x10</p>
 	</td>
 	<td>
 	  <p><b>Door Opening Speed</b></p>
