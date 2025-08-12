@@ -128,7 +128,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>1x Platinum</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -263,7 +263,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>2x Platinum</li>
+	    <li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -417,8 +417,8 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>2x Platinum</li>
-		<li>1x Syntherius</li>
+	    <li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -568,8 +568,8 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>4x Platinum</li>
-		<li>2x Syntherius</li>
+	    <li>4x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
+		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -719,9 +719,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>20x Obsidian</li>
-		<li>10x Mythril</li>
-		<li>10x Syntherius</li>
+	    <li>20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
