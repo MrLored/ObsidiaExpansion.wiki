@@ -133,5 +133,5 @@
 
 > [!NOTE]
 > - Can be used to plant special: EGO tree
-> - Acquired by destruction: Weird pod
+> - Acquired by destruction: [Weird pod](https://github.com/MrLored/ObsidiaExpansion/wiki/Natural#weird-pod)
 > - Acquired by growing and harvesting: EGO pod
