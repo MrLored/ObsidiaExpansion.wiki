@@ -116,7 +116,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>5x Fungal wood</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Wood#fungal-wood">Fungal wood</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -239,7 +239,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>5x Dragonian wood</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Wood#dragonian-wood">Dragonian wood</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -377,7 +377,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>5x Obsidian</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -514,7 +514,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>5x Mythril</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -637,7 +637,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>5x Platinum</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -774,7 +774,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>5x Empyrium</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -911,7 +911,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>5x Orichalcum</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -1051,7 +1051,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>8x Obsidian</li>
+	    <li>8x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -1190,7 +1190,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>8x Mythril</li>
+	    <li>8x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -1315,7 +1315,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>8x Platinum</li>
+	    <li>8x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -1454,7 +1454,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>8x Empyrium</li>
+	    <li>8x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -1593,7 +1593,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>8x Orichalcum</li>
+	    <li>8x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a></li>
 	  </ul>
 	</td>
   </tr>
