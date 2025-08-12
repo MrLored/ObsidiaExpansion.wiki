@@ -177,7 +177,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -216,8 +216,8 @@
 	</td>
 	<td colspan="8">
 	  <ul>
-	    <li>5x Syntherius</li>
-		<li>1x Obsidian</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -227,8 +227,8 @@
 	</td>
 	<td colspan="8">
 	  <ul>
-	    <li>10x Syntherius</li>
-		<li>2x Obsidian</li>
+	    <li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -551,7 +551,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -590,8 +590,8 @@
 	</td>
 	<td colspan="8">
 	  <ul>
-	    <li>5x Syntherius</li>
-		<li>1x Mythril</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -601,8 +601,8 @@
 	</td>
 	<td colspan="8">
 	  <ul>
-	    <li>10x Syntherius</li>
-		<li>2x Mythril</li>
+	    <li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -813,7 +813,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -852,8 +852,8 @@
 	</td>
 	<td colspan="8">
 	  <ul>
-	    <li>5x Syntherius</li>
-		<li>1x Platinum</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -863,8 +863,8 @@
 	</td>
 	<td colspan="8">
 	  <ul>
-	    <li>10x Syntherius</li>
-		<li>2x Platinum</li>
+	    <li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -1070,7 +1070,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -1109,9 +1109,9 @@
 	</td>
 	<td colspan="8">
 	  <ul>
-	    <li>5x Syntherius</li>
-		<li>1x Obsidian</li>
-		<li>1x Platinum</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -1121,9 +1121,9 @@
 	</td>
 	<td colspan="8">
 	  <ul>
-	    <li>10x Syntherius</li>
-		<li>2x Obsidian</li>
-		<li>2x Platinum</li>
+	    <li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -1443,7 +1443,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -1482,9 +1482,9 @@
 	</td>
 	<td colspan="8">
 	  <ul>
-	    <li>5x Syntherius</li>
-		<li>1x Mythril</li>
-		<li>1x Platinum</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -1494,9 +1494,9 @@
 	</td>
 	<td colspan="8">
 	  <ul>
-	    <li>10x Syntherius</li>
-		<li>2x Mythril</li>
-		<li>2x Platinum</li>
+	    <li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
 	  </ul>
 	</td>
   </tr>
