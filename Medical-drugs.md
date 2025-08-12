@@ -90,7 +90,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -129,7 +129,7 @@
 	<td colspan="6">
 	  <ul>
 	    <li>2x Neutroamine</li>
-		<li>1x Syntherius</li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -252,7 +252,7 @@ Active cosmol immunostimulant in the bloodstream. Helps preventing infections be
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -293,8 +293,8 @@ Active cosmol immunostimulant in the bloodstream. Helps preventing infections be
 	  <ul>
 	    <li>4x Neutroamine</li>
 		<li>1x Luciferium</li>
-		<li>1x Cosmol</li>
-		<li>1x Syntherius</li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Medical-drugs#cosmol">Cosmol</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -412,7 +412,7 @@ Unique slugol compounds in the bloodstream. Slowly healing of wounds, removes sc
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -451,7 +451,7 @@ Unique slugol compounds in the bloodstream. Slowly healing of wounds, removes sc
 	<td colspan="6">
 	  <ul>
 	    <li>3x Neutroamine</li>
-		<li>1x Syntherius</li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
