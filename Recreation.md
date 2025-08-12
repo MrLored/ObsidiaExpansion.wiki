@@ -142,9 +142,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>75x Obsidian</li>
-		<li>25x Platinum</li>
-		<li>5x Syntherius</li>
+	    <li>75x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
+		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
