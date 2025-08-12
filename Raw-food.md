@@ -99,7 +99,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Acquired by growing and harvesting: Jumy or Jumy Bush
 
 ## Pearlapple fruit
@@ -202,7 +202,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Acquired by growing and harvesting: Pearlapple Tree
 
 ## <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Pearlpeach fruit
@@ -305,7 +305,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Acquired by growing and harvesting: Pearlpeach Tree
 
 # Hootie eggs
@@ -509,7 +509,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Hootie
 
 # Snapper caviar
@@ -713,7 +713,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Snapper
 
 # Bruul caviar
@@ -817,7 +817,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Bruul (Any kind)
 
 ## Acid Bruul caviar (fert.)
@@ -920,7 +920,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Acid Bruul
 
 ## Cryo Bruul caviar (fert.)
@@ -1023,7 +1023,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Cryo Bruul
 
 ## Fire Bruul caviar (fert.)
@@ -1126,7 +1126,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Fire Bruul
 
 ## EMP Bruul caviar (fert.)
@@ -1229,7 +1229,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: EMP Bruul
 
 # Raptor eggs
@@ -1433,7 +1433,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Raptor
 
 ## Elder Raptor egg (unfert.)
@@ -1636,7 +1636,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Elder Raptor
 
 # Tionant eggs
@@ -1740,7 +1740,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Bruul (Any kind)
 
 ## Blue Tionant egg (fert.)
@@ -1843,7 +1843,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Blue tionant
 
 ## Green Tionant egg (fert.)
@@ -1946,7 +1946,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Green tionant
 
 ## Red Tionant egg (fert.)
@@ -2049,7 +2049,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Red tionant
 
 ## Yellow Tionant egg (fert.)
@@ -2152,7 +2152,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Yellow tionant
 
 ## Elder Tionant egg (unfert.)
@@ -2255,7 +2255,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Elder Tionant (Any kind)
 
 ## Elder Blue Tionant egg (fert.)
@@ -2358,7 +2358,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Elder Blue tionant
 
 ## Elder Green Tionant egg (fert.)
@@ -2461,7 +2461,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Elder Green tionant
 
 ## Elder Red Tionant egg (fert.)
@@ -2564,7 +2564,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Elder Red tionant
 
 ## Elder Yellow Tionant egg (fert.)
@@ -2667,7 +2667,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Types of egg laid by female: Elder Yellow tionant
 
 # Tionant jelly
@@ -2771,7 +2771,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > An animal product and raw food obtained from tamed adult: Green Tionant or Elder Green Tionant
 
 ## Red Tionant Jelly
@@ -2874,7 +2874,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > An animal product and raw food obtained from tamed adult: Red Tionant or Elder Red Tionant
 
 ## Yellow Tionant Jelly
@@ -2977,5 +2977,5 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > An animal product and raw food obtained from tamed adult: Yellow Tionant or Elder Yellow Tionant
