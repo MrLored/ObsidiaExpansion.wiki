@@ -144,9 +144,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>25x Obsidian</li>
-		<li>25x Mythril</li>
-		<li>5x Syntherius</li>
+	    <li>25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -298,9 +298,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>200x Obsidian</li>
-		<li>75x Mythril</li>
-		<li>20x Syntherius</li>
+	    <li>200x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>75x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -452,9 +452,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>200x Obsidian</li>
-		<li>75x Mythril</li>
-		<li>20x Syntherius</li>
+	    <li>200x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>75x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -606,10 +606,10 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>350x Obsidian</li>
-		<li>150x Mythril</li>
-		<li>50x Syntherius</li>
-		<li>1x Persona kit</li>
+	    <li>350x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>150x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>50x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#persona-kit">Persona kit</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -761,9 +761,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>50x Obsidian</li>
-		<li>25x Mythril</li>
-		<li>25x Syntherius</li>
+	    <li>50x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -915,10 +915,10 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>50x Obsidian</li>
-		<li>50x Mythril</li>
-		<li>50x Syntherius</li>
-		<li>1x EGO Seed</li>
+	    <li>50x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>50x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>50x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#ego-seed">EGO seed</a></li>
 	  </ul>
 	</td>
   </tr>
