@@ -248,7 +248,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Tiles of Obsidian ore can be found on any map, but must be mined before they can be used.
 
 # Mythril
@@ -622,7 +622,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Tiles of Mythril ore can be found on any map, but must be mined before they can be used.
 
 # Platinum
@@ -879,7 +879,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Tiles of Platinum ore can be found on any map, but must be mined before they can be used.
 
 # Empyrium
