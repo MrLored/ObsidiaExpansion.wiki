@@ -62,7 +62,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > - Acquired by growing and harvesting: Syntherius tree or Syntherius root
 > - An animal product obtained from tamed adult: Syntherius slime or <img src="https://rimworldwiki.com/images/thumb/9/94/IdeologyIcon.png/16px-IdeologyIcon.png" />Syntherius dryad
 > - Acquired by decompresse: Compressed syntherius
@@ -131,7 +131,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > - Can be used to plant special: EGO tree
 > - Acquired by destruction: Weird pod
 > - Acquired by growing and harvesting: EGO pod
