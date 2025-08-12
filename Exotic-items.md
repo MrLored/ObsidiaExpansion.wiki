@@ -1,0 +1,615 @@
+# Compressed syntherius
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="6">
+	  <p>A batch of syntherius hermetically compressed into a special container for safe transportation and storage.</p>
+	  <p>For further use, be sure to decompresse it.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Exotic item</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>110</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>1</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>2 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>150</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>0%</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> - Decompress to obtain: x15 Syntherius
+> - Obtained through standard ways: Trade or Quests
+> - Obtained as reward for victory after activation: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Ancient obsidia beacon, <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Crimson arachna beacon or <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Fallen Legion beacon
+
+# Slime heart (Unconf.)
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="6">
+	  <p>A hyper-advanced slime core with correct configuration and the addition of materials it is able to grow a real slime. It's a lost technology from Obsidia, developed by mad scientist and slime master Rimuru Tempest.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Exotic item</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>135</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>5</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>2.0 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>25</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>0%</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> - Used to create a variety of Сonfigured variants of Slime hearts. With which you can grow your own Slimes.
+> - Obtained through standard ways: Trade or Quests
+> - Obtained when a cook butchers: Ancient slime
+> - Obtained through killing: Tribal opponents
+> - Obtained through killing: any <img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" />Chaos Slimes
+
+# Mutated EGO seed – Elder Direwolf
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="6">
+	  <p>Once the seed of an EGO tree, this specimen mutated under unknown conditions after entering the body of an Elder Direwolf. It sprouted within the host, forming an amalgam symbiosis. It can no longer be used to grow an EGO tree.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Exotic item</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>525</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>5</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.5 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>50</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>0%</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> - Obtained through standard ways: Trade or Quests
+> - Obtained when a cook butchers: Elder Direwolf
+
+# Mutated EGO seed – Elder Raptor
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="6">
+	  <p>Once the seed of an EGO tree, this specimen mutated under unknown conditions after entering the body of an Elder Raptor. It sprouted within the host, forming an amalgam symbiosis. It can no longer be used to grow an EGO tree.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Exotic item</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>525</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>5</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.5 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>50</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>0%</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> - Obtained through standard ways: Trade or Quests
+> - Obtained when a cook butchers: Elder Raptor
+
+# Mutated EGO seed – Elder Ogren
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="6">
+	  <p>Once the seed of an EGO tree, this specimen mutated under unknown conditions after entering the body of an Elder Ogren. It sprouted within the host, forming an amalgam symbiosis. It can no longer be used to grow an EGO tree.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Exotic item</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>525</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>5</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.5 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>50</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>0%</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> - Obtained through standard ways: Trade or Quests
+> - Obtained when a cook butchers: Elder Ogren
+
+# Mutated EGO seed – Elder Tionant
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="6">
+	  <p>Once the seed of an EGO tree, this specimen mutated under unknown conditions after entering the body of an Elder Tionant. It sprouted within the host, forming an amalgam symbiosis. It can no longer be used to grow an EGO tree.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Exotic item</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>525</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>5</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.5 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>50</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>0%</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> - Obtained through standard ways: Trade or Quests
+> - Obtained when a cook butchers: Elder blue Tionant, Elder green Tionant, Elder red Tionant or Elder yellow Tionant
+
+# Arachna core
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="6">
+	  <p>A hyper-advanced computer core containing the AI persona of the Arachne Queen. It's unknown how the Crimson Arachna Cult got it, but with proper tuning it has huge potential.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Exotic item</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>1750</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>5</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.5 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>250</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>0%</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> - Obtained through standard ways: Trade or Quests
+> - Obtained through killing bosses: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Arachna Queen or <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Crimson Arachna
+
+# Ustable power stone
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="6">
+	  <p>An unstable power stone from legends. By studying it, you can be able to stabilize and use its power.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Exotic item</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>350</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>5</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>1.0 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>0%</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> - Obtained through standard ways: Trade or Quests
+
+# <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Syntherius of Sin
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="6">
+	  <p>A fragment of a strange Syntherius used at the heart of the Fallen Legion.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Exotic item</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>350</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>5</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>2.0 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>0%</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> - Obtained through standard ways: Trade or Quests
+> - Obtained through killing bosses: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Fallen Legion
