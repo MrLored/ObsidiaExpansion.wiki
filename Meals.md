@@ -148,7 +148,7 @@
 	  <ul>
 	    <li>0.5 Nutrition(non-vegan)</li>
 		<li>0.5 Nutrition(vegan)</li>
-		<li>0.25 Jumy berries</li>
+		<li>0.25 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -160,7 +160,7 @@
 	  <ul>
 	    <li>2.0 Nutrition(non-vegan)</li>
 		<li>2.0 Nutrition(vegan)</li>
-		<li>1.0 Jumy berries</li>
+		<li>1.0 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -315,7 +315,7 @@
 	<td colspan="6">
 	  <ul>
 		<li>1.0 Nutrition(vegan)</li>
-		<li>0.25 Jumy berries</li>
+		<li>0.25 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -326,7 +326,7 @@
 	<td colspan="6">
 	  <ul>
 		<li>4.0 Nutrition(vegan)</li>
-		<li>1.0 Jumy berries</li>
+		<li>1.0 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -481,7 +481,7 @@
 	<td colspan="6">
 	  <ul>
 	    <li>1.0 Nutrition(non-vegan)</li>
-		<li>0.25 Jumy berries</li>
+		<li>0.25 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -492,7 +492,7 @@
 	<td colspan="6">
 	  <ul>
 	    <li>4.0 Nutrition(non-vegan)</li>
-		<li>1.0 Jumy berries</li>
+		<li>1.0 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -667,7 +667,7 @@ $\color{Green}{\textsf{+15}}$ Mood: Ate Obsidia can meal - That obsidia can meal
 	<td colspan="6">
 	  <ul>
 	    <li>0.5 Chocolate</li>
-		<li>0.25 Jumy berries</li>
+		<li>0.25 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -678,7 +678,7 @@ $\color{Green}{\textsf{+15}}$ Mood: Ate Obsidia can meal - That obsidia can meal
 	<td colspan="6">
 	  <ul>
 	    <li>1.0 Chocolate</li>
-		<li>0.5 Jumy berries</li>
+		<li>0.5 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
 	  </ul>
 	</td>
   </tr>
