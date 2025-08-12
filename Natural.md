@@ -94,4 +94,4 @@
 </table>
 
 > [!NOTE]
-> When destroyed, it leaves behind an EGO Seed.
+> Is a natural structure that can be destroyed to obtain EGO Seed.
