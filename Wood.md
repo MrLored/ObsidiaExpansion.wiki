@@ -224,7 +224,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Can be obtained by harvesting: Fungi tree
 
 # Dragonian wood
@@ -574,5 +574,5 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Can be obtained by harvesting: Dragonian tree
