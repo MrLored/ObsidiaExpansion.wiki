@@ -38,7 +38,7 @@
 	<td>
 	  <p>0.005 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -101,7 +101,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -140,7 +140,7 @@
 	  <ul>
 	    <li>2x Psychoid leaves</li>
 		<li>2x Smokeleaf leaves</li>
-		<li>1x Syntherius</li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -298,7 +298,7 @@ $\color{Green}{\textsf{+5}}$ Mood: Relaxed from azulium - That azulium makes me 
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -336,9 +336,9 @@ $\color{Green}{\textsf{+5}}$ Mood: Relaxed from azulium - That azulium makes me 
 	</td>
 	<td colspan="6">
 	  <ul>
-	    <li>5x Jumy berries</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
 		<li>1x Neutroamine</li>
-		<li>1x Syntherius</li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -537,7 +537,7 @@ $\color{Red}{\textsf{-10}}$ Mood: Timbium withdrawal - I feel my weakness. I nev
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -576,7 +576,7 @@ $\color{Red}{\textsf{-10}}$ Mood: Timbium withdrawal - I feel my weakness. I nev
 	</td>
 	<td colspan="6">
 	  <ul>
-	    <li>1x Cosmol</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Medical-drugs#cosmol">Cosmol</a></li>
 		<li>1x Luciferium</li>
 	  </ul>
 	</td>
@@ -722,7 +722,7 @@ Without garganadol, the mechanite decoherence will reach a critical state, causi
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -761,7 +761,7 @@ Without garganadol, the mechanite decoherence will reach a critical state, causi
 	</td>
 	<td colspan="6">
 	  <ul>
-	    <li>1x Cosmol</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Medical-drugs#cosmol">Cosmol</a></li>
 		<li>1x Luciferium</li>
 	  </ul>
 	</td>
@@ -907,7 +907,7 @@ Without cofagradol, the mechanite decoherence will reach a critical state, causi
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -946,7 +946,7 @@ Without cofagradol, the mechanite decoherence will reach a critical state, causi
 	</td>
 	<td colspan="6">
 	  <ul>
-	    <li>1x Cosmol</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Medical-drugs#cosmol">Cosmol</a></li>
 		<li>1x Luciferium</li>
 	  </ul>
 	</td>
@@ -1092,7 +1092,7 @@ Without cressadol, the mechanite decoherence will reach a critical state, causin
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -1131,7 +1131,7 @@ Without cressadol, the mechanite decoherence will reach a critical state, causin
 	</td>
 	<td colspan="6">
 	  <ul>
-	    <li>1x Cosmol</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Medical-drugs#cosmol">Cosmol</a></li>
 		<li>1x Luciferium</li>
 	  </ul>
 	</td>
