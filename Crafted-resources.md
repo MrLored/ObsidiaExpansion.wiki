@@ -70,7 +70,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -107,8 +107,8 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>5x Obsidian</li>
-		<li>1x Syntherius</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -118,8 +118,8 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>10x Obsidian</li>
-		<li>2x Syntherius</li>
+	    <li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -198,8 +198,8 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>Obsidia armor station</li>
-		<li>Obsidia weapon workbench</li>
+	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armor-station">Obsidia armor station</a></p></li>
+		<li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-weapon-workbench">Obsidia weapon workbench</a></p></li>
 	  </ul>
 	</td>
 	<td>
@@ -237,10 +237,10 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>30x Obsidian</li>
-		<li>20x Mythril</li>
-		<li>20x Mooncloth</li>
-		<li>10x Syntherius</li>
+	    <li>30x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Mooncloth</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -319,8 +319,8 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>Obsidia armor station</li>
-		<li>Obsidia weapon workbench</li>
+	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armor-station">Obsidia armor station</a></p></li>
+		<li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-weapon-workbench">Obsidia weapon workbench</a></p></li>
 	  </ul>
 	</td>
 	<td>
@@ -358,9 +358,9 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>20x Obsidian</li>
-		<li>15x Platinum</li>
-		<li>10x Syntherius</li>
+	    <li>20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 		<li>1x Advanced component</li>
 	  </ul>
 	</td>
@@ -476,7 +476,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x Modernization kit</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 		<li>1x Persona core</li>
 	  </ul>
 	</td>
@@ -599,9 +599,9 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x Modernization kit</li>
-		<li>10x Syntherius</li>
-		<li>10x EGO seed</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#ego-seed">EGO seed</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -680,8 +680,8 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>Obsidia armor station</li>
-		<li>Obsidia weapon workbench</li>
+	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armor-station">Obsidia armor station</a></p></li>
+		<li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-weapon-workbench">Obsidia weapon workbench</a></p></li>
 	  </ul>
 	</td>
 	<td>
@@ -719,9 +719,9 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>10x Empyrium</li>
-		<li>10x Orichalcum</li>
-		<li>1x Modernization kit</li>
+	    <li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -800,8 +800,8 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>Obsidia armor station</li>
-		<li>Obsidia weapon workbench</li>
+	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armor-station">Obsidia armor station</a></p></li>
+		<li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-weapon-workbench">Obsidia weapon workbench</a></p></li>
 	  </ul>
 	</td>
 	<td>
@@ -839,11 +839,11 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>5x Platinum</li>
-		<li>5x Syntherius</li>
-		<li>5x Empyrium</li>
-		<li>5x Orichalcum</li>
-		<li>1x Modernization kit</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
+		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a></li>
+		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -922,8 +922,8 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>Obsidia armor station</li>
-		<li>Obsidia weapon workbench</li>
+	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armor-station">Obsidia armor station</a></p></li>
+		<li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-weapon-workbench">Obsidia weapon workbench</a></p></li>
 	  </ul>
 	</td>
 	<td>
