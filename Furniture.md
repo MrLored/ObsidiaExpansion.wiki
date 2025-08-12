@@ -269,7 +269,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Hidden obsidia LED lights strip differ from obsidia LED lights strip in that they are invincible, invisible, and immune to short circuits.
 
 # Obsidia ceiling lamps
@@ -727,5 +727,5 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Stores up to 20 books and protects them from deterioration.
