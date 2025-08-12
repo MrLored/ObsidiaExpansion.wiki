@@ -64,7 +64,7 @@
 </table>
 
 > [!NOTE]
-> - Decompress to obtain: x15 Syntherius
+> - Decompress to obtain: 15x [Syntherius](https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius)
 > - Obtained through standard ways: Trade or Quests
 > - Obtained as reward for victory after activation: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Ancient obsidia beacon, <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Crimson arachna beacon or <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Fallen Legion beacon
 
@@ -547,6 +547,7 @@
 
 > [!NOTE]
 > - Obtained through standard ways: Trade or Quests
+> - Obtained as a rare resource during work: [Obsidia broken drill](https://github.com/MrLored/ObsidiaExpansion/wiki/Misk#obsidia-broken-drill)
 
 # <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Syntherius of Sin
 <table>
