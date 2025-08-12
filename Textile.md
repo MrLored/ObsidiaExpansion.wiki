@@ -1172,7 +1172,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -1211,9 +1211,9 @@
 	</td>
 	<td colspan="8">
 	  <ul>
-	    <li>5x Mooncloth</li>
-		<li>1x Syntherius</li>
-		<li>1x Obsidian</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Mooncloth</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -1497,7 +1497,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -1536,9 +1536,9 @@
 	</td>
 	<td colspan="8">
 	  <ul>
-	    <li>5x Mooncloth</li>
-		<li>1x Syntherius</li>
-		<li>1x Mythril</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Mooncloth</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -1709,7 +1709,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -1748,9 +1748,9 @@
 	</td>
 	<td colspan="8">
 	  <ul>
-	    <li>5x Mooncloth</li>
-		<li>1x Syntherius</li>
-		<li>1x Platinum</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Mooncloth</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -1921,7 +1921,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -1960,9 +1960,9 @@
 	</td>
 	<td colspan="8">
 	  <ul>
-	    <li>5x Mooncloth</li>
-		<li>1x Syntherius</li>
-		<li>1x Empyrium</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Mooncloth</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -2245,7 +2245,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -2284,9 +2284,9 @@
 	</td>
 	<td colspan="8">
 	  <ul>
-	    <li>5x Mooncloth</li>
-		<li>1x Syntherius</li>
-		<li>1x Orichalcum</li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Mooncloth</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a></li>
 	  </ul>
 	</td>
   </tr>
