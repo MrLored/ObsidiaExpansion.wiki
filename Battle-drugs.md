@@ -101,7 +101,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -141,7 +141,7 @@
 	<td colspan="6">
 	  <ul>
 	    <li>1x Neutroamine</li>
-		<li>1x Syntherius</li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -379,7 +379,7 @@ $\color{Red}{\textsf{-20}}$ Mood: Torraxin withdrawal - I feel my weakness. I ne
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -419,7 +419,7 @@ $\color{Red}{\textsf{-20}}$ Mood: Torraxin withdrawal - I feel my weakness. I ne
 	<td colspan="6">
 	  <ul>
 	    <li>1x Neutroamine</li>
-		<li>1x Syntherius</li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -657,7 +657,7 @@ $\color{Red}{\textsf{-20}}$ Mood: Joltixin withdrawal - I feel my weakness. I ne
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -697,7 +697,7 @@ $\color{Red}{\textsf{-20}}$ Mood: Joltixin withdrawal - I feel my weakness. I ne
 	<td colspan="6">
 	  <ul>
 	    <li>1x Neutroamine</li>
-		<li>1x Syntherius</li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -935,7 +935,7 @@ $\color{Red}{\textsf{-20}}$ Mood: Luraxin withdrawal - I feel my weakness. I nev
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -975,7 +975,7 @@ $\color{Red}{\textsf{-20}}$ Mood: Luraxin withdrawal - I feel my weakness. I nev
 	<td colspan="6">
 	  <ul>
 	    <li>1x Neutroamine</li>
-		<li>1x Syntherius</li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
