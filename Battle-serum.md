@@ -94,7 +94,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -132,9 +132,9 @@
 	</td>
 	<td colspan="6">
 	  <ul>
-	    <li>2x Torraxin</li>
+	    <li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Battle-drugs#torraxin">Torraxin</a></li>
 		<li>2x Neutroamine</li>
-		<li>1x Syntherius</li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -254,7 +254,7 @@ Torraxin Serum in the bloodstream. Boosts melee combat stats.
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -292,9 +292,9 @@ Torraxin Serum in the bloodstream. Boosts melee combat stats.
 	</td>
 	<td colspan="6">
 	  <ul>
-	    <li>2x Joltixin</li>
+	    <li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Battle-drugs#joltixin">Joltixin</a></li>
 		<li>2x Neutroamine</li>
-		<li>1x Syntherius</li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -414,7 +414,7 @@ Joltixin Serum in the bloodstream. Boosts ranged combat stats.
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -452,9 +452,9 @@ Joltixin Serum in the bloodstream. Boosts ranged combat stats.
 	</td>
 	<td colspan="6">
 	  <ul>
-	    <li>2x Luraxin</li>
+	    <li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Battle-drugs#luraxin">Luraxin</a></li>
 		<li>2x Neutroamine</li>
-		<li>1x Syntherius</li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -574,7 +574,7 @@ Luraxin Serum in the bloodstream. Boosts psycasts stats.
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Synthesis Printer</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -612,9 +612,9 @@ Luraxin Serum in the bloodstream. Boosts psycasts stats.
 	</td>
 	<td colspan="6">
 	  <ul>
-	    <li>2x Alcrexin</li>
+	    <li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Battle-drugs#alcrexin">Alcrexin</a></li>
 		<li>2x Neutroamine</li>
-		<li>1x Syntherius</li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
