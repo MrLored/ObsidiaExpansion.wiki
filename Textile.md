@@ -143,7 +143,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Basic plant-based fabric that can be grown by planting: Moonplant
 
 # Rough obsidia skin
@@ -291,7 +291,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Type of textiles produced when a cook butchers: Sharkaradon, Ogren or Elder Ogren
 
 # Obsidia synthleather
@@ -448,7 +448,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Type of textiles produced when a cook butchers: any Caterpillar or any Bruul
 
 # Insulated obsidia fur
@@ -596,7 +596,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Type of textiles produced when a cook butchers: Rosner, Direwolf or Elder Direwolf
 
 # Luxurious obsidia fur
@@ -865,7 +865,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Type of textiles produced when a cook butchers: Hootie or Astrinx
 
 # Thermal obsidia scale
@@ -1013,7 +1013,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > Type of textiles produced when a cook butchers: Snapper, any Scorpid, Raptor or Elder Raptor
 
 # Obsidian synthweave
