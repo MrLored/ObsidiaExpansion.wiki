@@ -25,13 +25,13 @@
 	  <p><b>Beauty</b></p>
 	</td>
 	<td>
-	  <p>-5</p>
+	  <p>2</p>
 	</td>
 	<td>
 	  <p><b>Market Value</b></p>
 	</td>
 	<td>
-	  <p>2000</p>
+	  <p>525</p>
 	</td>
 	<td>
 	  <p><b>Mass</b></p>
@@ -152,9 +152,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>35x Obsidian</li>
-		<li>10x Mythril</li>
-		<li>10x Syntherius</li>
+	    <li>35x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -186,13 +186,13 @@
 	  <p><b>Beauty</b></p>
 	</td>
 	<td>
-	  <p>-5</p>
+	  <p>2</p>
 	</td>
 	<td>
 	  <p><b>Market Value</b></p>
 	</td>
 	<td>
-	  <p>2000</p>
+	  <p>525</p>
 	</td>
 	<td>
 	  <p><b>Mass</b></p>
@@ -313,9 +313,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>35x Obsidian</li>
-		<li>10x Mythril</li>
-		<li>10x Syntherius</li>
+	    <li>35x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -348,13 +348,13 @@
 	  <p><b>Beauty</b></p>
 	</td>
 	<td>
-	  <p>-5</p>
+	  <p>2</p>
 	</td>
 	<td>
 	  <p><b>Market Value</b></p>
 	</td>
 	<td>
-	  <p>2000</p>
+	  <p>600</p>
 	</td>
 	<td>
 	  <p><b>Mass</b></p>
@@ -475,9 +475,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>30x Obsidian</li>
-		<li>20x Mythril</li>
-		<li>10x Syntherius</li>
+	    <li>30x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -509,13 +509,13 @@
 	  <p><b>Beauty</b></p>
 	</td>
 	<td>
-	  <p>-5</p>
+	  <p>2</p>
 	</td>
 	<td>
 	  <p><b>Market Value</b></p>
 	</td>
 	<td>
-	  <p>2000</p>
+	  <p>600</p>
 	</td>
 	<td>
 	  <p><b>Mass</b></p>
@@ -636,9 +636,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>30x Obsidian</li>
-		<li>20x Mythril</li>
-		<li>10x Syntherius</li>
+	    <li>30x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
