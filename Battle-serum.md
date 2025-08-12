@@ -1,3 +1,6 @@
+> [!TIP]
+> Unlike their [Battle drugs](https://github.com/MrLored/ObsidiaExpansion/wiki/Battle-drugs) analogues, Battle serums are not addictive and have no side effects.
+
 # <img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" />Torraxin serum
 <table>
   <tr>
