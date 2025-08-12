@@ -94,4 +94,4 @@
 </table>
 
 > [!NOTE]
-> Is a natural structure that can be destroyed to obtain EGO Seed.
+> Is a natural structure that can be destroyed to obtain [EGO Seed](https://github.com/MrLored/ObsidiaExpansion/wiki/Material#ego-seed).
