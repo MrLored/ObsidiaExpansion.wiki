@@ -37,3 +37,8 @@
   - [Temperature](https://github.com/MrLored/ObsidiaExpansion/wiki/Temperature)
   - [Recreation](https://github.com/MrLored/ObsidiaExpansion/wiki/Recreation)
   - [Misc](https://github.com/MrLored/ObsidiaExpansion/wiki/Misk)
+  - Biotech DLC
+    - Mechtech
+	- [Genetics](https://github.com/MrLored/ObsidiaExpansion/wiki/Genetics)
+	- Deathrest
+  - Anomaly DLC	
