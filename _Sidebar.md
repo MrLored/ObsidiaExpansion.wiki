@@ -1,14 +1,14 @@
-##### [Home](https://github.com/MrLored/ObsidiaExpansion/wiki)
-##### [Factions](https://github.com/MrLored/ObsidiaExpansion/wiki/Factions)
-##### Storytelling
+**[Home](https://github.com/MrLored/ObsidiaExpansion/wiki)**
+**[Factions](https://github.com/MrLored/ObsidiaExpansion/wiki/Factions)**
+**Storytelling**
 * [Scenario](https://github.com/MrLored/ObsidiaExpansion/wiki/Scenario)
 * [Quests](https://github.com/MrLored/ObsidiaExpansion/wiki/Quests)
 * [Backstories](https://github.com/MrLored/ObsidiaExpansion/wiki/Backstories)
 * [Traits](https://github.com/MrLored/ObsidiaExpansion/wiki/Traits)
 * [Royal Titles](https://github.com/MrLored/ObsidiaExpansion/wiki/Royal-Titles)
-##### Gear
-##### Artificial body parts
-##### Resources
+**Gear**
+**Artificial body parts**
+**Resources**
 * Food
   * [Raw food](https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food)
   * [Meals](https://github.com/MrLored/ObsidiaExpansion/wiki/Meals)
@@ -25,7 +25,7 @@
   * [Material](https://github.com/MrLored/ObsidiaExpansion/wiki/Material)
 * [Crafted resources](https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources)
 * [Exotic items](https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items)
-##### Buildings
+**Buildings**
 * [Natural](https://github.com/MrLored/ObsidiaExpansion/wiki/Natural)
 * [Production](https://github.com/MrLored/ObsidiaExpansion/wiki/Production)
   * Farming
