@@ -367,6 +367,126 @@
   </tr>
 </table>
 
+# <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /><img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Persona kit
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="6">
+	  <p>Advanced set of components to Persona upgrading Obsidia weapon.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Crafted resources</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>4150</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>50</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>5 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>0%</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p>Obsidia armament table</p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>OE - Modernization</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>350</p>
+	</td>
+	<td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>General Labor Speed</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="7">
+	  <ul>
+		<li>Crafting: 10+</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p>Resources to make</p>
+	</td>
+	<td colspan="7">
+	  <ul>
+	    <li>1x Modernization kit</li>
+		<li>1x Persona core</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> - If <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Royalty DLC is available, it is used to craft Persona melee weapons
+> - If <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Odyssey DLC is available, it is used to craft Unique(Paragon) ranged weapons
+
 # EGO amalgamation core
 <table>
   <tr>
