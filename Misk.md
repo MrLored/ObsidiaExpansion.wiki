@@ -136,9 +136,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>30x Obsidian</li>
-		<li>15x Platinum</li>
-		<li>15x Syntherius</li>
+	    <li>30x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
+		<li>15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -192,7 +192,7 @@
 	<td>
 	  <p>20%</p>
 	</td>
-	<td colspan="4" />
+	<td colspan="6" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -401,7 +401,7 @@
   </tr>
   <tr>
 	<td>
-	  <p>Obsidian</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></p>
 	</td>
 	<td>
 	  <p><b>x5</b></p>
@@ -412,7 +412,7 @@
   </tr>
   <tr>
 	<td>
-	  <p>Mythril</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></p>
 	</td>
 	<td>
 	  <p><b>x5</b></p>
@@ -450,7 +450,7 @@
   </tr>
   <tr>
 	<td>
-	  <p>Platinum</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></p>
 	</td>
 	<td>
 	  <p><b>x5</b></p>
@@ -499,7 +499,7 @@
   </tr>
   <tr>
 	<td>
-	  <p>Ustable power stone</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#ustable-power-stone">Ustable power stone</a></p>
 	</td>
 	<td>
 	  <p><b>x1</b></p>
@@ -558,7 +558,7 @@
 	<td>
 	  <p>50%</p>
 	</td>
-	<td colspan="4" />
+	<td colspan="6" />
   </tr>
   <tr>
 	<td colspan="8">
