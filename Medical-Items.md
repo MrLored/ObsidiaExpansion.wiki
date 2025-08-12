@@ -87,5 +87,5 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > An animal product and raw food obtained from tamed adult: Blue Tionant or Elder Blue Tionant
