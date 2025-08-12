@@ -242,7 +242,7 @@
 	  <p><b>Placeable</b></p>
 	</td>
 	<td>
-	  <p>True</p>
+	  <p>False</p>
 	</td>
 	<td>
 	  <p><b>Passability</b></p>
