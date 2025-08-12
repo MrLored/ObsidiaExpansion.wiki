@@ -65,7 +65,7 @@
 > [!NOTE]
 > - Acquired by growing and harvesting: Syntherius tree or Syntherius root
 > - An animal product obtained from tamed adult: Syntherius slime or <img src="https://rimworldwiki.com/images/thumb/9/94/IdeologyIcon.png/16px-IdeologyIcon.png" />Syntherius dryad
-> - Acquired by decompresse: Compressed syntherius
+> - Acquired by decompresse: [Compressed syntherius](https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#compressed-syntherius)
 
 # EGO Seed
 <table>
