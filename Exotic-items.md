@@ -63,7 +63,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > - Decompress to obtain: x15 Syntherius
 > - Obtained through standard ways: Trade or Quests
 > - Obtained as reward for victory after activation: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Ancient obsidia beacon, <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Crimson arachna beacon or <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Fallen Legion beacon
@@ -132,12 +132,14 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
-> - Used to create a variety of Сonfigured variants of Slime hearts. With which you can grow your own Slimes.
+> [!NOTE]
 > - Obtained through standard ways: Trade or Quests
 > - Obtained when a cook butchers: Ancient slime
 > - Obtained through killing: Tribal opponents
 > - Obtained through killing: any <img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" />Chaos Slimes
+
+> [!TIP]
+> - Used to create a variety of Сonfigured variants of Slime hearts. With which you can grow your own Slimes.
 
 # Mutated EGO seed – Elder Direwolf
 <table>
@@ -203,7 +205,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > - Obtained through standard ways: Trade or Quests
 > - Obtained when a cook butchers: Elder Direwolf
 
@@ -271,7 +273,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > - Obtained through standard ways: Trade or Quests
 > - Obtained when a cook butchers: Elder Raptor
 
@@ -339,7 +341,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > - Obtained through standard ways: Trade or Quests
 > - Obtained when a cook butchers: Elder Ogren
 
@@ -407,7 +409,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > - Obtained through standard ways: Trade or Quests
 > - Obtained when a cook butchers: Elder blue Tionant, Elder green Tionant, Elder red Tionant or Elder yellow Tionant
 
@@ -475,7 +477,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > - Obtained through standard ways: Trade or Quests
 > - Obtained through killing bosses: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Arachna Queen or <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Crimson Arachna
 
@@ -543,7 +545,7 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > - Obtained through standard ways: Trade or Quests
 
 # <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Syntherius of Sin
@@ -610,6 +612,6 @@
   </tr>
 </table>
 
-> [!IMPORTANT]
+> [!NOTE]
 > - Obtained through standard ways: Trade or Quests
 > - Obtained through killing bosses: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Fallen Legion
