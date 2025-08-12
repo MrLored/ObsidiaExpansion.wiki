@@ -143,9 +143,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>100x Obsidian</li>
-		<li>75x Mythril</li>
-		<li>50x Syntherius</li>
+	    <li>100x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>75x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>50x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -295,9 +295,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>200x Obsidian</li>
-		<li>150x Mythril</li>
-		<li>100x Syntherius</li>
+	    <li>200x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>150x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>100x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -447,9 +447,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>150x Obsidian</li>
-		<li>75x Mythril</li>
-		<li>50x Syntherius</li>
+	    <li>150x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>75x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>50x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -634,9 +634,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>100x Obsidian</li>
-		<li>25x Mythril</li>
-		<li>75x Syntherius</li>
+	    <li>100x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>75x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -820,9 +820,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>200x Obsidian</li>
-		<li>50x Mythril</li>
-		<li>150x Syntherius</li>
+	    <li>200x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>50x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>150x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -982,9 +982,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>50x Obsidian</li>
-		<li>100x Mythril</li>
-		<li>50x Syntherius</li>
+	    <li>50x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>100x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>50x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -1140,9 +1140,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>100x Obsidian</li>
-		<li>200x Mythril</li>
-		<li>25x Syntherius</li>
+	    <li>100x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>200x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -1298,9 +1298,9 @@
 	</td>
 	<td>
 	  <ul>
-	    <li>200x Obsidian</li>
-		<li>400x Mythril</li>
-		<li>50x Syntherius</li>
+	    <li>200x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>400x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>50x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
 	</td>
   </tr>
