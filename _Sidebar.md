@@ -7,6 +7,37 @@
   - [Traits](https://github.com/MrLored/ObsidiaExpansion/wiki/Traits)
   - [Royal Titles](https://github.com/MrLored/ObsidiaExpansion/wiki/Royal-Titles)
 - **Gear**
+  - Apparel
+    - Obsidia Empire
+	  - Obsidia Military Corpus
+	  - Obsidia Tech Corpus
+	  - Obsidia Crusaders Corpus
+	  - Obsidia Exalted Corpus
+	- Obsidia Drifter Clans
+	- Crimson Arachna Cult
+	- Obsidia Mercenary Gangs
+	- Obsidia Empire Sins
+  - Melee Weapons
+    - Obsidia Empire
+	  - Obsidia Military Corpus
+	  - Obsidia Tech Corpus
+	  - Obsidia Crusaders Corpus
+	  - Obsidia Exalted Corpus
+	- Obsidia Drifter Clans
+	- Crimson Arachna Cult
+	- Obsidia Mercenary Gangs
+	- Obsidia Empire Sins  
+  - Ranged Weapons
+    - Obsidia Empire
+	  - Obsidia Military Corpus
+	  - Obsidia Tech Corpus
+	  - Obsidia Crusaders Corpus
+	  - Obsidia Exalted Corpus
+	- Obsidia Drifter Clans
+	- Crimson Arachna Cult
+	- Obsidia Mercenary Gangs
+	- Obsidia Empire Sins
+  - Utility
 - **Artificial body parts**
 - **Resources**
   - Food
