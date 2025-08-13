@@ -197,7 +197,7 @@
 
 > [!WARNING]
 > - The hive regularly spawns new slimes to defend itself, such as: OE_ChaosSlime_Larval or OE_ChaosSlime_Adult
-> - Over time, the hive expands, creating various sub-hives, such as:
+> - Over time, the hive expands, creating various sub-hives, such as: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Natural#small-chaos-slime-hive">Small chaos slime hive</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Natural#medium-chaos-slime-hive">Medium chaos slime hive</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Natural#big-chaos-slime-hive">Big chaos slime hive</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Natural#giant-chaos-slime-hive">Giant chaos slime hive</a>
 
 ## <img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" />Small chaos slime hive
 <table>
