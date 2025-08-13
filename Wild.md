@@ -118,8 +118,8 @@
 
 > [!NOTE]
 > - It naturally grows only on polluted terrain; the Succulent of Doom's flower cannot survive on unpolluted ground and will wither rapidly if the surrounding tiles are cleansed of pollution.
-> - The tree will continuously sprout <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Special-Trees#ego-pod">Succulent of Doom's grass</a> every 0.6 days after reaching 65% growth in 9.9 tiles radius.
-> - The plant will continuously sprout <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Special-Trees#ego-pod">Succulent of Doom's flower</a> every 12 days after reaching 95% growth in 11.9 tiles radius.
+> - The tree will continuously sprout <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Wild#succulent-of-dooms-grass">Succulent of Doom's grass</a> every 0.6 days after reaching 65% growth in 9.9 tiles radius.
+> - The plant will continuously sprout <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Wild#succulent-of-dooms-flower">Succulent of Doom's flower</a> every 12 days after reaching 95% growth in 11.9 tiles radius.
 
 # <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Succulent of Doom's grass
 <table>
