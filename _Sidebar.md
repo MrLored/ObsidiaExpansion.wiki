@@ -72,4 +72,5 @@
     - [Mechtech](https://github.com/MrLored/ObsidiaExpansion/wiki/Mechtech)
 	- [Genetics](https://github.com/MrLored/ObsidiaExpansion/wiki/Genetics)
 	- [Deathrest](https://github.com/MrLored/ObsidiaExpansion/wiki/Deathrest)
-  - Anomaly DLC	
+  - Anomaly DLC
+    - [Containment](https://github.com/MrLored/ObsidiaExpansion/wiki/Containment)  
