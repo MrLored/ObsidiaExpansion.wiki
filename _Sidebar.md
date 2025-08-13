@@ -71,5 +71,5 @@
   - Biotech DLC
     - [Mechtech](https://github.com/MrLored/ObsidiaExpansion/wiki/Mechtech)
 	- [Genetics](https://github.com/MrLored/ObsidiaExpansion/wiki/Genetics)
-	- Deathrest
+	- [Deathrest](https://github.com/MrLored/ObsidiaExpansion/wiki/Deathrest)
   - Anomaly DLC	
