@@ -38,7 +38,7 @@
   - [Recreation](https://github.com/MrLored/ObsidiaExpansion/wiki/Recreation)
   - [Misc](https://github.com/MrLored/ObsidiaExpansion/wiki/Misk)
   - Biotech DLC
-    - Mechtech
+    - [Mechtech](https://github.com/MrLored/ObsidiaExpansion/wiki/Mechtech)
 	- [Genetics](https://github.com/MrLored/ObsidiaExpansion/wiki/Genetics)
 	- Deathrest
   - Anomaly DLC	
