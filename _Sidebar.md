@@ -73,4 +73,17 @@
 	- [Genetics](https://github.com/MrLored/ObsidiaExpansion/wiki/Genetics)
 	- [Deathrest](https://github.com/MrLored/ObsidiaExpansion/wiki/Deathrest)
   - Anomaly DLC
-    - [Containment](https://github.com/MrLored/ObsidiaExpansion/wiki/Containment)  
+    - [Containment](https://github.com/MrLored/ObsidiaExpansion/wiki/Containment)
+- **Lifeforms**
+  - Flora
+    - [Decorative](https://github.com/MrLored/ObsidiaExpansion/wiki/Decorative)
+	- [Domesticated](https://github.com/MrLored/ObsidiaExpansion/wiki/Domesticated)
+	- [Trees](https://github.com/MrLored/ObsidiaExpansion/wiki/Trees)
+	  - [Special Trees](https://github.com/MrLored/ObsidiaExpansion/wiki/Special-Trees)
+	- [Wild](https://github.com/MrLored/ObsidiaExpansion/wiki/Wild)
+  - Fauna
+    - Animals
+	- Slimes
+	- Mechanoids
+	- Entities
+	- Elder Beasts
