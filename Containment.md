@@ -77,7 +77,7 @@
 		<li>Electric inhibitor</li>
 		<li>Shard inhibitor</li>
 		<li>Bioferrite harvester</li>
-		<li>EGO inhibitor</li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Containment#ego-inhibitor">EGO inhibitor</a></li>
 	  </ul>
 	</td>
 	<td>
