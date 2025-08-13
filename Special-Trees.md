@@ -156,8 +156,8 @@
 
 > [!NOTE]
 > - EGO tree are grown from a <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#ego-seed">EGO seed</a>, which must be harvested from a <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Natural#weird-pod">Weird pod</a>.
-> - The tree will continuously sprout Syntherius root every 0.1 days after reaching 45% growth in 7.9 tiles radius.
-> - The tree will continuously sprout EGO pod every 2 days after reaching 85% growth in 8.1 tiles radius.
+> - The tree will continuously sprout <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Special-Trees#syntherius-root">Syntherius root</a> every 0.1 days after reaching 45% growth in 7.9 tiles radius.
+> - The tree will continuously sprout <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Special-Trees#ego-pod">EGO pod</a> every 2 days after reaching 85% growth in 8.1 tiles radius.
 
 > [!WARNING]
 > The EGO tree emits hazardous toxic particles within a 7.9 tiles radius that cannot be blocked or mitigated. Prolonged exposure poses a severe health risk and can result in death.
