@@ -39,7 +39,7 @@
 	<td>
 	  <p>0.01 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -100,7 +100,9 @@
 </table>
 
 > [!NOTE]
-> Acquired by growing and harvesting: Jumy or Jumy Bush
+> Acquired by growing and harvesting: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Domesticated#jumy">Jumy</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Domesticated#toxi-jumy">Toxi jumy</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Domesticated#jumy-bush">Jumy bush</a> or <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Domesticated#toxi-jumy-bush">Toxi jumy bush</a>
+
+---
 
 ## Pearlapple fruit
 <table>
@@ -142,7 +144,7 @@
 	<td>
 	  <p>0.05 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -203,7 +205,9 @@
 </table>
 
 > [!NOTE]
-> Acquired by growing and harvesting: Pearlapple Tree
+> Acquired by growing and harvesting: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Trees#pearlapple-tree">Pearlapple tree</a>
+
+---
 
 ## <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Pearlpeach fruit
 <table>
@@ -245,7 +249,7 @@
 	<td>
 	  <p>0.05 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -306,7 +310,9 @@
 </table>
 
 > [!NOTE]
-> Acquired by growing and harvesting: Pearlpeach Tree
+> Acquired by growing and harvesting: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Trees#pearlpeach-tree">Pearlpeach tree</a>
+
+---
 
 # Hootie eggs
 ## Hootie egg (unfert.)
@@ -349,7 +355,7 @@
 	<td>
 	  <p>0.35 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -449,7 +455,7 @@
 	<td>
 	  <p>0.35 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -510,7 +516,9 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Hootie
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Hootie">Hootie</a>
+
+---
 
 # Snapper caviar
 ## Snapper caviar (unfert.)
@@ -553,7 +561,7 @@
 	<td>
 	  <p>0.05 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -653,7 +661,7 @@
 	<td>
 	  <p>0.05 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -714,7 +722,9 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Snapper
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Snapper">Snapper</a>
+
+---
 
 # Bruul caviar
 ## Bruul caviar (unfert.)
@@ -757,7 +767,7 @@
 	<td>
 	  <p>0.05 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -818,7 +828,7 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Bruul (Any kind)
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Bruuls">Bruuls</a>
 
 ## Acid Bruul caviar (fert.)
 <table>
@@ -860,7 +870,7 @@
 	<td>
 	  <p>0.05 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -921,7 +931,7 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Acid Bruul
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Bruuls#acid-bruul">Acid Bruul</a>
 
 ## Cryo Bruul caviar (fert.)
 <table>
@@ -963,7 +973,7 @@
 	<td>
 	  <p>0.05 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -1024,7 +1034,7 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Cryo Bruul
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Bruuls#cryo-bruul">Cryo Bruul</a>
 
 ## Fire Bruul caviar (fert.)
 <table>
@@ -1066,7 +1076,7 @@
 	<td>
 	  <p>0.05 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -1127,7 +1137,7 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Fire Bruul
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Bruuls#fire-bruul">Fire Bruul</a>
 
 ## EMP Bruul caviar (fert.)
 <table>
@@ -1169,7 +1179,7 @@
 	<td>
 	  <p>0.05 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -1230,7 +1240,9 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: EMP Bruul
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Bruuls#emp-bruul">EMP Bruul</a>
+
+---
 
 # Raptor eggs
 ## Raptor egg (unfert.)
@@ -1273,7 +1285,7 @@
 	<td>
 	  <p>1.0 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -1373,7 +1385,7 @@
 	<td>
 	  <p>1.0 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -1434,7 +1446,7 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Raptor
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raptor">Raptor</a>
 
 ## Elder Raptor egg (unfert.)
 <table>
@@ -1476,7 +1488,7 @@
 	<td>
 	  <p>2.0 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -1576,7 +1588,7 @@
 	<td>
 	  <p>2.0 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -1637,7 +1649,9 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Elder Raptor
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-raptor">Elder Raptor</a>
+
+---
 
 # Tionant eggs
 ## Tionant egg (unfert.)
@@ -1680,7 +1694,7 @@
 	<td>
 	  <p>3.0 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -1741,7 +1755,7 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Bruul (Any kind)
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants">Tionants</a>
 
 ## Blue Tionant egg (fert.)
 <table>
@@ -1783,7 +1797,7 @@
 	<td>
 	  <p>3.5 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -1844,7 +1858,7 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Blue tionant
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-blue">Tionant (blue)</a>
 
 ## Green Tionant egg (fert.)
 <table>
@@ -1886,7 +1900,7 @@
 	<td>
 	  <p>3.5 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -1947,7 +1961,7 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Green tionant
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-green">Tionant (green)</a>
 
 ## Red Tionant egg (fert.)
 <table>
@@ -1989,7 +2003,7 @@
 	<td>
 	  <p>3.5 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -2050,7 +2064,7 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Red tionant
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-red">Tionant (red)</a>
 
 ## Yellow Tionant egg (fert.)
 <table>
@@ -2092,7 +2106,7 @@
 	<td>
 	  <p>3.5 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -2153,7 +2167,7 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Yellow tionant
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-yellow">Tionant (yellow)</a>
 
 ## Elder Tionant egg (unfert.)
 <table>
@@ -2195,7 +2209,7 @@
 	<td>
 	  <p>3.0 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -2256,7 +2270,7 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Elder Tionant (Any kind)
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants">Elder Tionants</a>
 
 ## Elder Blue Tionant egg (fert.)
 <table>
@@ -2298,7 +2312,7 @@
 	<td>
 	  <p>3.5 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -2359,7 +2373,7 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Elder Blue tionant
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-blue">Elder tionant (blue)</a>
 
 ## Elder Green Tionant egg (fert.)
 <table>
@@ -2401,7 +2415,7 @@
 	<td>
 	  <p>3.5 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -2462,7 +2476,7 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Elder Green tionant
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-green">Elder tionant (green)</a>
 
 ## Elder Red Tionant egg (fert.)
 <table>
@@ -2504,7 +2518,7 @@
 	<td>
 	  <p>3.5 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -2565,7 +2579,7 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Elder Red tionant
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-red">Elder tionant (red)</a>
 
 ## Elder Yellow Tionant egg (fert.)
 <table>
@@ -2607,7 +2621,7 @@
 	<td>
 	  <p>3.5 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -2668,7 +2682,9 @@
 </table>
 
 > [!NOTE]
-> Types of egg laid by female: Elder Yellow tionant
+> Types of egg laid by female: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-yellow">Elder tionant (yellow)</a>
+
+---
 
 # Tionant jelly
 ## Green Tionant Jelly
@@ -2711,7 +2727,7 @@
 	<td>
 	  <p>0.1 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -2772,7 +2788,7 @@
 </table>
 
 > [!NOTE]
-> An animal product and raw food obtained from tamed adult: Green Tionant or Elder Green Tionant
+> An animal product and raw food obtained from tamed adult: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-green">Tionant (green)</a> or <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-green">Elder tionant (green)</a>
 
 ## Red Tionant Jelly
 <table>
@@ -2814,7 +2830,7 @@
 	<td>
 	  <p>0.1 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -2875,7 +2891,7 @@
 </table>
 
 > [!NOTE]
-> An animal product and raw food obtained from tamed adult: Red Tionant or Elder Red Tionant
+> An animal product and raw food obtained from tamed adult: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-red">Tionant (red)</a> or <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-red">Elder tionant (red)</a>
 
 ## Yellow Tionant Jelly
 <table>
@@ -2917,7 +2933,7 @@
 	<td>
 	  <p>0.1 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -2978,4 +2994,4 @@
 </table>
 
 > [!NOTE]
-> An animal product and raw food obtained from tamed adult: Yellow Tionant or Elder Yellow Tionant
+> An animal product and raw food obtained from tamed adult: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-yellow">Tionant (yellow)</a> or <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-yellow">Elder tionant (yellow)</a>
