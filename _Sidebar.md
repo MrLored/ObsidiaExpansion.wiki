@@ -86,4 +86,4 @@
 	- Slimes
 	- Mechanoids
 	- Entities
-	- Elder Beasts
+	- [Elder Beasts](https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts)
