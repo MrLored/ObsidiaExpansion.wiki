@@ -152,6 +152,8 @@
   </tr>
 </table>
 
+---
+
 # Jumy
 <table>
   <tr>
@@ -444,6 +446,8 @@
 
 > [!NOTE]
 > It notably must be planted on polluted terrain; Toxi jumy cannot be grown on unpolluted terrain and will rapidly die if planted on a tile that is subsequently cleaned of pollution.
+
+---
 
 # Jumy bush
 <table>
@@ -750,6 +754,8 @@
 > [!NOTE]
 > It notably must be planted on polluted terrain; Toxi jumy bush cannot be grown on unpolluted terrain and will rapidly die if planted on a tile that is subsequently cleaned of pollution.
 
+---
+
 # Pellashroom
 <table>
   <tr>
@@ -894,6 +900,8 @@
 	<td colspan="4" />
   </tr>
 </table>
+
+---
 
 # Mycelium stump
 <table>
