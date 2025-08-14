@@ -206,6 +206,8 @@ $\color{Green}{\textsf{+5}}$ Mood: Relaxed from azulium - That azulium makes me 
   </tr>
 </table>
 
+---
+
 # Timbium
 <table>
   <tr>
@@ -444,6 +446,8 @@ $\color{Red}{\textsf{-10}}$ Mood: Timbium withdrawal - I feel my weakness. I nev
   </tr>	
 </table>
 
+---
+
 # Garganadol
 <table>
   <tr>
@@ -628,6 +632,8 @@ Without garganadol, the mechanite decoherence will reach a critical state, causi
 	</td>
   </tr>	
 </table>
+
+---
 
 # Cofagradol
 <table>
@@ -814,6 +820,8 @@ Without cofagradol, the mechanite decoherence will reach a critical state, causi
   </tr>	
 </table>
 
+---
+
 # Cressadol
 <table>
   <tr>
@@ -998,6 +1006,8 @@ Without cressadol, the mechanite decoherence will reach a critical state, causin
 	</td>
   </tr>	
 </table>
+
+---
 
 # Florgadol
 <table>
