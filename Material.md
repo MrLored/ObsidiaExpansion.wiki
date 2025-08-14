@@ -134,6 +134,8 @@
 </table>
 
 > [!NOTE]
-> - Can be used to plant special: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Special-Trees#ego-tree">EGO tree</a>
 > - Acquired by destruction: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Natural#weird-pod">Weird pod</a>
 > - Acquired by growing and harvesting: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Special-Trees#ego-pod">EGO pod</a>
+
+> [!TIP]
+> Can be used to plant special: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Special-Trees#ego-tree">EGO tree</a>
