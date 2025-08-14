@@ -38,7 +38,7 @@
 	<td>
 	  <p>0.1 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -160,6 +160,8 @@ Active cosmol immunostimulant in the bloodstream. Helps preventing infections be
   </tr>	
 </table>
 
+---
+
 # Slugol
 <table>
   <tr>
@@ -200,7 +202,7 @@ Active cosmol immunostimulant in the bloodstream. Helps preventing infections be
 	<td>
 	  <p>0.1 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -320,6 +322,8 @@ Unique slugol compounds in the bloodstream. Slowly healing of wounds, removes sc
   </tr>	
 </table>
 
+---
+
 # Sevide
 <table>
   <tr>
@@ -360,7 +364,7 @@ Unique slugol compounds in the bloodstream. Slowly healing of wounds, removes sc
 	<td>
 	  <p>0.1 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
