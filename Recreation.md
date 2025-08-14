@@ -150,6 +150,8 @@
   </tr>
 </table>
 
+---
+
 # Rare arcade machine "Rimotroops"
 <table>
   <tr>
