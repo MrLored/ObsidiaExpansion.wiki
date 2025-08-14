@@ -1,15 +1,15 @@
-# Iglolia
+# Fungal wood
 <table>
   <tr>
     <td colspan="2">
 	  <img src="https://i.imgur.com/pryTbad.png" />
 	</td>
-	<td colspan="6">
-	  <p>A fast-growing vines that grows in Obsidias dense groves. Iglolia can be harvested for a wood-like material. The plant itself is not beautiful.</p>
+	<td colspan="8">
+	  <p>Unique wood. More durable and less flammable, while being lighter.</p>
 	</td>
   </tr>
   <tr>
-	<td colspan="8">
+	<td colspan="10">
 	  <p>Base Stats:</p>
 	</td>
   </tr>
@@ -18,174 +18,51 @@
 	  <p><b>Type</b></p>
 	</td>
 	<td>
-	  <p>Tree</p>
+	  <p>Material</p>
 	</td>
+	<td>
+	  <p><b>Stuff Categories</b></p>
+	</td>
+	<td>
+	  <p>Woody</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>1.5</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>75</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.1 kg</p>
+	</td>
+  </tr>
+  <tr>
 	<td>
 	  <p><b>Beauty</b></p>
 	</td>
 	<td>
-	  <p>1</p>
+	  <p>-4</p>
 	</td>
 	<td>
 	  <p><b>HP</b></p>
 	</td>
 	<td>
-	  <p>150</p>
+	  <p>100</p>
 	</td>
 	<td>
-	  <p><b>Flammability</b></p>
+	  <p><b>Deterioration Rate</b></p>
 	</td>
 	<td>
-	  <p>200%</p>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Building:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Blocks Wind</b></p>
-	</td>
-	<td>
-	  <p>False</p>
-	</td>
-	<td>
-	  <p><b>Cover Effectiveness</b></p>
-	</td>
-	<td>
-	  <p>30%</p>
-	</td>
-	<td colspan="4" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Ingestion:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Nutrition</b></p>
-	</td>
-	<td>
-	  <p>0.25</p>
-	</td>
-	<td colspan="6" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Plant Stats:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Time to grow</b></p>
-	</td>
-	<td>
-	  <p>9 days</p>
-	</td>
-	<td>
-	  <p><b>Lifespan</b></p>
-	</td>
-	<td>
-	  <p>72 days</p>
-	</td>
-	<td>
-	  <p><b>Work to Sow</b></p>
-	</td>
-	<td>
-	  <p>1750</p>
-	</td>
-	<td>
-	  <p><b>Work to Harvest</b></p>
-	</td>
-	<td>
-	  <p>450</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Required Researches</b></p>
-	</td>
-	<td>
-	  <ul>
-		<li>Tree sowing</li>
-		<li>OE - Farm</li>
-	  </ul>
-	</td>
-	<td>
-	  <p><b>Min Fertility</b></p>
-	</td>
-	<td>
-	  <p>25%</p>
-	</td>
-	<td>
-	  <p><b>Fertility Sensitivity</b></p>
-	</td>
-	<td>
-	  <p>75%</p>
-	</td>
-	<td>
-	  <p><b>Min light to grow</b></p>
-	</td>
-	<td>
-	  <p>51%</p>
-	</td>
-  </tr>
-  <tr>
-    <td>
-	  <p><b>Min Skill</b></p>
-	</td>
-	<td>
-	  <ul>
-		<li>Plants: 5+</li>
-	  </ul>
-	</td>
-	<td>
-	  <p><b>Base Harvest Yield</b></p>
-	</td>
-	<td>
-	  <p>8x Wood</p>
-	</td>
-	<td colspan="4" />
-  </tr>
-</table>
-
-# Fungi tree
-<table>
-  <tr>
-    <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
-	</td>
-	<td colspan="6">
-	  <p>Huge Obsidias mushrooms that yield unique wood. This wood is more durable and less flammable.</p>
-	  <p>They do not require a lot of space for growth, they can grow at a short distance from each other.</p>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Base Stats:</p>
-	</td>
-  </tr>
-  <tr>
-    <td>
-	  <p><b>Type</b></p>
-	</td>
-	<td>
-	  <p>Tree</p>
-	</td>
-	<td>
-	  <p><b>Beauty</b></p>
-	</td>
-	<td>
-	  <p>1</p>
-	</td>
-	<td>
-	  <p><b>HP</b></p>
-	</td>
-	<td>
-	  <p>200</p>
+	  <p>0.65</p>
 	</td>
 	<td>
 	  <p><b>Flammability</b></p>
@@ -193,133 +70,177 @@
 	<td>
 	  <p>5%</p>
 	</td>
+	<td colspan="2" />
+  </tr> 
+  <tr>
+	<td colspan="10">
+	  <p>Stat Modifiers:</p>
+	</td>
   </tr>
   <tr>
-	<td colspan="8">
+	<td>
+	  <p><b>Armor - Sharp</b></p>
+	</td>
+	<td>
+	  <p>x0.75</p>
+	</td>
+	<td>
+	  <p><b>Armor - Blunt</b></p>
+	</td>
+	<td>
+	  <p>x0.4</p>
+	</td>
+	<td>
+	  <p><b>Armor - Heat</b></p>
+	</td>
+	<td>
+	  <p>x0.4</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Cold (°C)</b></p>
+	</td>
+	<td>
+	  <p>+7</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Heat (°C)</b></p>
+	</td>
+	<td>
+	  <p>+7</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Melee Sharp Damage</b></p>
+	</td>
+	<td>
+	  <p>x0.9</p>
+	</td>
+	<td>
+	  <p><b>Melee Blunt Damage</b></p>
+	</td>
+	<td>
+	  <p>x0.9</p>
+	</td>
+	<td>
+	  <p><b>Melee Cooldown</b></p>
+	</td>
+	<td>
+	  <p>x0.75</p>
+	</td>
+	<td>
+	  <p><b>Work To Make Factor</b></p>
+	</td>
+	<td>
+	  <p>x0.75</p>
+	</td>
+	<td>
+	  <p><b>Work To Build Factor</b></p>
+	</td>
+	<td>
+	  <p>x0.75</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Max Hit Points</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>x0.05</p>
+	</td>
+	<td>
+	  <p><b>Beauty Factor</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Door Opening Speed</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+	<td>
+	  <p><b>Rest Effectiveness</b></p>
+	</td>
+	<td>
+	  <p>x1</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="10">
 	  <p>Building:</p>
 	</td>
   </tr>
   <tr>
 	<td>
-	  <p><b>Blocks Wind</b></p>
+	  <p>Terrain Affordance</p>
 	</td>
 	<td>
-	  <p>True</p>
+	  <p>Light</p>
 	</td>
-	<td>
-	  <p><b>Cover Effectiveness</b></p>
-	</td>
-	<td>
-	  <p>25%</p>
-	</td>
-	<td colspan="4" />
+	<td colspan="8" />
   </tr>
   <tr>
-	<td colspan="8">
-	  <p>Ingestion:</p>
+	<td colspan="10">
+	  <p>Melee Combat:</p>
 	</td>
   </tr>
   <tr>
 	<td>
-	  <p><b>Nutrition</b></p>
+	  <p><b>Attack name</b></p>
 	</td>
 	<td>
-	  <p>2.0</p>
+	  <p><b>Power</b></p>
+	</td>
+	<td>
+	  <p><b>Armor penetration</b></p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
 	</td>
 	<td colspan="6" />
   </tr>
   <tr>
-	<td colspan="8">
-	  <p>Plant Stats:</p>
-	</td>
-  </tr>
-  <tr>
 	<td>
-	  <p><b>Time to grow</b></p>
+	  <p>log</p>
 	</td>
 	<td>
-	  <p>8 days</p>
+	  <p>8 (Blunt)</p>
 	</td>
 	<td>
-	  <p><b>Lifespan</b></p>
+	  <p>15%</p>
 	</td>
 	<td>
-	  <p>72 days</p>
+	  <p>1.6 seconds</p>
 	</td>
-	<td>
-	  <p><b>Work to Sow</b></p>
-	</td>
-	<td>
-	  <p>1750</p>
-	</td>
-	<td>
-	  <p><b>Work to Harvest</b></p>
-	</td>
-	<td>
-	  <p>500</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Required Researches</b></p>
-	</td>
-	<td>
-	  <ul>
-		<li>Tree sowing</li>
-		<li>OE - Farm</li>
-	  </ul>
-	</td>
-	<td>
-	  <p><b>Min Fertility</b></p>
-	</td>
-	<td>
-	  <p>70%</p>
-	</td>
-	<td>
-	  <p><b>Fertility Sensitivity</b></p>
-	</td>
-	<td>
-	  <p>50%</p>
-	</td>
-	<td>
-	  <p><b>Min light to grow</b></p>
-	</td>
-	<td>
-	  <p>51%</p>
-	</td>
-  </tr>
-  <tr>
-    <td>
-	  <p><b>Min Skill</b></p>
-	</td>
-	<td>
-	  <ul>
-		<li>Plants: 6+</li>
-	  </ul>
-	</td>
-	<td>
-	  <p><b>Base Harvest Yield</b></p>
-	</td>
-	<td>
-	  <p>15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Wood#fungal-wood">Fungal wood</a></p>
-	</td>
-	<td colspan="4" />
+	<td colspan="6" />
   </tr>
 </table>
 
-# Dragonian tree
+> [!NOTE]
+> Can be obtained by harvesting: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Trees#fungi-tree">Fungi tree</a>
+
+---
+
+# Dragonian wood
 <table>
   <tr>
     <td colspan="2">
 	  <img src="https://i.imgur.com/pryTbad.png" />
 	</td>
-	<td colspan="6">
-	  <p>According to ancient legends, these trees grow in the burial places of ancient dragon-like creatures that inhabited Obsidia long before people appeared there. Very rare and valuable Obsidias tree of medium size. This tree yields a small amount of very valuable, durable and beautiful wood.</p>
-	  <p>It can grow even on rocky terrain.</p>
+	<td colspan="8">
+	  <p>Rare type of wood. Very valuable, durable and beautiful, yet heavy.</p>
 	</td>
   </tr>
   <tr>
-	<td colspan="8">
+	<td colspan="10">
 	  <p>Base Stats:</p>
 	</td>
   </tr>
@@ -328,611 +249,332 @@
 	  <p><b>Type</b></p>
 	</td>
 	<td>
-	  <p>Tree</p>
+	  <p>Material</p>
 	</td>
 	<td>
+	  <p><b>Stuff Categories</b></p>
+	</td>
+	<td>
+	  <p>Woody</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>8.5</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>75</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.35 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
 	  <p><b>Beauty</b></p>
+	</td>
+	<td>
+	  <p>-4</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>200</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0.65</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>50%</p>
+	</td>
+	<td colspan="2" />
+  </tr> 
+  <tr>
+	<td colspan="10">
+	  <p>Stat Modifiers:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Armor - Sharp</b></p>
+	</td>
+	<td>
+	  <p>x0.9</p>
+	</td>
+	<td>
+	  <p><b>Armor - Blunt</b></p>
+	</td>
+	<td>
+	  <p>x0.5</p>
+	</td>
+	<td>
+	  <p><b>Armor - Heat</b></p>
+	</td>
+	<td>
+	  <p>x0.5</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Cold (°C)</b></p>
+	</td>
+	<td>
+	  <p>+4</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Heat (°C)</b></p>
+	</td>
+	<td>
+	  <p>+4</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Melee Sharp Damage</b></p>
+	</td>
+	<td>
+	  <p>x1.2</p>
+	</td>
+	<td>
+	  <p><b>Melee Blunt Damage</b></p>
+	</td>
+	<td>
+	  <p>x1.2</p>
+	</td>
+	<td>
+	  <p><b>Melee Cooldown</b></p>
+	</td>
+	<td>
+	  <p>x1.2</p>
+	</td>
+	<td>
+	  <p><b>Work To Make Factor</b></p>
+	</td>
+	<td>
+	  <p>x1.25</p>
+	</td>
+	<td>
+	  <p><b>Work To Build Factor</b></p>
+	</td>
+	<td>
+	  <p>x1.25</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Max Hit Points</b></p>
+	</td>
+	<td>
+	  <p>x2</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>x0.5</p>
+	</td>
+	<td>
+	  <p><b>Beauty Factor</b></p>
+	</td>
+	<td>
+	  <p>x20</p>
+	</td>
+	<td>
+	  <p><b>Door Opening Speed</b></p>
+	</td>
+	<td>
+	  <p>x1.35</p>
+	</td>
+	<td>
+	  <p><b>Rest Effectiveness</b></p>
+	</td>
+	<td>
+	  <p>x1.35</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Beauty Offset</b></p>
+	</td>
+	<td>
+	  <p>+30</p>
+	</td>
+	<td colspan="8" />
+  </tr>
+  <tr>
+	<td colspan="10">
+	  <p>Quality Stat Modifiers:</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="2">
+	  <p><b>Quality</b></p>
+	</td>
+	<td>
+	  <p>Awful</p>
+	</td>
+	<td>
+	  <p>Poor</p>
+	</td>
+	<td>
+	  <p>Normal</p>
+	</td>
+	<td>
+	  <p>Good</p>
+	</td>
+	<td>
+	  <p>Excellent</p>
+	</td>
+	<td>
+	  <p>Masterwork</p>
+	</td>
+	<td>
+	  <p>Legendary</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="2">
+	  <p>Psychic Sensitivity</p>
+	</td>
+	<td>
+	  <p>x1.1</p>
+	</td>
+	<td>
+	  <p>x1.15</p>
+	</td>
+	<td>
+	  <p>x1.2</p>
+	</td>
+	<td>
+	  <p>x1.25</p>
+	</td>
+	<td>
+	  <p>x1.3</p>
+	</td>
+	<td>
+	  <p>x1.35</p>
+	</td>
+	<td>
+	  <p>x1.4</p>
+	</td>
+	<td />
+  </tr>
+  <tr>
+	<td colspan="2">
+	  <p>Neural Heat Limit</p>
 	</td>
 	<td>
 	  <p>10</p>
 	</td>
 	<td>
-	  <p><b>HP</b></p>
+	  <p>12</p>
 	</td>
 	<td>
-	  <p>200</p>
+	  <p>15</p>
 	</td>
 	<td>
-	  <p><b>Flammability</b></p>
+	  <p>17</p>
 	</td>
 	<td>
-	  <p>20%</p>
+	  <p>19</p>
 	</td>
+	<td>
+	  <p>22</p>
+	</td>
+	<td>
+	  <p>25</p>
+	</td>
+	<td />
   </tr>
   <tr>
-	<td colspan="8">
+	<td colspan="2">
+	  <p>Neural Heat Recover Rate</p>
+	</td>
+	<td>
+	  <p>0.066</p>
+	</td>
+	<td>
+	  <p>0.066</p>
+	</td>
+	<td>
+	  <p>0.066</p>
+	</td>
+	<td>
+	  <p>0.083</p>
+	</td>
+	<td>
+	  <p>0.083</p>
+	</td>
+	<td>
+	  <p>0.083</p>
+	</td>
+	<td>
+	  <p>0.091</p>
+	</td>
+	<td />
+  </tr>
+  <tr>
+	<td colspan="10">
 	  <p>Building:</p>
 	</td>
   </tr>
   <tr>
 	<td>
-	  <p><b>Blocks Wind</b></p>
+	  <p>Terrain Affordance</p>
 	</td>
 	<td>
-	  <p>True</p>
+	  <p>Light</p>
 	</td>
-	<td>
-	  <p><b>Cover Effectiveness</b></p>
-	</td>
-	<td>
-	  <p>25%</p>
-	</td>
-	<td colspan="4" />
+	<td colspan="8" />
   </tr>
   <tr>
-	<td colspan="8">
-	  <p>Ingestion:</p>
+	<td colspan="10">
+	  <p>Melee Combat:</p>
 	</td>
   </tr>
   <tr>
 	<td>
-	  <p><b>Nutrition</b></p>
+	  <p><b>Attack name</b></p>
 	</td>
 	<td>
-	  <p>1.25</p>
+	  <p><b>Power</b></p>
+	</td>
+	<td>
+	  <p><b>Armor penetration</b></p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
 	</td>
 	<td colspan="6" />
   </tr>
   <tr>
-	<td colspan="8">
-	  <p>Plant Stats:</p>
-	</td>
-  </tr>
-  <tr>
 	<td>
-	  <p><b>Time to grow</b></p>
+	  <p>log</p>
 	</td>
 	<td>
-	  <p>32 days</p>
+	  <p>25 (Blunt)</p>
 	</td>
 	<td>
-	  <p><b>Lifespan</b></p>
+	  <p>15%</p>
 	</td>
 	<td>
-	  <p>288 days</p>
-	</td>
-	<td>
-	  <p><b>Work to Sow</b></p>
-	</td>
-	<td>
-	  <p>3500</p>
-	</td>
-	<td>
-	  <p><b>Work to Harvest</b></p>
-	</td>
-	<td>
-	  <p>1500</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Required Researches</b></p>
-	</td>
-	<td>
-	  <ul>
-		<li>Tree sowing</li>
-		<li>OE - Adv. Farm</li>
-	  </ul>
-	</td>
-	<td>
-	  <p><b>Min Fertility</b></p>
-	</td>
-	<td>
-	  <p>70%</p>
-	</td>
-	<td>
-	  <p><b>Fertility Sensitivity</b></p>
-	</td>
-	<td>
-	  <p>100%</p>
-	</td>
-	<td>
-	  <p><b>Min light to grow</b></p>
-	</td>
-	<td>
-	  <p>51%</p>
-	</td>
-  </tr>
-  <tr>
-    <td>
-	  <p><b>Min Skill</b></p>
-	</td>
-	<td>
-	  <ul>
-		<li>Plants: 12+</li>
-	  </ul>
-	</td>
-	<td>
-	  <p><b>Base Harvest Yield</b></p>
-	</td>
-	<td>
-	  <p>20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Wood#dragonian-wood">Dragonian wood</a></p>
-	</td>
-	<td colspan="4" />
-  </tr>
-</table>
-
-# Syntherius tree
-<table>
-  <tr>
-    <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
-	</td>
-	<td colspan="6">
-	  <p>Strange and previously underestimated plant from Obsidias. Syntherius crystals grow inside the tree. Previously, it was used in jewelry, but after further exploring the possibilities of this plant, it became a key element in the production of Obsidia.</p>
-	  <p>The plant is medium size, which allows it to be grown under a roof.</p>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Base Stats:</p>
-	</td>
-  </tr>
-  <tr>
-    <td>
-	  <p><b>Type</b></p>
-	</td>
-	<td>
-	  <p>Tree</p>
-	</td>
-	<td>
-	  <p><b>Beauty</b></p>
-	</td>
-	<td>
-	  <p>5</p>
-	</td>
-	<td>
-	  <p><b>HP</b></p>
-	</td>
-	<td>
-	  <p>200</p>
-	</td>
-	<td>
-	  <p><b>Flammability</b></p>
-	</td>
-	<td>
-	  <p>20%</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Light Radius</b></p>
-	</td>
-	<td>
-	  <p>2.9</p>
+	  <p>3 seconds</p>
 	</td>
 	<td colspan="6" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Building:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Blocks Wind</b></p>
-	</td>
-	<td>
-	  <p>True</p>
-	</td>
-	<td>
-	  <p><b>Cover Effectiveness</b></p>
-	</td>
-	<td>
-	  <p>25%</p>
-	</td>
-	<td colspan="4" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Ingestion:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Nutrition</b></p>
-	</td>
-	<td>
-	  <p>2.0</p>
-	</td>
-	<td colspan="6" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Plant Stats:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Time to grow</b></p>
-	</td>
-	<td>
-	  <p>32 days</p>
-	</td>
-	<td>
-	  <p><b>Lifespan</b></p>
-	</td>
-	<td>
-	  <p>288 days</p>
-	</td>
-	<td>
-	  <p><b>Work to Sow</b></p>
-	</td>
-	<td>
-	  <p>1750</p>
-	</td>
-	<td>
-	  <p><b>Work to Harvest</b></p>
-	</td>
-	<td>
-	  <p>750</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Required Researches</b></p>
-	</td>
-	<td>
-	  <ul>
-		<li>Tree sowing</li>
-		<li>OE - Core</li>
-	  </ul>
-	</td>
-	<td>
-	  <p><b>Min Fertility</b></p>
-	</td>
-	<td>
-	  <p>70%</p>
-	</td>
-	<td>
-	  <p><b>Fertility Sensitivity</b></p>
-	</td>
-	<td>
-	  <p>115%</p>
-	</td>
-	<td>
-	  <p><b>Min light to grow</b></p>
-	</td>
-	<td>
-	  <p>0%</p>
-	</td>
-  </tr>
-  <tr>
-    <td>
-	  <p><b>Min Skill</b></p>
-	</td>
-	<td>
-	  <ul>
-		<li>Plants: 5+</li>
-	  </ul>
-	</td>
-	<td>
-	  <p><b>Base Harvest Yield</b></p>
-	</td>
-	<td>
-	  <p>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></p>
-	</td>
-	<td colspan="4" />
-  </tr>
-</table>
-
-# Pearlapple tree
-<table>
-  <tr>
-    <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
-	</td>
-	<td colspan="6">
-	  <p>Obsidias long-growing crystal tree bearing pearlapples. Pearlapple fruits used as a meat substitute.</p>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Base Stats:</p>
-	</td>
-  </tr>
-  <tr>
-    <td>
-	  <p><b>Type</b></p>
-	</td>
-	<td>
-	  <p>Tree</p>
-	</td>
-	<td>
-	  <p><b>Beauty</b></p>
-	</td>
-	<td>
-	  <p>5</p>
-	</td>
-	<td>
-	  <p><b>HP</b></p>
-	</td>
-	<td>
-	  <p>200</p>
-	</td>
-	<td>
-	  <p><b>Flammability</b></p>
-	</td>
-	<td>
-	  <p>20%</p>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Building:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Blocks Wind</b></p>
-	</td>
-	<td>
-	  <p>True</p>
-	</td>
-	<td>
-	  <p><b>Cover Effectiveness</b></p>
-	</td>
-	<td>
-	  <p>25%</p>
-	</td>
-	<td colspan="4" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Ingestion:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Nutrition</b></p>
-	</td>
-	<td>
-	  <p>2.0</p>
-	</td>
-	<td colspan="6" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Plant Stats:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Time to grow</b></p>
-	</td>
-	<td>
-	  <p>28 days</p>
-	</td>
-	<td>
-	  <p><b>Lifespan</b></p>
-	</td>
-	<td>
-	  <p>252 days</p>
-	</td>
-	<td>
-	  <p><b>Work to Sow</b></p>
-	</td>
-	<td>
-	  <p>3500</p>
-	</td>
-	<td>
-	  <p><b>Work to Harvest</b></p>
-	</td>
-	<td>
-	  <p>1250</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Required Researches</b></p>
-	</td>
-	<td>
-	  <ul>
-		<li>Tree sowing</li>
-		<li>OE - Farm</li>
-	  </ul>
-	</td>
-	<td>
-	  <p><b>Min Fertility</b></p>
-	</td>
-	<td>
-	  <p>70%</p>
-	</td>
-	<td>
-	  <p><b>Fertility Sensitivity</b></p>
-	</td>
-	<td>
-	  <p>110%</p>
-	</td>
-	<td>
-	  <p><b>Min light to grow</b></p>
-	</td>
-	<td>
-	  <p>51%</p>
-	</td>
-  </tr>
-  <tr>
-    <td>
-	  <p><b>Min Skill</b></p>
-	</td>
-	<td>
-	  <ul>
-		<li>Plants: 10+</li>
-	  </ul>
-	</td>
-	<td>
-	  <p><b>Base Harvest Yield</b></p>
-	</td>
-	<td>
-	  <p>50x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#pearlapple-fruit">Pearlapple fruit</a></p>
-	</td>
-	<td colspan="4" />
-  </tr>
-</table>
-
-# <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Pearlpeach tree
-<table>
-  <tr>
-    <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
-	</td>
-	<td colspan="6">
-	  <p>Obsidias long-growing toxin-adapted crystal tree bearing pearlpeach. Pearlpeach fruits used as a meat substitute. It can only grow in polluted areas.</p>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Base Stats:</p>
-	</td>
-  </tr>
-  <tr>
-    <td>
-	  <p><b>Type</b></p>
-	</td>
-	<td>
-	  <p>Tree</p>
-	</td>
-	<td>
-	  <p><b>Beauty</b></p>
-	</td>
-	<td>
-	  <p>5</p>
-	</td>
-	<td>
-	  <p><b>HP</b></p>
-	</td>
-	<td>
-	  <p>200</p>
-	</td>
-	<td>
-	  <p><b>Flammability</b></p>
-	</td>
-	<td>
-	  <p>20%</p>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Building:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Blocks Wind</b></p>
-	</td>
-	<td>
-	  <p>True</p>
-	</td>
-	<td>
-	  <p><b>Cover Effectiveness</b></p>
-	</td>
-	<td>
-	  <p>25%</p>
-	</td>
-	<td colspan="4" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Ingestion:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Nutrition</b></p>
-	</td>
-	<td>
-	  <p>2.0</p>
-	</td>
-	<td colspan="6" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Plant Stats:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Time to grow</b></p>
-	</td>
-	<td>
-	  <p>28 days</p>
-	</td>
-	<td>
-	  <p><b>Lifespan</b></p>
-	</td>
-	<td>
-	  <p>252 days</p>
-	</td>
-	<td>
-	  <p><b>Work to Sow</b></p>
-	</td>
-	<td>
-	  <p>3500</p>
-	</td>
-	<td>
-	  <p><b>Work to Harvest</b></p>
-	</td>
-	<td>
-	  <p>1250</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Required Researches</b></p>
-	</td>
-	<td>
-	  <ul>
-		<li>Tree sowing</li>
-		<li>OE - Farm</li>
-	  </ul>
-	</td>
-	<td>
-	  <p><b>Min Fertility</b></p>
-	</td>
-	<td>
-	  <p>50%</p>
-	</td>
-	<td>
-	  <p><b>Fertility Sensitivity</b></p>
-	</td>
-	<td>
-	  <p>0%</p>
-	</td>
-	<td>
-	  <p><b>Min light to grow</b></p>
-	</td>
-	<td>
-	  <p>51%</p>
-	</td>
-  </tr>
-  <tr>
-    <td>
-	  <p><b>Min Skill</b></p>
-	</td>
-	<td>
-	  <ul>
-		<li>Plants: 10+</li>
-	  </ul>
-	</td>
-	<td>
-	  <p><b>Base Harvest Yield</b></p>
-	</td>
-	<td>
-	  <p>50x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#pearlpeach-fruit">Pearlpeach fruit</a></p>
-	</td>
-	<td colspan="4" />
   </tr>
 </table>
 
 > [!NOTE]
-> It notably must be planted on polluted terrain; Pearlpeach tree cannot be grown on unpolluted terrain and will rapidly die if planted on a tile that is subsequently cleaned of pollution.
+> Can be obtained by harvesting: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Trees#dragonian-tree">Dragonian tree</a>
