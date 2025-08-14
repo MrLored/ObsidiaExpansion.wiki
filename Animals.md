@@ -1,3 +1,7 @@
+Animals are nonhuman pawns in the **Obsidia Expansion** that spawn in the wild or can be acquired through trade. Each species has its own needs, stats, and behaviors, and many can be trained for tasks like guarding, hauling, or hunting. Animals also provide essential resources-such as meat, leather, milk, or eggs-and can form bonds with colonists, impacting colony morale.
+
+---
+
 **Herbivorous**  
 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Obsidia-caterpillars">Obsidia caterpillars</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Rosner">Rosner</a>  
 
