@@ -38,7 +38,7 @@
 	<td>
 	  <p>0.1 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -276,6 +276,8 @@ $\color{Red}{\textsf{-20}}$ Mood: Torraxin withdrawal - I feel my weakness. I ne
   </tr>	
 </table>
 
+---
+
 # Joltixin
 <table>
   <tr>
@@ -316,7 +318,7 @@ $\color{Red}{\textsf{-20}}$ Mood: Torraxin withdrawal - I feel my weakness. I ne
 	<td>
 	  <p>0.1 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -554,6 +556,8 @@ $\color{Red}{\textsf{-20}}$ Mood: Joltixin withdrawal - I feel my weakness. I ne
   </tr>	
 </table>
 
+---
+
 # <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Luraxin
 <table>
   <tr>
@@ -594,7 +598,7 @@ $\color{Red}{\textsf{-20}}$ Mood: Joltixin withdrawal - I feel my weakness. I ne
 	<td>
 	  <p>0.1 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -832,6 +836,8 @@ $\color{Red}{\textsf{-20}}$ Mood: Luraxin withdrawal - I feel my weakness. I nev
   </tr>	
 </table>
 
+---
+
 # <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Alcrexin
 <table>
   <tr>
@@ -872,7 +878,7 @@ $\color{Red}{\textsf{-20}}$ Mood: Luraxin withdrawal - I feel my weakness. I nev
 	<td>
 	  <p>0.1 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
