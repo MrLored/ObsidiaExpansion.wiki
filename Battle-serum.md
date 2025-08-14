@@ -42,7 +42,7 @@
 	<td>
 	  <p>0.5 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -161,6 +161,8 @@ Torraxin Serum in the bloodstream. Boosts melee combat stats.
   </tr>	
 </table>
 
+---
+
 # <img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" />Joltixin serum
 <table>
   <tr>
@@ -202,7 +204,7 @@ Torraxin Serum in the bloodstream. Boosts melee combat stats.
 	<td>
 	  <p>0.5 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -321,6 +323,8 @@ Joltixin Serum in the bloodstream. Boosts ranged combat stats.
   </tr>	
 </table>
 
+---
+
 # <img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" /><img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Luraxin serum
 <table>
   <tr>
@@ -362,7 +366,7 @@ Joltixin Serum in the bloodstream. Boosts ranged combat stats.
 	<td>
 	  <p>0.5 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -481,6 +485,8 @@ Luraxin Serum in the bloodstream. Boosts psycasts stats.
   </tr>	
 </table>
 
+---
+
 # <img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" /><img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Alcrexin serum
 <table>
   <tr>
@@ -522,7 +528,7 @@ Luraxin Serum in the bloodstream. Boosts psycasts stats.
 	<td>
 	  <p>0.5 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
