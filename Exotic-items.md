@@ -68,6 +68,8 @@
 > - Obtained through standard ways: Trade or Quests
 > - Obtained as reward for victory after activation: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Ancient obsidia beacon, <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Crimson arachna beacon or <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Fallen Legion beacon
 
+---
+
 # Slime heart (Unconf.)
 <table>
   <tr>
@@ -141,6 +143,8 @@
 > [!TIP]
 > - Used to create a variety of Сonfigured variants of Slime hearts. With which you can grow your own Slimes.
 
+---
+
 # Mutated EGO seed – Elder Direwolf
 <table>
   <tr>
@@ -207,7 +211,9 @@
 
 > [!NOTE]
 > - Obtained through standard ways: Trade or Quests
-> - Obtained when a cook butchers: Elder Direwolf
+> - Obtained when a cook butchers: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-direwolf">Elder Direwolf</a>
+
+---
 
 # Mutated EGO seed – Elder Raptor
 <table>
@@ -275,7 +281,9 @@
 
 > [!NOTE]
 > - Obtained through standard ways: Trade or Quests
-> - Obtained when a cook butchers: Elder Raptor
+> - Obtained when a cook butchers: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-raptor">Elder Raptor</a>
+
+---
 
 # Mutated EGO seed – Elder Ogren
 <table>
@@ -343,7 +351,9 @@
 
 > [!NOTE]
 > - Obtained through standard ways: Trade or Quests
-> - Obtained when a cook butchers: Elder Ogren
+> - Obtained when a cook butchers: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-ogren">Elder ogren</a>
+
+---
 
 # Mutated EGO seed – Elder Tionant
 <table>
@@ -411,7 +421,9 @@
 
 > [!NOTE]
 > - Obtained through standard ways: Trade or Quests
-> - Obtained when a cook butchers: Elder blue Tionant, Elder green Tionant, Elder red Tionant or Elder yellow Tionant
+> - Obtained when a cook butchers: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants">Elder Tionants</a>
+
+---
 
 # Arachna core
 <table>
@@ -481,6 +493,8 @@
 > - Obtained through standard ways: Trade or Quests
 > - Obtained through killing bosses: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Arachna Queen or <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Crimson Arachna
 
+---
+
 # Ustable power stone
 <table>
   <tr>
@@ -548,6 +562,8 @@
 > [!NOTE]
 > - Obtained through standard ways: Trade or Quests
 > - Obtained as a rare resource during work: [Obsidia broken drill](https://github.com/MrLored/ObsidiaExpansion/wiki/Misk#obsidia-broken-drill)
+
+---
 
 # <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Syntherius of Sin
 <table>
