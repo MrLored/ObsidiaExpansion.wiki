@@ -152,6 +152,8 @@
 > [!WARNING]
 > Obsidia mech recharger constantly consume -350 W of direct, electrical power, even when not actively recharging a mech.
 
+---
+
 # Mech efficiency obsidia antenna
 <table>
   <tr>
@@ -326,6 +328,8 @@ This mechanoid's energy efficiency, move and work speed are being enhanced by a 
 
 > [!WARNING]
 > The effect applies to all Mechanoids, including hostile.
+
+---
 
 # Mech combat obsidia antenna
 <table>
@@ -502,6 +506,8 @@ This mechanoid's armor and targeting are being enhanced by a nearby mech combat 
 
 > [!WARNING]
 > The effect applies to all Mechanoids, including hostile.
+
+---
 
 # Mech corrupter obsidia antenna
 <table>
