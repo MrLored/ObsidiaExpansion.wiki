@@ -278,6 +278,8 @@ Combat stats is enhanced because this person used a battlecraft pump while death
   </tr>
 </table>
 
+---
+
 # Obsidia perfectioning pump
 <table>
   <tr>
