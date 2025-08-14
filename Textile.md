@@ -144,7 +144,9 @@
 </table>
 
 > [!NOTE]
-> Basic plant-based fabric that can be grown by planting: Moonplant
+> Basic plant-based fabric that can be grown by planting: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Domesticated#moonplant">Moonplant</a>
+
+---
 
 # Rough obsidia skin
 <table>
@@ -292,7 +294,9 @@
 </table>
 
 > [!NOTE]
-> Type of textiles produced when a cook butchers: Sharkaradon, Ogren or Elder Ogren
+> Type of textiles produced when a cook butchers: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachnas#jungle-arachna">Jungle arachna</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Sharkaradon">Sharkaradon</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ogren">Ogren</a> or <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-ogren">Elder ogren</a>
+
+---
 
 # Obsidia synthleather
 <table>
@@ -449,7 +453,9 @@
 </table>
 
 > [!NOTE]
-> Type of textiles produced when a cook butchers: any Caterpillar or any Bruul
+> Type of textiles produced when a cook butchers: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachnas#waste-arachna">Waste arachna</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Obsidia-caterpillars">Obsidia caterpillars</a> or <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Bruuls">Bruuls</a>
+
+---
 
 # Insulated obsidia fur
 <table>
@@ -597,7 +603,9 @@
 </table>
 
 > [!NOTE]
-> Type of textiles produced when a cook butchers: Rosner, Direwolf or Elder Direwolf
+> Type of textiles produced when a cook butchers: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachnas#tundra-arachna">Tundra arachna</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Rosner">Rosner</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Direwolf">Direwolf</a> or <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-direwolf">Elder Direwolf</a>
+
+---
 
 # Luxurious obsidia fur
 <table>
@@ -866,7 +874,9 @@
 </table>
 
 > [!NOTE]
-> Type of textiles produced when a cook butchers: Hootie or Astrinx
+> Type of textiles produced when a cook butchers: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachnas#swamp-arachna">Swamp arachna</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Hootie">Hootie</a> or <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Astrinx">Astrinx</a>
+
+---
 
 # Thermal obsidia scale
 <table>
@@ -1014,7 +1024,9 @@
 </table>
 
 > [!NOTE]
-> Type of textiles produced when a cook butchers: Snapper, any Scorpid, Raptor or Elder Raptor
+> Type of textiles produced when a cook butchers: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachnas#dune-arachna">Dune arachna</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Snapper">Snapper</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Scorpids">Scorpids</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raptor">Raptor</a> or <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-raptor">Elder Raptor</a>
+
+---
 
 # Obsidian synthweave
 <table>
@@ -1218,6 +1230,8 @@
 	</td>
   </tr>
 </table>
+
+---
 
 # Mythril synthweave
 <table>
@@ -1544,6 +1558,8 @@
   </tr>
 </table>
 
+---
+
 # Platinum synthweave
 <table>
   <tr>
@@ -1756,6 +1772,8 @@
   </tr>
 </table>
 
+---
+
 # Empyrium synthweave
 <table>
   <tr>
@@ -1967,6 +1985,8 @@
 	</td>
   </tr>
 </table>
+
+---
 
 # Orichalcum synthweave
 <table>
