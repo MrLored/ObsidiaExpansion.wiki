@@ -63,9 +63,11 @@
 </table>
 
 > [!NOTE]
-> - Acquired by growing and harvesting: Syntherius tree or Syntherius root
+> - Acquired by growing and harvesting: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Trees#syntherius-tree">Syntherius tree</a> or <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Special-Trees#syntherius-root">Syntherius root</a>
 > - An animal product obtained from tamed adult: Syntherius slime or <img src="https://rimworldwiki.com/images/thumb/9/94/IdeologyIcon.png/16px-IdeologyIcon.png" />Syntherius dryad
-> - Acquired by decompresse: [Compressed syntherius](https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#compressed-syntherius)
+> - Acquired by decompresse: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#compressed-syntherius">Compressed syntherius</a>
+
+---
 
 # EGO Seed
 <table>
@@ -132,6 +134,6 @@
 </table>
 
 > [!NOTE]
-> - Can be used to plant special: EGO tree
-> - Acquired by destruction: [Weird pod](https://github.com/MrLored/ObsidiaExpansion/wiki/Natural#weird-pod)
-> - Acquired by growing and harvesting: EGO pod
+> - Can be used to plant special: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Special-Trees#ego-tree">EGO tree</a>
+> - Acquired by destruction: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Natural#weird-pod">Weird pod</a>
+> - Acquired by growing and harvesting: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Special-Trees#ego-pod">EGO pod</a>
