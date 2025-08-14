@@ -152,6 +152,8 @@
 > [!NOTE]
 > Each Obsidia colonial gene processor raises the maximum genetic complexity of its connected gene assembler by $\color{Green}{\textsf{+20}}$<img src="https://rimworldwiki.com/images/thumb/9/9b/Complexity.png/20px-Complexity.png" />. Multiple processors can be connected at the same time, up to a maximum of 15 for a total of $\color{Green}{\textsf{+300}}$<img src="https://rimworldwiki.com/images/thumb/9/9b/Complexity.png/20px-Complexity.png" /> complexity.
 
+---
+
 # Obsidia colonial gene bank
 <table>
   <tr>
@@ -304,6 +306,8 @@
 
 > [!NOTE]
 > Each Obsidia colonial gene bank can hold up to 350 genepacks, for a theoretical maximum of 1400 genes per bank. Up to 100 Obsidia colonial gene banks can be connected to a single gene assembler.
+
+---
 
 # Obsidia gene grower
 <table>
