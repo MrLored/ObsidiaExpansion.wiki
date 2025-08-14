@@ -82,7 +82,7 @@
 	  - [Special Trees](https://github.com/MrLored/ObsidiaExpansion/wiki/Special-Trees)
 	- [Wild](https://github.com/MrLored/ObsidiaExpansion/wiki/Wild)
   - Fauna
-    - Animals
+    - [Animals](https://github.com/MrLored/ObsidiaExpansion/wiki/Animals)
 	- Slimes
 	- Mechanoids
 	- Entities
