@@ -1140,7 +1140,7 @@
 > [!TIP]
 > Armored obsidia animal door is useful for creating insulated, indoor areas for animals. Pen animals will naturally seek out food stored in an armored obsidia animal door enclosed freezer and will seek out safe temperatures automatically in the event of temperature extremes. They will also seek out shelter from toxic fallout, however an unenclosed roofed area will also provide that benefit. Animal beds can also be placed into a barn to protect them from raiders.
 
-#Columns
+# Columns
 ## Obsidia column
 <table>
   <tr>
