@@ -125,6 +125,8 @@
   </tr>
 </table>
 
+---
+
 # Modernization kit
 <table>
   <tr>
@@ -245,6 +247,8 @@
 	</td>
   </tr>
 </table>
+
+---
 
 # Drifters kit
 <table>
@@ -367,6 +371,8 @@
   </tr>
 </table>
 
+---
+
 # <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /><img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Persona kit
 <table>
   <tr>
@@ -486,6 +492,8 @@
 > [!IMPORTANT]
 > - If <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Royalty DLC is available, it is used to craft Persona melee weapons
 > - If <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Odyssey DLC is available, it is used to craft Unique(Paragon) ranged weapons
+
+---
 
 # EGO amalgamation core
 <table>
@@ -607,6 +615,8 @@
   </tr>
 </table>
 
+---
+
 # Cultist kit
 <table>
   <tr>
@@ -726,6 +736,8 @@
 	</td>
   </tr>
 </table>
+
+---
 
 # Mercenaries kit
 <table>
@@ -848,6 +860,8 @@
 	</td>
   </tr>
 </table>
+
+---
 
 # Heroic kit
 <table>
