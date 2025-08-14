@@ -166,6 +166,8 @@
   </tr>
 </table>
 
+---
+
 # EGO inhibitor
 <table>
   <tr>
