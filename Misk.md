@@ -144,6 +144,8 @@
   </tr>
 </table>
 
+---
+
 # Obsidia broken drill
 <table>
   <tr>
@@ -509,6 +511,8 @@
 	</td>
   </tr>
 </table>
+
+---
 
 # Ancient NeuroSync obsidia antenna
 <table>
