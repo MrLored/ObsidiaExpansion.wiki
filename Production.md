@@ -152,6 +152,8 @@
   </tr>
 </table>
 
+---
+
 # Obsidia armor station
 <table>
   <tr>
@@ -306,6 +308,8 @@
   </tr>
 </table>
 
+---
+
 # Obsidia weapon workbench
 <table>
   <tr>
@@ -459,6 +463,8 @@
 	</td>
   </tr>
 </table>
+
+---
 
 # <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /><img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Obsidia armament table
 <table>
@@ -615,6 +621,8 @@
   </tr>
 </table>
 
+---
+
 # Obsidia bionic table
 <table>
   <tr>
@@ -768,6 +776,8 @@
 	</td>
   </tr>
 </table>
+
+---
 
 # Obsidia amalgam vat
 <table>
