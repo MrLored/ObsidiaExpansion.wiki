@@ -502,6 +502,8 @@
 
 $\color{Green}{\textsf{+15}}$ Mood: Ate Obsidia can meal - That obsidia can meal was amazing. It nourished my body and my soul.
 
+---
+
 # Jumyline candies
 <table>
   <tr>
