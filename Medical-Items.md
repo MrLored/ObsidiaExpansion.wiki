@@ -88,4 +88,4 @@
 </table>
 
 > [!NOTE]
-> An animal product and raw food obtained from tamed adult: Blue Tionant or Elder Blue Tionant
+> An animal product and raw food obtained from tamed adult: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-blue">Tionant (blue)</a> or <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-blue">Elder tionant (blue)</a>
