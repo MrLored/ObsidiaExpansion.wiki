@@ -1,5 +1,4 @@
-# Elder tionants
-## Elder tionant (blue)
+# Elder tionant (blue)
 <table>
   <tr>
     <td colspan="2">
@@ -364,7 +363,7 @@
 > [!NOTE]
 > Uniquely, Tionant (blue) can crossbreed with Elder Tionant (blue), with the resultant child being the same race as the mother.
 
-## Elder tionant (green)
+# Elder tionant (green)
 <table>
   <tr>
     <td colspan="2">
@@ -729,7 +728,7 @@
 > [!NOTE]
 > Uniquely, Tionant (green) can crossbreed with Elder Tionant (green), with the resultant child being the same race as the mother.
 
-## Elder tionant (red)
+# Elder tionant (red)
 <table>
   <tr>
     <td colspan="2">
@@ -1094,7 +1093,7 @@
 > [!NOTE]
 > Uniquely, Tionant (red) can crossbreed with Elder Tionant (red), with the resultant child being the same race as the mother.
 
-## Elder tionant (yellow)
+# Elder tionant (yellow)
 <table>
   <tr>
     <td colspan="2">
