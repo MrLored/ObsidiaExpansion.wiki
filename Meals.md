@@ -38,7 +38,7 @@
 	<td>
 	  <p>0.44 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -206,7 +206,7 @@
 	<td>
 	  <p>0.44 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -372,7 +372,7 @@
 	<td>
 	  <p>0.44 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
@@ -544,7 +544,7 @@ $\color{Green}{\textsf{+15}}$ Mood: Ate Obsidia can meal - That obsidia can meal
 	<td>
 	  <p>0.025 kg</p>
 	</td>
-  <tr>
+  </tr>
   <tr>
 	<td>
 	  <p><b>HP</b></p>
