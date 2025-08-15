@@ -39,6 +39,10 @@
 	- Obsidia Empire Sins
   - Utility
 - **Artificial body parts**
+  - [Prosthetics](https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics)
+  - Implants
+  - Cyberwares
+  - Symbiont Mutations
 - **Resources**
   - Food
     - [Raw food](https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food)
