@@ -40,7 +40,7 @@
   - Utility
 - **Artificial body parts**
   - [Prosthetics](https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics)
-  - Implants
+  - [Implants](https://github.com/MrLored/ObsidiaExpansion/wiki/Implants)
   - Cyberwares
   - Symbiont Mutations
 - **Resources**
@@ -91,3 +91,4 @@
 	- Mechanoids
 	- Entities
 	- [Elder Beasts](https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts)
+- **[Damage Types](https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types)**
