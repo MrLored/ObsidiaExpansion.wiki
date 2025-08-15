@@ -53,7 +53,7 @@
 	  <p>Sharp</p>
 	</td>
 	<td>
-	  <p>Shredded Armor</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#shredded-armor">Shredded Armor</a></p>
 	</td>
   </tr>
   <tr>
@@ -67,7 +67,7 @@
 	  <p>Heat</p>
 	</td>
 	<td>
-	  <p>Necrobane Venom</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#necrobane-venom">Necrobane Venom</a></p>
 	</td>
   </tr>
   <tr>
@@ -81,7 +81,7 @@
 	  <p>Heat</p>
 	</td>
 	<td>
-	  <p>Unstable Toxins</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#unstable-toxins">Unstable Toxins</a></p>
 	</td>
   </tr>
   <tr>
@@ -95,7 +95,7 @@
 	  <p>-</p>
 	</td>
 	<td>
-	  <p>Silked</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#silked">Silked</a></p>
 	</td>
   </tr>
   <tr>
@@ -109,7 +109,7 @@
 	  <p>-</p>
 	</td>
 	<td>
-	  <p>Webbed</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#webbed">Webbed</a></p>
 	</td>
   </tr>
 </table>
