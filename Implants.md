@@ -436,6 +436,132 @@
 > [!IMPORTANT]
 > The cyberware AI interface serves as the core foundation for advanced cyberware AI integration. It must be installed first, as it provides the framework required for attaching and operating all subsequent cyberware AI enhancements.
 
+---
+
+### Special Implants
+#### Krekeros Curse
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="4">
+	  <p>One of the field officers, Krekeros, sought to enhance the fighting skills of soldiers by stimulating the mind and body. Unfortunately, his project did not pass testing and was rejected. However, due to a labeling error by an intern named Slikstep, a shipment of defective products was mistakenly sent to the former Hero Corpus, now known as Obsidia Empire Sins.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Body Parts</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Effect:</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <ul>
+		<li>$\color{Green}{\textsf{Moving: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{Manipulation: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{Sight: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{Hearing: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{Breathing: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{BloodFiltration: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{BloodPumping: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{Metabolism: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{Aiming Time: -20\%}}$</li>
+		<li>$\color{Green}{\textsf{Melee Hit Chance: +4}}$</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+> [!NOTE]
+> This content serves as a nod and a token of appreciation to the YouTuber - <a href="https://www.youtube.com/@Krekeross">Krekeros</a>
+
+---
+
+#### Kokoplays MB Arcane
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="4">
+	  <p>Agent Kokoplays MB, the top operative of the former Hero Corpus, now known as Obsidia Empire Sins, create a secret implant enhancing already legendary skills. As he embarked on high-stakes missions, Kokoplays MB uncovered a conspiracy that threatened Hero Corpus and the entire Obsidia Empire.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Body Parts</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Effect:</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <ul>
+		<li>$\color{Green}{\textsf{Moving: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{Manipulation: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{Sight: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{Hearing: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{Breathing: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{BloodFiltration: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{BloodPumping: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{Metabolism: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{Mental Break Threshold: -50\%}}$</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+> [!NOTE]
+> This content serves as a nod and a token of appreciation to the YouTuber - <a href="https://www.youtube.com/@KokoplaysMB">Kokoplays MB</a>
+
 # Limbs
 ## Arms
 ### Arm implant - Sting(Acid)
@@ -2441,6 +2567,747 @@
 
 > [!IMPORTANT]
 > The Symbiont acts as the biological core for Mutation-based enhancements. Once implanted, it establishes a neural bond with the host, forming the foundation required for the integration and proper function of all subsequent mutations.
+
+---
+
+### Power Stones
+> [!IMPORTANT]
+> Unlike most other implants, Power Stones don't have a separate item form. Instead, when ordering a surgical operation on a pawn, the required resources are consumed and the Power Stone is added to the pawn.
+
+#### Evolution Power Stone
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="4">
+	  <p>An installed - Evolution Power Stone.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Body Parts</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>ODC - Legends</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>7500</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>Medical Operation Speed</p>
+	</td>
+	<td>
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="3">
+	  <p>Medicine: 8+</p>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>Resources to make</p>
+	</td>
+	<td colspan="4">
+	  <ul>
+		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#ustable-power-stone">Ustable power stone</a></li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Effect:</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <ul>
+	    <li>$\color{Green}{\textsf{Pain: -25\%}}$</li>
+		<li>$\color{Green}{\textsf{Consciousness: +25\%}}$</li>
+		<li>$\color{Green}{\textsf{Hearing: +25\%}}$</li>
+		<li>$\color{Green}{\textsf{Sight: +25\%}}$</li>
+		<li>$\color{Green}{\textsf{Talking: +25\%}}$</li>
+		<li>$\color{Green}{\textsf{Manipulation: +25\%}}$</li>
+		<li>$\color{Green}{\textsf{Moving: +25\%}}$</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+---
+
+#### Operator Power Stone
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="4">
+	  <p>An installed - Operator Power Stone.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Body Parts</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>ODC - Legends</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>7500</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>Medical Operation Speed</p>
+	</td>
+	<td>
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="3">
+	  <p>Medicine: 8+</p>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>Resources to make</p>
+	</td>
+	<td colspan="4">
+	  <ul>
+		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#ustable-power-stone">Ustable power stone</a></li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Effect:</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <ul>
+	    <li>$\color{Green}{\textsf{Carrying Capacity: +65}}$</li>
+		<li>$\color{Green}{\textsf{Global Work Speed: +100\%}}$</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+---
+
+#### Champion Power Stone
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="4">
+	  <p>An installed - Champion Power Stone.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Body Parts</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>ODC - Legends</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>7500</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>Medical Operation Speed</p>
+	</td>
+	<td>
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="3">
+	  <p>Medicine: 8+</p>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>Resources to make</p>
+	</td>
+	<td colspan="4">
+	  <ul>
+		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#ustable-power-stone">Ustable power stone</a></li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Effect:</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <ul>
+	    <li>$\color{Green}{\textsf{Melee Hit Chance: +16}}$</li>
+		<li>$\color{Green}{\textsf{Melee Dodge Chance: +16}}$</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+---
+
+#### Outrider Power Stone
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="4">
+	  <p>An installed - Outrider Power Stone.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Body Parts</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>ODC - Legends</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>7500</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>Medical Operation Speed</p>
+	</td>
+	<td>
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="3">
+	  <p>Medicine: 8+</p>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>Resources to make</p>
+	</td>
+	<td colspan="4">
+	  <ul>
+		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#ustable-power-stone">Ustable power stone</a></li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Effect:</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <ul>
+	    <li>$\color{Green}{\textsf{Shooting Accuracy: +16}}$</li>
+		<li>$\color{Green}{\textsf{Aiming Time: +65\%}}$</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+---
+
+#### <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Monarch Power Stone
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="4">
+	  <p>An installed - Monarch Power Stone.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Body Parts</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>ODC - Legends</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>7500</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>Medical Operation Speed</p>
+	</td>
+	<td>
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="3">
+	  <p>Medicine: 8+</p>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>Resources to make</p>
+	</td>
+	<td colspan="4">
+	  <ul>
+		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#ustable-power-stone">Ustable power stone</a></li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Effect:</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <ul>
+	    <li>$\color{Green}{\textsf{Psychic Sensitivity: +75\%}}$</li>
+		<li>$\color{Green}{\textsf{Meditation Psyfocus Gain: +75\%}}$</li>
+		<li>$\color{Green}{\textsf{Neural Heat Recovery Rate: +0.125}}$</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+---
+
+#### <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Techmaster Power Stone
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="4">
+	  <p>An installed - Techmaster Power Stone.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Body Parts</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>ODC - Legends</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>7500</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>Medical Operation Speed</p>
+	</td>
+	<td>
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="3">
+	  <p>Medicine: 8+</p>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>Resources to make</p>
+	</td>
+	<td colspan="4">
+	  <ul>
+		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#ustable-power-stone">Ustable power stone</a></li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Effect:</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <ul>
+	    <li>$\color{Green}{\textsf{Mech Bandwidth: +40}}$</li>
+		<li>$\color{Green}{\textsf{Mech Control Groups: +4}}$</li>
+		<li>$\color{Green}{\textsf{Mech Gestation Speed: +100\%}}$</li>
+		<li>$\color{Green}{\textsf{Mech Repair Speed: +100\%}}$</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+---
+
+#### <img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" />Undead Power Stone
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="4">
+	  <p>An installed - Undead Power Stone.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Body Parts</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>ODC - Legends</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>7500</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>Medical Operation Speed</p>
+	</td>
+	<td>
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="3">
+	  <p>Medicine: 8+</p>
+	</td>
+  </tr>
+  <tr>
+    <td colspan="2">
+	  <p>Resources to make</p>
+	</td>
+	<td colspan="4">
+	  <ul>
+		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#ustable-power-stone">Ustable power stone</a></li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Effect:</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <ul>
+	    <li>$\color{Green}{\textsf{Melee Damage Factor: +150\%}}$</li>
+		<li>$\color{Green}{\textsf{Armor - Sharp: +50\%}}$</li>
+		<li>$\color{Green}{\textsf{Armor - Blunt: +50\%}}$</li>
+		<li>$\color{Green}{\textsf{Armor - Heat: +50\%}}$</li>
+		<li>$\color{Green}{\textsf{Manipulation: +35\%}}$</li>
+		<li>$\color{Green}{\textsf{Moving: +35\%}}$</li>
+		<li>$\color{Green}{\textsf{hunger Rate Offset: -50\%}}$</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+> [!IMPORTANT]
+> Undead Power Stone can only be installed in ghouls.
 
 ## Skin
 ### Skin implant - Obsidian
