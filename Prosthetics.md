@@ -1,5 +1,5 @@
 > [!WARNING]
-> By game mechanics(without the use of external mods), two primary types of artificial body parts are relevant here: **Implants** and **Prosthetics**. **Implants** are attached directly to an existing natural body part, while **Prosthetics** replace the original and require its removal. 
+> By game mechanics(without the use of external mods), two primary types of artificial body parts are relevant here: **<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Implants">Implants</a>** and **<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics">Prosthetics</a>**. **Implants** are attached directly to an existing natural body part, while **Prosthetics** replace the original and require its removal. 
 > Most **Implants** are fully compatible with one another, except for skin glands which are mutually exclusive. **Prosthetic** parts, however, cannot host additional prosthetics or implants-for example, a bionic arm cannot have an Arm implant - Duelist or Hand implant - Harvester installed on it.
 # Head
 ## Eyes
