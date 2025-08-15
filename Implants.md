@@ -2433,7 +2433,7 @@
 	  <ul>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
-		<li>1x OE_EGOAmalgamationCore</li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
   </tr>
@@ -2442,7 +2442,6 @@
 > [!IMPORTANT]
 > The Symbiont acts as the biological core for Mutation-based enhancements. Once implanted, it establishes a neural bond with the host, forming the foundation required for the integration and proper function of all subsequent mutations.
 
-## Spine
 ## Skin
 ### Skin implant - Obsidian
 <table>
@@ -2754,7 +2753,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Skin implant - Obsidian</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Implants#skin-implant---obsidian">Skin implant - Obsidian</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#empyrium-synthweave">Empyrium synthweave</a></li>
 		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#orichalcum-synthweave">Orichalcum synthweave</a></li>
@@ -2991,7 +2990,7 @@
   <tr>
 	<td colspan="6">
 	  <ul>
-	    <li>$\color{Green}{\textsf{Injury Healing Factor: +150%\}}$</li>
+	    <li>$\color{Green}{\textsf{Injury Healing Factor: +150\%}}$</li>
 	  </ul>
 	</td>
   </tr>
@@ -3097,8 +3096,8 @@
   <tr>
 	<td colspan="3">
 	  <ul>
-	    <li>$\color{Green}{\textsf{Toxic Environment Resistance: +60%\}}$</li>
-		<li>$\color{Green}{\textsf{Toxic Resistance: +20%\}}$</li>
+	    <li>$\color{Green}{\textsf{Toxic Environment Resistance: +60\%}}$</li>
+		<li>$\color{Green}{\textsf{Toxic Resistance: +20\%}}$</li>
 	  </ul>
 	</td>
 	<td colspan="3">
@@ -3210,7 +3209,7 @@
   <tr>
 	<td colspan="6">
 	  <ul>
-	    <li>$\color{Green}{\textsf{Total Bleed Factor: x50%\}}$</li>
+	    <li>$\color{Green}{\textsf{Total Bleed Factor: x50\%}}$</li>
 	  </ul>
 	</td>
   </tr>
@@ -3316,7 +3315,7 @@
   <tr>
 	<td colspan="6">
 	  <ul>
-	    <li>$\color{Green}{\textsf{Immunity Gain Speed: +45%\}}$</li>
+	    <li>$\color{Green}{\textsf{Immunity Gain Speed: +45\%}}$</li>
 	  </ul>
 	</td>
   </tr>
