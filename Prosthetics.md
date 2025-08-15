@@ -1,3 +1,6 @@
+> [!WARNING]
+> By game mechanics(without the use of external mods), two primary types of artificial body parts are relevant here: **Implants** and **Prosthetics**. **Implants** are attached directly to an existing natural body part, while **Prosthetics** replace the original and require its removal. 
+> Most **Implants** are fully compatible with one another, except for skin glands which are mutually exclusive. **Prosthetic** parts, however, cannot host additional prosthetics or implants-for example, a bionic arm cannot have an Arm implant - Duelist or Hand implant - Harvester installed on it.
 # Head
 ## Eyes
 ### Bionic eye
@@ -193,7 +196,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_ProstheticEye</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#bionic-eye">Bionic eye</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#platinum-synthweave">Platinum synthweave</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -306,7 +309,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_ProstheticEye_M</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#advanced-bionic-eye">Advanced bionic eye</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -420,7 +423,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_ProstheticEye_CAC</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#cultist-bionic-eye">Cultist bionic eye</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#heroic-kit">Heroic kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -644,7 +647,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticear</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#bionic-ear">Bionic ear</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#platinum-synthweave">Platinum synthweave</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -758,7 +761,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticear_M</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#advanced-bionic-ear">Advanced bionic ear</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -873,7 +876,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticear_CAC</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#cultist-bionic-ear">Cultist bionic ear</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#heroic-kit">Heroic kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -1097,7 +1100,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticjaw</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#bionic-jaw">Bionic jaw</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#platinum-synthweave">Platinum synthweave</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -1210,7 +1213,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticjaw_M</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#advanced-bionic-jaw">Advanced bionic jaw</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -1324,7 +1327,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticjaw_CAC</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#cultist-bionic-jaw">Cultist bionic jaw</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#heroic-kit">Heroic kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -1581,7 +1584,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticarm</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#bionic-arm">Bionic arm</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -1729,7 +1732,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticarm_M</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#advanced-bionic-arm">Advanced bionic arm</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -1878,7 +1881,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticarm_CAC</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#cultist-bionic-arm">Cultist bionic arm</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#heroic-kit">Heroic kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -2136,7 +2139,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticleg</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#bionic-leg">Bionic leg</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -2249,7 +2252,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticleg_M</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#advanced-bionic-leg">Advanced bionic leg</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -2363,7 +2366,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticleg_CAC</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#cultist-bionic-leg">Cultist bionic leg</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#heroic-kit">Heroic kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -2585,7 +2588,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticspine</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#bionic-spine">Bionic spine</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -2698,7 +2701,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticspine_M</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#advanced-bionic-spine">Advanced bionic spine</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -2812,7 +2815,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticspine_CAC</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#cultist-bionic-spine">Cultist bionic spine</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#heroic-kit">Heroic kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -3032,7 +3035,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticstomach</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#bionic-stomach">Bionic stomach</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#platinum-synthweave">Platinum synthweave</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -3146,7 +3149,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticstomach_M</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#advanced-bionic-stomach">Advanced bionic stomach</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -3261,7 +3264,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticstomach_CAC</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#cultist-bionic-stomach">Cultist bionic stomach</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#heroic-kit">Heroic kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -3485,7 +3488,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticheart</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#bionic-heart">Bionic heart</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#platinum-synthweave">Platinum synthweave</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -3598,7 +3601,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticheart_M</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#advanced-bionic-heart">Advanced bionic heart</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -3712,7 +3715,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticheart_CAC</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#cultist-bionic-heart">Cultist bionic heart</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#heroic-kit">Heroic kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -3936,7 +3939,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticlung</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#bionic-lung">Bionic lung</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#platinum-synthweave">Platinum synthweave</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -4049,7 +4052,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticlung_M</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#advanced-bionic-lung">Advanced bionic lung</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -4163,7 +4166,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticlung_CAC</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#cultist-bionic-lung">Cultist bionic lung</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#heroic-kit">Heroic kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -4384,7 +4387,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prosthetickidney</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#bionic-kidney">Bionic kidney</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#platinum-synthweave">Platinum synthweave</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -4497,7 +4500,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prosthetickidney_M</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#advanced-bionic-kidney">Advanced bionic kidney</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -4611,7 +4614,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prosthetickidney_CAC</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#cultist-bionic-kidney">Cultist bionic kidney</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#heroic-kit">Heroic kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -4834,7 +4837,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticliver</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#bionic-liver">Bionic liver</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#platinum-synthweave">Platinum synthweave</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -4947,7 +4950,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticliver_M</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#advanced-bionic-liver">Advanced bionic liver</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
@@ -5061,7 +5064,7 @@
 	</td>
 	<td colspan="4">
 	  <ul>
-	    <li>1x OE_Prostheticliver_CAC</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics#cultist-bionic-liver">Cultist bionic liver</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#heroic-kit">Heroic kit</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 	  </ul>
