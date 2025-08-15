@@ -320,7 +320,108 @@ This venom weakens a target’s defenses, increasing incoming damage. Its effect
 
 ## Unstable Toxins
 Poisoning with unstable toxins. Causes random negatives or positives side effects.
-
+<table>
+  <tr>
+	<td colspan="6">
+	  <p>Possible random effects:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p>Hypothermia</p>
+	</td>
+	<td>
+	  <p>Food poisoning</p>
+	</td>
+	<td>
+	  <p>Heatstroke</p>
+	</td>
+	<td>
+	  <p>Brain shock</p>
+	</td>
+	<td>
+	  <p>Gut worms</p>
+	</td>
+	<td>
+	  <p>Muscle parasites</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p>Fibrous mechanites</p>
+	</td>
+	<td>
+	  <p>Sensory mechanites</p>
+	</td>
+	<td>
+	  <p>Ambrosia warmth</p>
+	</td>
+	<td>
+	  <p>Drunkenness</p>
+	</td>
+	<td>
+	  <p>Hangover</p>
+	</td>
+	<td>
+	  <p>Stoned on smokeleaf</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p>High on go-juice</p>
+	</td>
+	<td>
+	  <p>High on wake-up</p>
+	</td>
+	<td>
+	  <p>High on psychite tea</p>
+	</td>
+	<td>
+	  <p>High on flake</p>
+	</td>
+	<td>
+	  <p>High on yayo</p>
+	</td>
+	<td>
+	  <p><img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Psilocap hallucinations</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Medical-drugs#cosmol-high">Cosmol high</a></p>
+	</td>
+	<td>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Medical-drugs#slugol-high">Slugol high</a></p>
+	</td>
+	<td>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Battle-drugs#torraxin-high">Torraxin high</a></p>
+	</td>
+	<td>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Battle-drugs#torraxin-after-effect">Torraxin after effect</a></p>
+	</td>
+	<td>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Battle-drugs#joltixin-high">Joltixin high</a></p>
+	</td>
+	<td>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Battle-drugs#joltixin-after-effect">Joltixin after effect</a></p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Battle-drugs#luraxin-high">Luraxin high</a></p>
+	</td>
+	<td>
+	  <p><img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Battle-drugs#luraxin-after-effect">Luraxin after effect</a></p>
+	</td>
+	<td>
+	  <p><img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" /><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Battle-drugs#alcrexin-high">Alcrexin high</a></p>
+	</td>
+	<td>
+	  <p><img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" /><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Battle-drugs#alcrexin-after-effect">Alcrexin after effect</a></p>
+	</td>
+	<td colspan="2" />
+  </tr>
+</table>
 
 ---
 
