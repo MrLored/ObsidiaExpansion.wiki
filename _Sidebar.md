@@ -63,6 +63,7 @@
     - [Material](https://github.com/MrLored/ObsidiaExpansion/wiki/Material)
   - [Crafted resources](https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources)
   - [Exotic items](https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items)
+  - [Extended recipes](https://github.com/MrLored/ObsidiaExpansion/wiki/Extended-recipes)
 - **Buildings**
   - [Natural](https://github.com/MrLored/ObsidiaExpansion/wiki/Natural)
   - [Production](https://github.com/MrLored/ObsidiaExpansion/wiki/Production)
