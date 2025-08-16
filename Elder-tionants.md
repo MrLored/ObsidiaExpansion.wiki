@@ -367,6 +367,8 @@
 > [!IMPORTANT]
 > The Elder Tionant (blue) has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-provoke">Elder provoke</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-tionant-power">Elder Tionant power</a>
 
+---
+
 # Elder tionant (green)
 <table>
   <tr>
@@ -736,6 +738,8 @@
 > [!IMPORTANT]
 > The Elder Tionant (green) has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-provoke">Elder provoke</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-tionant-power">Elder Tionant power</a>
 
+---
+
 # Elder tionant (red)
 <table>
   <tr>
@@ -1104,6 +1108,8 @@
 
 > [!IMPORTANT]
 > The Elder Tionant (red) has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-provoke">Elder provoke</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-tionant-power">Elder Tionant power</a>
+
+---
 
 # Elder tionant (yellow)
 <table>
