@@ -8,7 +8,7 @@
   - [Royal Titles](https://github.com/MrLored/ObsidiaExpansion/wiki/Royal-Titles)
 - **Gear**
   - Apparel
-    - Obsidia Empire
+    - [Obsidia Empire](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Empire)
 	  - Obsidia Military Corpus
 	  - Obsidia Tech Corpus
 	  - Obsidia Crusaders Corpus
