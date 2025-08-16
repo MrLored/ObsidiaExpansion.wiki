@@ -1311,7 +1311,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Military-Corpus/_edit#omc-soldier-helmet">OMC Soldier Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Military-Corpus#omc-soldier-armor">OMC Soldier Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1395,3 +1395,357 @@
 </table>
 
 ---
+
+## OMC Officer Armor(Space Griffin)
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="6">
+	  <p>Medium power armor, perfectly protects the owner with little mobility restriction. Designed and modified for use by OMC Regular Officers.</p>
+	  <p>Pressure-sealed version designed to keep the occupant alive in outer space.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Armor</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>3005</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>10 kg</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>250</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <ul>
+	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armor-station">Obsidia armor station</a></p></li>
+	  </ul>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>OMC - Modified Equipment</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>100000</p>
+	</td>
+	<td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>General Labor Speed</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="7">
+	  <ul>
+		<li>Crafting: 6+</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p>Resources to make</p>
+	</td>
+	<td colspan="7">
+	  <ul>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Military-Corpus#omc-officer-armor">OMC Officer Armor</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Apparel:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Lifestage</b></p>
+	</td>
+	<td>
+	  <p>Adult</p>
+	</td>
+	<td>
+	  <p><b>Armor - Sharp</b></p>
+	</td>
+	<td>
+	  <p>125%</p>
+	</td>
+	<td>
+	  <p><b>Armor - Blunt</b></p>
+	</td>
+	<td>
+	  <p>60%</p>
+	</td>
+	<td>
+	  <p><b>Armor - Heat</b></p>
+	</td>
+	<td>
+	  <p>60%</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Insulation - Cold (°C)</b></p>
+	</td>
+	<td>
+	  <p>100<img src="https://i.imgur.com/IsXtyAC.png" /></p>
+	</td>
+	<td>
+	  <p><b>Insulation - Heat (°C)</b></p>
+	</td>
+	<td>
+	  <p>60<img src="https://i.imgur.com/IsXtyAC.png" /></p>
+	</td>
+	<td>
+	  <p><b>Layer</b></p>
+	</td>
+	<td>
+	  <ul>
+	    <li>Middle</li>
+		<li>Outer</li>
+	  </ul>
+	</td>
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Effect:</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <ul>
+	    <li>$\color{Green}{\textsf{Carrying Capacity: +10}}$</li>
+		<li>$\color{Green}{\textsf{Shooting Accuracy: +2}}$</li>
+		<li>$\color{Green}{\textsf{Melee Hit Chance: +2}}$</li>
+		<li>$\color{Green}{\textsf{Pain Shock Threshold: +20\%}}$</li>
+		<li>$\color{Green}{\textsf{Vacuum Resistance: +45\%}}$<img src="https://i.imgur.com/IsXtyAC.png" /></li>
+		<li>$\color{Red}{\textsf{Move Speed: -0.2}}$</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+---
+
+## OMC Officer Armor(Fogler)
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="6">
+	  <p>Medium power armor, perfectly protects the owner with little mobility restriction. Designed and modified for use by OMC Regular Officers.</p>
+	  <p>Modified with the addition of a Smokepop pack.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Armor</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>3005</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>10 kg</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>250</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <ul>
+	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armor-station">Obsidia armor station</a></p></li>
+	  </ul>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>OMC - Modified Equipment</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>100000</p>
+	</td>
+	<td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>General Labor Speed</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="7">
+	  <ul>
+		<li>Crafting: 6+</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p>Resources to make</p>
+	</td>
+	<td colspan="7">
+	  <ul>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Military-Corpus#omc-officer-armor">OMC Officer Armor</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Apparel:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Lifestage</b></p>
+	</td>
+	<td>
+	  <p>Adult</p>
+	</td>
+	<td>
+	  <p><b>Armor - Sharp</b></p>
+	</td>
+	<td>
+	  <p>125%</p>
+	</td>
+	<td>
+	  <p><b>Armor - Blunt</b></p>
+	</td>
+	<td>
+	  <p>60%</p>
+	</td>
+	<td>
+	  <p><b>Armor - Heat</b></p>
+	</td>
+	<td>
+	  <p>60%</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Insulation - Cold (°C)</b></p>
+	</td>
+	<td>
+	  <p>30</p>
+	</td>
+	<td>
+	  <p><b>Insulation - Heat (°C)</b></p>
+	</td>
+	<td>
+	  <p>40</p>
+	</td>
+	<td>
+	  <p><b>Layer</b></p>
+	</td>
+	<td>
+	  <ul>
+	    <li>Middle</li>
+		<li>Outer</li>
+	  </ul>
+	</td>
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Effect:</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <ul>
+	    <li>$\color{Green}{\textsf{Carrying Capacity: +10}}$</li>
+		<li>$\color{Green}{\textsf{Shooting Accuracy: +2}}$</li>
+		<li>$\color{Green}{\textsf{Melee Hit Chance: +2}}$</li>
+		<li>$\color{Green}{\textsf{Pain Shock Threshold: +20\%}}$</li>
+		<li>$\color{Red}{\textsf{Move Speed: -0.2}}$</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+> [!NOTE]
+> A built-in smokepop pack can be manually activated to create a cloud of blind smoke of a quality-dependent radius around its user(with a base radius value of 6.9 tiles). Pawns under the control the player will never automatically use the pack - instead it must be manually activated by the player.
