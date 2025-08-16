@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/DLCZLwN.png" />
 	</td>
 	<td colspan="6">
 	  <p>Small Obsidias berries are tasty and sweet.</p>
@@ -108,7 +108,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/GtIQJFs.png" />
 	</td>
 	<td colspan="6">
 	  <p>Obsidias juicy crystal fruit that can be used as a meat substitute.</p>
@@ -213,7 +213,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/ASjlFmW.png" />
 	</td>
 	<td colspan="6">
 	  <p>Obsidias juicy crystal fruit that can be used as a meat substitute.</p>
