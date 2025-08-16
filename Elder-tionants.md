@@ -35,6 +35,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -361,7 +362,10 @@
 </table>
 
 > [!NOTE]
-> Uniquely, Tionant (blue) can crossbreed with Elder Tionant (blue), with the resultant child being the same race as the mother.
+> Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-blue">Tionant (blue)</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-blue">Elder Tionant (blue)</a>, with the resultant child being the same race as the mother.
+
+> [!IMPORTANT]
+> The Elder Tionant (blue) has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-provoke">Elder provoke</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-tionant-power">Elder Tionant power</a>
 
 # Elder tionant (green)
 <table>
@@ -400,6 +404,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -726,7 +731,10 @@
 </table>
 
 > [!NOTE]
-> Uniquely, Tionant (green) can crossbreed with Elder Tionant (green), with the resultant child being the same race as the mother.
+> Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-green">Tionant (green)</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-green">Elder Tionant (green)</a>, with the resultant child being the same race as the mother.
+
+> [!IMPORTANT]
+> The Elder Tionant (green) has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-provoke">Elder provoke</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-tionant-power">Elder Tionant power</a>
 
 # Elder tionant (red)
 <table>
@@ -765,6 +773,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -1091,7 +1100,10 @@
 </table>
 
 > [!NOTE]
-> Uniquely, Tionant (red) can crossbreed with Elder Tionant (red), with the resultant child being the same race as the mother.
+> Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-red">Tionant (red)</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-red">Elder Tionant (red)</a>, with the resultant child being the same race as the mother.
+
+> [!IMPORTANT]
+> The Elder Tionant (red) has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-provoke">Elder provoke</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-tionant-power">Elder Tionant power</a>
 
 # Elder tionant (yellow)
 <table>
@@ -1130,6 +1142,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -1456,4 +1469,7 @@
 </table>
 
 > [!NOTE]
-> Uniquely, Tionant (yellow) can crossbreed with Elder Tionant (yellow), with the resultant child being the same race as the mother.
+> Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-yellow">Tionant (yellow)</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-yellow">Elder Tionant (yellow)</a>, with the resultant child being the same race as the mother.
+
+> [!IMPORTANT]
+> The Elder Tionant (yellow) has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-provoke">Elder provoke</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-tionant-power">Elder Tionant power</a>
