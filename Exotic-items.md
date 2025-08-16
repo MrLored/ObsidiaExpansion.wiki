@@ -1,3 +1,73 @@
+# Obsidia datapad
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="6">
+	  <p>A datapad which describes obsidia technology and methods for using it. Reading datapad can help unlock new obsidia technologies.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Book</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>225</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>1</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.5 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>100</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>0%</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+</table>
+
+> [!NOTE]
+> - Obsidia datapad can be read by colonists as a recreation activity, with a recreation power of 1. All books will also train intellectual at a rate of 250 XP per in-game hour.
+> - Each Obsidia datapad has one or two Obsidia Expansion research projects. Whenever colonists read the Obsidia datapad, they will also generate points towards those projects.
+
+---
+
 # Compressed syntherius
 <table>
   <tr>
