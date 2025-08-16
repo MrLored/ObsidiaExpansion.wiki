@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/LNYxJdu.png" />
 	</td>
 	<td colspan="8">
 	  <p>Most rare material. Obsidian is extremely strong due to its unique molecular structure.</p>
@@ -257,7 +257,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/dxPYtUP.png" />
 	</td>
 	<td colspan="8">
 	  <p>The most beautiful metal of them all. Just look at this precious...</p>
@@ -633,7 +633,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/YzebMeo.png" />
 	</td>
 	<td colspan="8">
 	  <p>Beautiful and strong metal used for building of structures, weapons, and machines.</p>
@@ -892,7 +892,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/U7EIbEJ.png" />
 	</td>
 	<td colspan="8">
 	  <p>Synthesized metal based on Obsidian using Platinum. This metal is incredibly strong but difficult to build.</p>
@@ -1155,7 +1155,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/dYcWDCK.png" />
 	</td>
 	<td colspan="8">
 	  <p>Synthesized metal based on Mythril using Platinum. This metal is incredibly beautiful but difficult to build.</p>
