@@ -41,8 +41,9 @@
 - **Artificial body parts**
   - [Prosthetics](https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics)
   - [Implants](https://github.com/MrLored/ObsidiaExpansion/wiki/Implants)
-  - Cyberwares
-  - Symbiont Mutations
+  - [Cyberwares](https://github.com/MrLored/ObsidiaExpansion/wiki/Cyberwares)
+  - [Cyberwares AI](https://github.com/MrLored/ObsidiaExpansion/wiki/Cyberwares-AI)
+  - [Symbiont Mutations](https://github.com/MrLored/ObsidiaExpansion/wiki/Symbiont-Mutations)
 - **Resources**
   - Food
     - [Raw food](https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food)
