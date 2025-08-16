@@ -45,6 +45,7 @@
   - [Cyberwares AI](https://github.com/MrLored/ObsidiaExpansion/wiki/Cyberwares-AI)
   - [Symbiont Mutations](https://github.com/MrLored/ObsidiaExpansion/wiki/Symbiont-Mutations)
   - [Ghoul Augmentations](https://github.com/MrLored/ObsidiaExpansion/wiki/Ghoul-Augmentations)
+  - [Surgical Procedures](https://github.com/MrLored/ObsidiaExpansion/wiki/Surgical-Procedures)
 - **Resources**
   - Food
     - [Raw food](https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food)
