@@ -35,6 +35,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -354,4 +355,7 @@
 </table>
 
 > [!NOTE]
-> Uniquely, Raptor can crossbreed with Elder Raptor, with the resultant child being the same race as the mother.
+> Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raptor">Raptor</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-raptor">Elder Raptor</a>, with the resultant child being the same race as the mother.
+
+> [!IMPORTANT]
+> The Elder Raptor has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-jump">Elder jump</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-raptor-power">Elder Raptor power</a>
