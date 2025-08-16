@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/IOTasDU.png" />
 	</td>
 	<td colspan="6">
 	  <p>Unique Obsidias resource. Used to synthesize other resources, craft weapons, and other industries in Obsidia.</p>
@@ -73,7 +73,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/0RMooWh.png" />
 	</td>
 	<td colspan="6">
 	  <p>The seed of an EGO tree. It can be planted to create a new EGO tree. Also used in genetic experiments or for amalgam gestating.</p>
