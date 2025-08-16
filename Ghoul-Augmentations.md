@@ -690,3 +690,146 @@
 
 > [!IMPORTANT]
 > This ghoul body prosthetic grants the host two unique abilities, [Kinetic Drive] and [Bastion Drive].
+
+## Kinetic Drive
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="4">
+	  <p>Use the Crusader's Drive to saturate the bloodstream with volatile stimulants and synthetic adrenaline, permitting the ghoul to move and attack at incredible speeds for a short time, at the cost of rising metabolic strain.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Ability:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Casting Time</b></p>
+	</td>
+	<td>
+	  <p>0 secs</p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
+	</td>
+	<td>
+	  <p>7200 ticks</p>
+	</td>
+	<td>
+	  <p><b>Duration</b></p>
+	</td>
+	<td>
+	  <p>45 secs</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Range</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Area of Effect</b></p>
+	</td>
+	<td>
+	  <p>Self</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+</table>
+
+### Kinetic Drive effect
+This creature's blood is saturated with volatile stimulants and synthetic adrenaline, greatly enhancing its speed and combat reflexes, at the cost of rising metabolic strain.
+<table>
+  <tr>
+	<td>
+	  <p>Effect</p>
+	</td>
+  </tr>
+  <tr>	
+	<td>
+	  <ul>
+		<li>$\color{Green}{\textsf{Melee Damage Factor: x150\%}}$</li>
+		<li>$\color{Green}{\textsf{Melee Cooldown: x75\%}}$</li>
+		<li>$\color{Green}{\textsf{Move Speed: +4}}$</li>
+		<li>$\color{Red}{\textsf{Hunger Rate Offset: +30\%}}$</li>
+	  </ul>
+	</td>
+  </tr>	
+</table>
+
+## Bastion Drive
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="4">
+	  <p>Use the Crusader's Drive to saturate the bloodstream with volatile stimulants and synthetic adrenaline, permitting the ghoul to move and attack at incredible speeds for a short time, at the cost of rising metabolic strain.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Ability:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Casting Time</b></p>
+	</td>
+	<td>
+	  <p>0 secs</p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
+	</td>
+	<td>
+	  <p>7200 ticks</p>
+	</td>
+	<td>
+	  <p><b>Duration</b></p>
+	</td>
+	<td>
+	  <p>45 secs</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Range</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+	<td>
+	  <p><b>Area of Effect</b></p>
+	</td>
+	<td>
+	  <p>Self</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+</table>
+
+### Bastion Drive effect
+This creature's blood is saturated with protective catalysts and biochemical shields, hardening its body against injury and fire, at the cost of rising metabolic strain.
+<table>
+  <tr>
+	<td>
+	  <p>Effect</p>
+	</td>
+  </tr>
+  <tr>	
+	<td>
+	  <ul>
+		<li>$\color{Green}{\textsf{Incoming Damage Multiplier: x50\%}}$</li>
+		<li>$\color{Green}{\textsf{Flammability: x0\%}}$</li>
+		<li>$\color{Red}{\textsf{Hunger Rate Offset: +30\%}}$</li>
+	  </ul>
+	</td>
+  </tr>	
+</table>
