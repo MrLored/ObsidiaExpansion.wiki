@@ -33,6 +33,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -279,7 +280,7 @@
 	</td>
 	<td>
 	  <p>6 dmg (Blunt)</p>
-	  <p>4 dmg (Acid)</p>
+	  <p>4 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>21%</p>
@@ -295,7 +296,7 @@
 	</td>
 	<td>
 	  <p>8 dmg (Bite)</p>
-	  <p>4 dmg (Acid)</p>
+	  <p>4 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>21%</p>
@@ -315,59 +316,48 @@
 	  <p><b>Range</b></p>
 	</td>
 	<td>
-	  <p><b>Accuracy</b></p>
-	</td>
-	<td>
-	  <p><b>Damage</b></p>
-	</td>
-	<td>
-	  <p><b>Burst Count</b></p>
-	</td>
-	<td>
-	  <p><b>Armor penetration</b></p>
-	</td>
-	<td>
-	  <p><b>Stopping power</b></p>
-	</td>
-	<td>
-	  <p><b>Warm-Up</b></p>
-	</td>
-	<td>
-	  <p><b>Cooldown</b></p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Velocity</b></p>
-	</td>
-	<td colspan="7" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Ranged Combat:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
 	  <p>23.9 tiles</p>
+	</td>
+	<td>
+	  <p><b>Accuracy</b></p>
 	</td>
 	<td>
 	  <p>90% - 100% - 100% - 80%</p>
 	</td>
 	<td>
-	  <p>6 dmg (Acid)</p>
+	  <p><b>Damage</b></p>
+	</td>
+	<td>
+	  <p>6 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
+	</td>
+	<td>
+	  <p><b>Burst Count</b></p>
 	</td>
 	<td>
 	  <p>1 (per burst)</p>
+	</td>
+  </tr>
+  <tr>	
+	<td>
+	  <p><b>Armor penetration</b></p>
 	</td>
 	<td>
 	  <p>15%</p>
 	</td>
 	<td>
+	  <p><b>Stopping power</b></p>
+	</td>
+	<td>
 	  <p>0.5</p>
 	</td>
 	<td>
+	  <p><b>Warm-Up</b></p>
+	</td>
+	<td>
 	  <p>1 seconds</p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
 	</td>
 	<td>
 	  <p>-</p>
@@ -375,11 +365,16 @@
   </tr>
   <tr>
 	<td>
+	  <p><b>Velocity</b></p>
+	</td>
+	<td>
 	  <p>65 (m/s)</p>
 	</td>
-	<td colspan="7" />
+	<td colspan="6" />
   </tr>
 </table>
+
+---
 
 # Cryo Bruul
 <table>
@@ -416,6 +411,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -662,7 +658,7 @@
 	</td>
 	<td>
 	  <p>6 dmg (Blunt)</p>
-	  <p>4 dmg (Cryo)</p>
+	  <p>4 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Cryo</a>)</p>
 	</td>
 	<td>
 	  <p>21%</p>
@@ -678,7 +674,7 @@
 	</td>
 	<td>
 	  <p>8 dmg (Bite)</p>
-	  <p>4 dmg (Cryo)</p>
+	  <p>4 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Cryo</a>)</p>
 	</td>
 	<td>
 	  <p>21%</p>
@@ -688,7 +684,7 @@
 	</td>
 	<td colspan="4" />
   </tr>
-  <tr>
+    <tr>
 	<td colspan="8">
 	  <p>Ranged Combat:</p>
 	</td>
@@ -698,59 +694,48 @@
 	  <p><b>Range</b></p>
 	</td>
 	<td>
-	  <p><b>Accuracy</b></p>
-	</td>
-	<td>
-	  <p><b>Damage</b></p>
-	</td>
-	<td>
-	  <p><b>Burst Count</b></p>
-	</td>
-	<td>
-	  <p><b>Armor penetration</b></p>
-	</td>
-	<td>
-	  <p><b>Stopping power</b></p>
-	</td>
-	<td>
-	  <p><b>Warm-Up</b></p>
-	</td>
-	<td>
-	  <p><b>Cooldown</b></p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Velocity</b></p>
-	</td>
-	<td colspan="7" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Ranged Combat:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
 	  <p>23.9 tiles</p>
+	</td>
+	<td>
+	  <p><b>Accuracy</b></p>
 	</td>
 	<td>
 	  <p>90% - 100% - 100% - 80%</p>
 	</td>
 	<td>
-	  <p>6 dmg (Cryo)</p>
+	  <p><b>Damage</b></p>
+	</td>
+	<td>
+	  <p>6 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Cryo</a>)</p>
+	</td>
+	<td>
+	  <p><b>Burst Count</b></p>
 	</td>
 	<td>
 	  <p>1 (per burst)</p>
+	</td>
+  </tr>
+  <tr>	
+	<td>
+	  <p><b>Armor penetration</b></p>
 	</td>
 	<td>
 	  <p>15%</p>
 	</td>
 	<td>
+	  <p><b>Stopping power</b></p>
+	</td>
+	<td>
 	  <p>0.5</p>
 	</td>
 	<td>
+	  <p><b>Warm-Up</b></p>
+	</td>
+	<td>
 	  <p>1 seconds</p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
 	</td>
 	<td>
 	  <p>-</p>
@@ -758,11 +743,16 @@
   </tr>
   <tr>
 	<td>
+	  <p><b>Velocity</b></p>
+	</td>
+	<td>
 	  <p>65 (m/s)</p>
 	</td>
-	<td colspan="7" />
+	<td colspan="6" />
   </tr>
 </table>
+
+---
 
 # Fire Bruul
 <table>
@@ -799,6 +789,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -1108,32 +1099,58 @@
 	</td>
 	<td colspan="7" />
   </tr>
-  <tr>
+    <tr>
 	<td colspan="8">
 	  <p>Ranged Combat:</p>
 	</td>
   </tr>
   <tr>
 	<td>
+	  <p><b>Range</b></p>
+	</td>
+	<td>
 	  <p>23.9 tiles</p>
+	</td>
+	<td>
+	  <p><b>Accuracy</b></p>
 	</td>
 	<td>
 	  <p>90% - 100% - 100% - 80%</p>
 	</td>
 	<td>
+	  <p><b>Damage</b></p>
+	</td>
+	<td>
 	  <p>6 dmg (Flame)</p>
 	</td>
 	<td>
+	  <p><b>Burst Count</b></p>
+	</td>
+	<td>
 	  <p>1 (per burst)</p>
+	</td>
+  </tr>
+  <tr>	
+	<td>
+	  <p><b>Armor penetration</b></p>
 	</td>
 	<td>
 	  <p>15%</p>
 	</td>
 	<td>
+	  <p><b>Stopping power</b></p>
+	</td>
+	<td>
 	  <p>0.5</p>
 	</td>
 	<td>
+	  <p><b>Warm-Up</b></p>
+	</td>
+	<td>
 	  <p>1 seconds</p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
 	</td>
 	<td>
 	  <p>-</p>
@@ -1141,11 +1158,16 @@
   </tr>
   <tr>
 	<td>
+	  <p><b>Velocity</b></p>
+	</td>
+	<td>
 	  <p>65 (m/s)</p>
 	</td>
-	<td colspan="7" />
+	<td colspan="6" />
   </tr>
 </table>
+
+---
 
 # EMP Bruul
 <table>
@@ -1182,6 +1204,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -1454,7 +1477,7 @@
 	</td>
 	<td colspan="4" />
   </tr>
-  <tr>
+    <tr>
 	<td colspan="8">
 	  <p>Ranged Combat:</p>
 	</td>
@@ -1464,59 +1487,48 @@
 	  <p><b>Range</b></p>
 	</td>
 	<td>
-	  <p><b>Accuracy</b></p>
-	</td>
-	<td>
-	  <p><b>Damage</b></p>
-	</td>
-	<td>
-	  <p><b>Burst Count</b></p>
-	</td>
-	<td>
-	  <p><b>Armor penetration</b></p>
-	</td>
-	<td>
-	  <p><b>Stopping power</b></p>
-	</td>
-	<td>
-	  <p><b>Warm-Up</b></p>
-	</td>
-	<td>
-	  <p><b>Cooldown</b></p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Velocity</b></p>
-	</td>
-	<td colspan="7" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Ranged Combat:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
 	  <p>23.9 tiles</p>
+	</td>
+	<td>
+	  <p><b>Accuracy</b></p>
 	</td>
 	<td>
 	  <p>90% - 100% - 100% - 80%</p>
 	</td>
 	<td>
+	  <p><b>Damage</b></p>
+	</td>
+	<td>
 	  <p>6 dmg (EMP)</p>
 	</td>
 	<td>
+	  <p><b>Burst Count</b></p>
+	</td>
+	<td>
 	  <p>1 (per burst)</p>
+	</td>
+  </tr>
+  <tr>	
+	<td>
+	  <p><b>Armor penetration</b></p>
 	</td>
 	<td>
 	  <p>15%</p>
 	</td>
 	<td>
+	  <p><b>Stopping power</b></p>
+	</td>
+	<td>
 	  <p>0.5</p>
 	</td>
 	<td>
+	  <p><b>Warm-Up</b></p>
+	</td>
+	<td>
 	  <p>1 seconds</p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
 	</td>
 	<td>
 	  <p>-</p>
@@ -1524,8 +1536,11 @@
   </tr>
   <tr>
 	<td>
+	  <p><b>Velocity</b></p>
+	</td>
+	<td>
 	  <p>65 (m/s)</p>
 	</td>
-	<td colspan="7" />
+	<td colspan="6" />
   </tr>
 </table>
