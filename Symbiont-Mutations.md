@@ -3630,7 +3630,7 @@
 </table>
 
 > [!IMPORTANT]
-> This mutator grants the symbiont host the ability [Elder Direwolf power], one of the unique powers of the Elder Direwolf.
+> This mutator grants the symbiont host the ability <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-direwolf-power">Elder Direwolf power</a>, one of the unique powers of the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-direwolf">Elder Direwolf</a>.
 
 ---
 
@@ -3915,7 +3915,7 @@
 </table>
 
 > [!IMPORTANT]
-> This mutator grants the symbiont host the ability [Elder Raptor power], one of the unique powers of the Elder Raptor.
+> This mutator grants the symbiont host the ability <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-raptor-power">Elder Raptor power</a>, one of the unique powers of the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-raptor">Elder Raptor</a>.
 
 ## Mutation - Elder Ogren
 <table>
@@ -4198,7 +4198,7 @@
 </table>
 
 > [!IMPORTANT]
-> This mutator grants the symbiont host the ability [Elder Ogren power], one of the unique powers of the Elder Ogren.
+> This mutator grants the symbiont host the ability <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-ogren-power">Elder Ogren power</a>, one of the unique powers of the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-ogren">Elder Ogren</a>.
 
 ## Mutation - Elder Tionant
 <table>
@@ -4481,4 +4481,4 @@
 </table>
 
 > [!IMPORTANT]
-> This mutator grants the symbiont host the ability [Elder Tionant power], one of the unique powers of the Elder Tionant.
+> This mutator grants the symbiont host the ability <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-tionant-power">Elder Tionant power</a>, one of the unique powers of the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants">Elder Tionants</a>.
