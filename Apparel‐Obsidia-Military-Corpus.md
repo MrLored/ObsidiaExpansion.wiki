@@ -2828,7 +2828,180 @@
 </table>
 
 > [!NOTE]
-> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered [OMC tactical turret] is launched toward the target tile, where it deploys and begins operating.
+> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Military-Corpus#omc-tactical-turret">OMC tactical turret</a> is launched toward the target tile, where it deploys and begins operating.
 > - Ability can be activated 3 time before needing to be reloaded for 30x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
 ### OMC tactical turret
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="6">
+	  <p>An automatic OMC Auto Pistol-equipped turret. It will stop functioning once its battery runs out.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Security</p>
+	</td>
+	<td>
+	  <p><b>Beauty</b></p>
+	</td>
+	<td>
+	  <p>15</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>225</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>10%</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Building:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Size</b></p>
+	</td>
+	<td>
+	  <p>1x1</p>
+	</td>
+	<td>
+	  <p><b>Minifiable</b></p>
+	</td>
+	<td>
+	  <p>False</p>
+	</td>
+	<td>
+	  <p><b>Blocks Wind</b></p>
+	</td>
+	<td>
+	  <p>False</p>
+	</td>
+	<td>
+	  <p><b>Placeable</b></p>
+	</td>
+	<td>
+	  <p>False</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Passability</b></p>
+	</td>
+	<td>
+	  <p>Pass Through Only</p>
+	</td>
+	<td>
+	  <p><b>Cover Effectiveness</b></p>
+	</td>
+	<td>
+	  <p>40%</p>
+	</td>
+	<td>
+	  <p><b>Terrain Affordance</b></p>
+	</td>
+	<td>
+	  <p>Light</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Pawn Stats:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Combat Power</b></p>
+	</td>
+	<td>
+	  <p>65</p>
+	</td>
+	<td colspan="6" />
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Ranged Combat:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Range</b></p>
+	</td>
+	<td>
+	  <p>20.9 tiles</p>
+	</td>
+	<td>
+	  <p><b>Accuracy</b></p>
+	</td>
+	<td>
+	  <p>80% - 70% - 40% - 20%</p>
+	</td>	
+	<td>
+	  <p><b>Damage</b></p>
+	</td>
+	<td>
+	  <p>6 dmg (Bullet)</p>
+	</td>
+	<td>
+	  <p><b>Burst Count</b></p>
+	</td>
+	<td>
+	  <p>5 (per burst)</p>
+	</td>
+  </tr>
+  <tr>	
+	<td>
+	  <p><b>Armor penetration</b></p>
+	</td>
+	<td>
+	  <p>10%</p>
+	</td>
+	<td>
+	  <p><b>Stopping power</b></p>
+	</td>
+	<td>
+	  <p>0.5</p>
+	</td>
+	<td>
+	  <p><b>Warm-Up</b></p>
+	</td>
+	<td>
+	  <p>0 seconds</p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
+	</td>
+	<td>
+	  <p>1.9 seconds</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Velocity</b></p>
+	</td>
+	<td>
+	  <p>70 (m/s)</p>
+	</td>
+	<td colspan="7" />
+  </tr>
+</table>
