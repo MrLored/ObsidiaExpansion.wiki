@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/ZhUL4VM.png" />
 	</td>
 	<td colspan="8">
 	  <p>Unique wood. More durable and less flammable, while being lighter.</p>
@@ -225,13 +225,15 @@
 </table>
 
 > [!NOTE]
-> Can be obtained by harvesting: Fungi tree
+> Can be obtained by harvesting: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Trees#fungi-tree">Fungi tree</a>
+
+---
 
 # Dragonian wood
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/1X7keZz.png" />
 	</td>
 	<td colspan="8">
 	  <p>Rare type of wood. Very valuable, durable and beautiful, yet heavy.</p>
@@ -575,4 +577,4 @@
 </table>
 
 > [!NOTE]
-> Can be obtained by harvesting: Dragonian tree
+> Can be obtained by harvesting: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Trees#dragonian-tree">Dragonian tree</a>
