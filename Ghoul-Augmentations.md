@@ -689,7 +689,7 @@
 </table>
 
 > [!IMPORTANT]
-> This ghoul body prosthetic grants the host two unique abilities, [Kinetic Drive] and [Bastion Drive].
+> This ghoul body prosthetic grants the host two unique abilities, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ghoul-Augmentations#kinetic-drive">Kinetic Drive</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ghoul-Augmentations#bastion-drive">Bastion Drive</a>.
 
 ## Kinetic Drive
 <table>
