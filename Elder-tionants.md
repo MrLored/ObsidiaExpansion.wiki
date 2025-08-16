@@ -334,7 +334,7 @@
 	</td>
 	<td>
 	  <p>15 dmg (Bite)</p>
-	  <p>15 dmg (Acid)</p>
+	  <p>15 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>30%</p>
@@ -705,7 +705,7 @@
 	</td>
 	<td>
 	  <p>15 dmg (Bite)</p>
-	  <p>15 dmg (Acid)</p>
+	  <p>15 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>30%</p>
@@ -1076,7 +1076,7 @@
 	</td>
 	<td>
 	  <p>15 dmg (Bite)</p>
-	  <p>15 dmg (Acid)</p>
+	  <p>15 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>30%</p>
@@ -1447,7 +1447,7 @@
 	</td>
 	<td>
 	  <p>15 dmg (Bite)</p>
-	  <p>15 dmg (Acid)</p>
+	  <p>15 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>30%</p>
