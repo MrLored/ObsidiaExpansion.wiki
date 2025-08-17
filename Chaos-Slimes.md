@@ -66,7 +66,7 @@
 	  <p><b>Mass</b></p>
 	</td>
 	<td>
-	  <p>90 kg</p>
+	  <p>15 kg</p>
 	</td>
 	<td>
 	  <p><b>Toxic Resistance</b></p>
@@ -98,7 +98,7 @@
 	  <p><b>Filth Rate</b></p>
 	</td>
 	<td>
-	  <p>16</p>
+	  <p>9</p>
 	</td>
 	<td>
 	  <p><b>Life Expectancy</b></p>
@@ -318,7 +318,7 @@
 	  <p><b>Mass</b></p>
 	</td>
 	<td>
-	  <p>90 kg</p>
+	  <p>33 kg</p>
 	</td>
 	<td>
 	  <p><b>Toxic Resistance</b></p>
@@ -350,7 +350,7 @@
 	  <p><b>Filth Rate</b></p>
 	</td>
 	<td>
-	  <p>16</p>
+	  <p>9</p>
 	</td>
 	<td>
 	  <p><b>Life Expectancy</b></p>
@@ -501,7 +501,7 @@
 > If killed, may drop: x0-1 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and x0-5 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
 
 > [!CAUTION]
-> If killed, divide into: x3 OE_ChaosSlime_Larval
+> If killed, divide into: x3 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#larval-chaos-slime">Larval chaos slime</a>
 
 ---
 
@@ -573,7 +573,7 @@
 	  <p><b>Mass</b></p>
 	</td>
 	<td>
-	  <p>90 kg</p>
+	  <p>66 kg</p>
 	</td>
 	<td>
 	  <p><b>Toxic Resistance</b></p>
@@ -605,7 +605,7 @@
 	  <p><b>Filth Rate</b></p>
 	</td>
 	<td>
-	  <p>16</p>
+	  <p>9</p>
 	</td>
 	<td>
 	  <p><b>Life Expectancy</b></p>
@@ -756,7 +756,7 @@
 > If killed, may drop: x0-1 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and x0-10 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
 
 > [!CAUTION]
-> If killed, divide into: x2 OE_ChaosSlime_Adult
+> If killed, divide into: x2 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#adult-chaos-slime">Adult chaos slime</a>
 
 ---
 
@@ -828,7 +828,7 @@
 	  <p><b>Mass</b></p>
 	</td>
 	<td>
-	  <p>90 kg</p>
+	  <p>99 kg</p>
 	</td>
 	<td>
 	  <p><b>Toxic Resistance</b></p>
@@ -860,7 +860,7 @@
 	  <p><b>Filth Rate</b></p>
 	</td>
 	<td>
-	  <p>16</p>
+	  <p>9</p>
 	</td>
 	<td>
 	  <p><b>Life Expectancy</b></p>
@@ -1011,7 +1011,7 @@
 > If killed, may drop: x0-1 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and x0-15 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
 
 > [!CAUTION]
-> If killed, divide into: x4 OE_ChaosSlime_Adult and OE_ChaosSlime_Badass
+> If killed, divide into: x4 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#adult-chaos-slime">Adult chaos slime</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#badass-chaos-slime">Badass chaos slime</a>
 
 ---
 
@@ -1083,7 +1083,7 @@
 	  <p><b>Mass</b></p>
 	</td>
 	<td>
-	  <p>90 kg</p>
+	  <p>120 kg</p>
 	</td>
 	<td>
 	  <p><b>Toxic Resistance</b></p>
@@ -1115,7 +1115,7 @@
 	  <p><b>Filth Rate</b></p>
 	</td>
 	<td>
-	  <p>16</p>
+	  <p>9</p>
 	</td>
 	<td>
 	  <p><b>Life Expectancy</b></p>
@@ -1269,7 +1269,7 @@
 > If killed, may drop: x0-1 Shard, x0-1 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and x0-20 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
 
 > [!CAUTION]
-> If killed, divide into: x6 OE_ChaosSlime_Badass and OE_ChaosSlime_SuperBadass
+> If killed, divide into: x6 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#badass-chaos-slime">Badass chaos slime</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#super-badass-chaos-slime">Super Badass chaos slime</a>
 
 ---
 
@@ -1341,7 +1341,7 @@
 	  <p><b>Mass</b></p>
 	</td>
 	<td>
-	  <p>90 kg</p>
+	  <p>180 kg</p>
 	</td>
 	<td>
 	  <p><b>Toxic Resistance</b></p>
@@ -1373,7 +1373,7 @@
 	  <p><b>Filth Rate</b></p>
 	</td>
 	<td>
-	  <p>16</p>
+	  <p>9</p>
 	</td>
 	<td>
 	  <p><b>Life Expectancy</b></p>
@@ -1475,4 +1475,4 @@
 > If killed, may drop: x0-3 Shard, x0-1 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and x0-35 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
 
 > [!CAUTION]
-> If killed, divide into: x12 OE_ChaosSlime_Badass, OE_ChaosSlime_SuperBadass and OE_ChaosSlime_UltimateBadass
+> If killed, divide into: x12 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#badass-chaos-slime">Badass chaos slime</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#super-badass-chaos-slime">Super Badass chaos slime</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#ultimate-badass-chaos-slime">Ultimate Badass chaos slime</a>
