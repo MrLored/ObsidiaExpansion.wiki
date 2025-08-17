@@ -257,7 +257,7 @@
 
 > [!IMPORTANT]
 > - OCC Dominator has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">Redline</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#vanguard">Vanguard</a>
-> - OCC Dominator armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Cyber-Arachna#cyber-arachna-turrets">Mech Balor</a> 
+> - OCC Dominator armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OCC-Dominator#mech-balor">Mech Balor</a> 
 
 > [!TIP]
 > Dead OCC Dominator may be shredded for: 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
