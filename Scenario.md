@@ -62,14 +62,14 @@
 	<td>
 	  <p>Various resources:</p>
 	  <ul>
-	    <li>1x Obsidia Synthesis Printer</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></li>
 		<li>1000x Silver</li>
 	    <li>500x Steel</li>
 	    <li>500x Wood</li>
 		<li>30x Components</li>
 		<li>5x Advanced component</li>
-	    <li>25x Yellow Tionant Jelly</li>
-	    <li>15x Blue Tionant Jelly</li>
+	    <li>25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#yellow-tionant-jelly">Yellow Tionant Jelly</a></li>
+	    <li>15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Medical-Items#blue-tionant-jelly">Blue Tionant Jelly</a></li>
 	  </ul>
 	</td>
 	<td>
@@ -106,6 +106,8 @@
 	</td>
   </tr>
 </table>
+
+---
 
 ## Obsidia Agent
 <table>
@@ -171,10 +173,10 @@
 	<td>
 	  <p>Various resources:</p>
 	  <ul>
-	    <li>1x Obsidia Synthesis Printer</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></li>
 		<li>2000x Silver</li>
-	    <li>15x Yellow Tionant Jelly</li>
-	    <li>5x Blue Tionant Jelly</li>
+	    <li>15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#yellow-tionant-jelly">Yellow Tionant Jelly</a></li>
+	    <li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Medical-Items#blue-tionant-jelly">Blue Tionant Jelly</a></li>
 	  </ul>
 	</td>
 	<td>
@@ -191,8 +193,8 @@
 	<td>
 	  <p>Various armor:</p>
 	  <ul>
-	    <li>1x OMC Soldier Helmet</li>
-	    <li>1x OMC Soldier Armor</li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Military-Corpus#omc-soldier-helmet">OMC Soldier Helmet</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Military-Corpus#omc-soldier-armor">OMC Soldier Armor</a></li>
 	  </ul>
 	</td>
 	<td>
@@ -212,6 +214,8 @@
 	</td>
   </tr>
 </table>
+
+---
 
 ## Lich Awakening
 > [!IMPORTANT]
@@ -325,6 +329,8 @@
 	</td>
   </tr>
 </table>
+
+---
 
 ## Archlich of the Void
 > [!IMPORTANT]
@@ -440,6 +446,8 @@
   </tr>
 </table>
 
+---
+
 ## The Unfinished Experiments
 > [!IMPORTANT]
 > Mod required: [Obsidia Expansion - Amalgams Xenotype](https://steamcommunity.com/sharedfiles/filedetails/?id=3476134915)
@@ -511,13 +519,13 @@
 	<td>
 	  <p>Various resources:</p>
 	  <ul>
-		<li>50x Obsidian</li>
-		<li>35x Mythril</li>
-		<li>25x Syntherius</li>
+		<li>50x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>35x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 		<li>10x Component</li>
 	    <li>20x Packaged Survival Meal</li>
 		<li>10x Medicine</li>
-		<li>8x Timbium</li>
+		<li>8x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Social-drugs#timbium">Timbium</a></li>
 	  </ul>
 	</td>
 	<td>
@@ -553,6 +561,8 @@
 	</td>
   </tr>
 </table>
+
+---
 
 ## Shards of Memory
 > [!IMPORTANT]
@@ -620,7 +630,7 @@
 	  <ul>
 	    <li>15x Packaged Survival Meal</li>
 		<li>5x Medicine</li>
-		<li>15x Timbium</li>
+		<li>15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Social-drugs#timbium">Timbium</a></li>
 		<li>15x Nanogel</li>
 		<li>1x Archo Nanomorphosis Serum</li>
 	  </ul>
