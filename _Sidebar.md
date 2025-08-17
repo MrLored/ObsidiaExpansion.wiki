@@ -92,7 +92,7 @@
   - Fauna
     - [Animals](https://github.com/MrLored/ObsidiaExpansion/wiki/Animals)
 	- Slimes
-	- Mechanoids
+	- [Mechanoids](https://github.com/MrLored/ObsidiaExpansion/wiki/Mechanoids)
 	- [Entities](https://github.com/MrLored/ObsidiaExpansion/wiki/Entities)
 	- [Elder Beasts](https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts)
 - **[Damage Types](https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types)**
