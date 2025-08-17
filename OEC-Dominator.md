@@ -257,7 +257,7 @@
 
 > [!IMPORTANT]
 > - OEC Dominator has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">Redline</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#blink">Blink</a>
-> - OEC Dominator armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Cyber-Arachna#cyber-arachna-turrets">Mech Pride</a> 
+> - OEC Dominator armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OEC-Dominator#mech-pride">Mech Pride</a> 
 
 > [!TIP]
 > Dead OEC Dominator may be shredded for: 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
