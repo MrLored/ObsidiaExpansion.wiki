@@ -264,7 +264,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus#occ-knight-helmet">OEC Hunter Helmet</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus#oec-hunter-helmet">OEC Hunter Helmet</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -437,7 +437,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus#occ-knight-helmet">OEC Inquisitor Helmet</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus#oec-inquisitor-helmet">OEC Inquisitor Helmet</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -611,7 +611,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus#occ-knight-helmet">OEC Inquisitor Helmet</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus#oec-inquisitor-helmet">OEC Inquisitor Helmet</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -786,7 +786,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus#occ-knight-helmet">OEC Inquisitor Helmet</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus#oec-inquisitor-helmet">OEC Inquisitor Helmet</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -961,7 +961,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus#occ-knight-helmet">OEC Inquisitor Helmet</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus#oec-inquisitor-helmet">OEC Inquisitor Helmet</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1314,7 +1314,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus#occ-knight-armor">OEC Hunter Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus#oec-hunter-armor">OEC Hunter Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1489,7 +1489,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus#occ-knight-armor">OEC Inquisitor Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus#oec-inquisitor-armor">OEC Inquisitor Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1665,7 +1665,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus#occ-knight-armor">OEC Inquisitor Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus#oec-inquisitor-armor">OEC Inquisitor Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1844,7 +1844,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus#occ-knight-armor">OEC Inquisitor Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus#oec-inquisitor-armor">OEC Inquisitor Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -2023,7 +2023,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus#occ-knight-armor">OEC Inquisitor Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus#oec-inquisitor-armor">OEC Inquisitor Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -2267,7 +2267,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus#occ-knight-armor">OEC Inquisitor Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus#oec-inquisitor-armor">OEC Inquisitor Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -2446,7 +2446,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus#occ-knight-armor">OEC Inquisitor Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus#oec-inquisitor-armor">OEC Inquisitor Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -2625,7 +2625,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus#occ-knight-armor">OEC Inquisitor Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus#oec-inquisitor-armor">OEC Inquisitor Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -2804,7 +2804,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus#occ-knight-armor">OEC Inquisitor Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus#oec-inquisitor-armor">OEC Inquisitor Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
