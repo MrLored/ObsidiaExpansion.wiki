@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> All Obsidia Exalted Corpus(OEC) content is only available with <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Royalty DLC.
+
 # Head
 ## OEC Hunter Helmet
 <table>
