@@ -257,7 +257,7 @@
 
 > [!IMPORTANT]
 > - OTC Dominator(Acid) has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">Redline</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#chaos">Chaos</a>
-> - OTC Dominator(Acid) armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Cyber-Arachna#cyber-arachna-turrets">Mech Pulsar(Acid)</a> 
+> - OTC Dominator(Acid) armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OTC-Dominators#mech-pulsaracid">Mech Pulsar(Acid)</a> 
 
 > [!TIP]
 > Dead OTC Dominator(Acid) may be shredded for: 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
@@ -667,7 +667,7 @@
 
 > [!IMPORTANT]
 > - OTC Dominator(Cryo) has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">Redline</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#chaos">Chaos</a>
-> - OTC Dominator(Cryo) armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Cyber-Arachna#cyber-arachna-turrets">Mech Pulsar(Cryo)</a> 
+> - OTC Dominator(Cryo) armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OTC-Dominators#mech-pulsarcryo">Mech Pulsar(Cryo)</a> 
 
 > [!TIP]
 > Dead OTC Dominator(Cryo) may be shredded for: 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
@@ -1077,7 +1077,7 @@
 
 > [!IMPORTANT]
 > - OTC Dominator(Fire) has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">Redline</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#chaos">Chaos</a>
-> - OTC Dominator(Fire) armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Cyber-Arachna#cyber-arachna-turrets">Mech Pulsar(Fire)</a> 
+> - OTC Dominator(Fire) armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OTC-Dominators#mech-pulsarfire">Mech Pulsar(Fire)</a> 
 
 > [!TIP]
 > Dead OTC Dominator(Fire) may be shredded for: 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
@@ -1487,7 +1487,7 @@
 
 > [!IMPORTANT]
 > - OTC Dominator(EMP) has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">Redline</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#chaos">Chaos</a>
-> - OTC Dominator(EMP) armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Cyber-Arachna#cyber-arachna-turrets">Mech Pulsar(EMP)</a> 
+> - OTC Dominator(EMP) armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OTC-Dominators#mech-pulsaremp">Mech Pulsar(EMP)</a> 
 
 > [!TIP]
 > Dead OTC Dominator(EMP) may be shredded for: 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
