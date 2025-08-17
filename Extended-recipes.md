@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/LCdZrcp.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis neutroamine from Psychoid and Smokeleaf leaves with Syntherius.</p>
@@ -91,7 +91,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/lxW4KFb.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis synthread from Cloth with Syntherius.</p>
@@ -180,7 +180,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/0YNIdJq.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis hyperweave from Synthread with Syntherius.</p>
@@ -269,7 +269,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/J8NbJtW.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis luciferium from Neutroamine and Blue Tionant Jelly with Syntherius.</p>
@@ -337,7 +337,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/zYvFFLg.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis AI persona core from Syntherius with Mythril and Gold.</p>
@@ -406,7 +406,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/3ISsOTm.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis Skilltrainer - Shooting from Neutroamine, Cosmol and EGO seed, sealed within a Platinum casing.</p>
@@ -476,7 +476,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/3ISsOTm.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis Skilltrainer - Melee from Neutroamine, Cosmol and EGO seed, sealed within a Platinum casing.</p>
@@ -546,7 +546,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/3ISsOTm.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis Skilltrainer - Construction from Neutroamine, Cosmol and EGO seed, sealed within a Platinum casing.</p>
@@ -616,7 +616,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/3ISsOTm.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis Skilltrainer - Mining from Neutroamine, Cosmol and EGO seed, sealed within a Platinum casing.</p>
@@ -686,7 +686,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/3ISsOTm.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis Skilltrainer - Cooking from Neutroamine, Cosmol and EGO seed, sealed within a Platinum casing.</p>
@@ -756,7 +756,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/3ISsOTm.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis Skilltrainer - Plants from Neutroamine, Cosmol and EGO seed, sealed within a Platinum casing.</p>
@@ -826,7 +826,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/3ISsOTm.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis Skilltrainer - Animals from Neutroamine, Cosmol and EGO seed, sealed within a Platinum casing.</p>
@@ -896,7 +896,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/3ISsOTm.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis Skilltrainer - Crafting from Neutroamine, Cosmol and EGO seed, sealed within a Platinum casing.</p>
@@ -966,7 +966,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/3ISsOTm.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis Skilltrainer - Artistic from Neutroamine, Cosmol and EGO seed, sealed within a Platinum casing.</p>
@@ -1036,7 +1036,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/3ISsOTm.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis Skilltrainer - Medicine from Neutroamine, Cosmol and EGO seed, sealed within a Platinum casing.</p>
@@ -1106,7 +1106,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/3ISsOTm.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis Skilltrainer - Social from Neutroamine, Cosmol and EGO seed, sealed within a Platinum casing.</p>
@@ -1176,7 +1176,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/3ISsOTm.png" />
 	</td>
 	<td colspan="6">
 	  <p>Synthesis Skilltrainer - Intellectual from Neutroamine, Cosmol and EGO seed, sealed within a Platinum casing.</p>
