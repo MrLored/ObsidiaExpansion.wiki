@@ -1,1 +1,12 @@
-Mechanoids are advanced, autonomous machines built for war and labor, operating without the need for human control. They are tireless, heavily armored, and capable of unleashing devastating firepower, making them some of the most dangerous adversaries a colony can face. At the same time, they can also become powerful assets through careful study, dismantling, and reconstruction, offering rare resources and opportunities for technological progress within the Obsidia Expansion.
+Mechanoids are advanced, autonomous machines built for war and labor, operating without the need for human control. They are tireless, heavily armored, and capable of unleashing devastating firepower, making them some of the most dangerous adversaries a colony can face. At the same time, they can also become powerful assets through careful study, dismantling, and reconstruction, offering rare resources and opportunities for technological progress within the **Obsidia Expansion**.
+
+---
+
+**Labor**  
+Maid • Octo-Bot  
+
+**Combat**  
+Arachnas • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators">Dominators</a>(<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator">OMC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OTC-Dominators">OTC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OCC-Dominator">OCC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OEC-Dominator">OEC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/ODC-Dominators">ODC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMG-Dominator">OMG</a>) • Maid • Maid • Maid • Octo-Bot
+
+**Boss**  
+Chaos Lord • Arachna Queen(Arachna Drone) • Crimson Arachna(Crimson Arachna Drone) • Fallen Legion(Fallen Legion Guard • Fallen Legion Drone)
