@@ -246,7 +246,7 @@
 </table>
 
 > [!NOTE]
-> If killed, may drop: x0-1 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a>
+> If killed, may drop: 0-1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a>
 
 ---
 
@@ -498,10 +498,10 @@
 </table>
 
 > [!NOTE]
-> If killed, may drop: x0-1 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and x0-5 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
+> If killed, may drop: 0-1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and 0-5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
 
 > [!CAUTION]
-> If killed, divide into: x3 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#larval-chaos-slime">Larval chaos slime</a>
+> If killed, divide into: 3x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#larval-chaos-slime">Larval chaos slime</a>
 
 ---
 
@@ -753,10 +753,10 @@
 </table>
 
 > [!NOTE]
-> If killed, may drop: x0-1 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and x0-10 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
+> If killed, may drop: 0-1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and 0-10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
 
 > [!CAUTION]
-> If killed, divide into: x2 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#adult-chaos-slime">Adult chaos slime</a>
+> If killed, divide into: 2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#adult-chaos-slime">Adult chaos slime</a>
 
 ---
 
@@ -1008,10 +1008,10 @@
 </table>
 
 > [!NOTE]
-> If killed, may drop: x0-1 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and x0-15 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
+> If killed, may drop: 0-1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and 0-15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
 
 > [!CAUTION]
-> If killed, divide into: x4 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#adult-chaos-slime">Adult chaos slime</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#badass-chaos-slime">Badass chaos slime</a>
+> If killed, divide into: 4x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#adult-chaos-slime">Adult chaos slime</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#badass-chaos-slime">Badass chaos slime</a>
 
 ---
 
@@ -1266,10 +1266,10 @@
 > The Chaos Slime the Invincible has unique abilities: Consume Leap
 
 > [!NOTE]
-> If killed, may drop: x0-1 Shard, x0-1 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and x0-20 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
+> If killed, may drop: 0-1x Shard, 0-1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and 0-20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
 
 > [!CAUTION]
-> If killed, divide into: x6 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#badass-chaos-slime">Badass chaos slime</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#super-badass-chaos-slime">Super Badass chaos slime</a>
+> If killed, divide into: 6x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#badass-chaos-slime">Badass chaos slime</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#super-badass-chaos-slime">Super Badass chaos slime</a>
 
 ---
 
@@ -1472,7 +1472,7 @@
 > The Chaos Slime the Invincible has unique abilities: Consume Leap
 
 > [!NOTE]
-> If killed, may drop: x0-3 Shard, x0-1 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and x0-35 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
+> If killed, may drop: 0-3x Shard, 0-1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and 0-35x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
 
 > [!CAUTION]
-> If killed, divide into: x12 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#badass-chaos-slime">Badass chaos slime</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#super-badass-chaos-slime">Super Badass chaos slime</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#ultimate-badass-chaos-slime">Ultimate Badass chaos slime</a>
+> If killed, divide into: 12x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#badass-chaos-slime">Badass chaos slime</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#super-badass-chaos-slime">Super Badass chaos slime</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#ultimate-badass-chaos-slime">Ultimate Badass chaos slime</a>
