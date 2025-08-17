@@ -216,7 +216,7 @@
 
 > [!IMPORTANT]
 > - Mercenary Dominator has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">Redline</a>
-> - Mercenary Dominator armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Cyber-Arachna#cyber-arachna-turrets">Mech Bytecrusher</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Cyber-Arachna#cyber-arachna-turrets">Mech Etherstrike</a>  or <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Cyber-Arachna#cyber-arachna-turrets">Mech Void Shredder</a> 
+> - Mercenary Dominator armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMG-Dominator#mech-bytecrusher">Mech Bytecrusher</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMG-Dominator#mech-etherstrike">Mech Etherstrike</a>  or <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMG-Dominator#mech-void-shredder">Mech Void Shredder</a> 
 
 > [!TIP]
 > Dead Mercenary Dominator may be shredded for: 20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
