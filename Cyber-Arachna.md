@@ -274,7 +274,7 @@
 
 > [!IMPORTANT]
 > - Cyber Arachna has unique abilities: Webshot and Queen's curse
-> - Cyber Arachna armed with one of these weapons: Cyber Arachna turret
+> - Cyber Arachna armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Cyber-Arachna#cyber-arachna-turrets">Cyber Arachna turrets</a> 
 
 > [!TIP]
 > Dead Cyber Arachna may be shredded for: 12x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a>, 12x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>, 2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#ego-seed">EGO seed</a> and 2x Shard
