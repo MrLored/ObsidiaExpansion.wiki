@@ -257,7 +257,7 @@
 
 > [!IMPORTANT]
 > - OMC Dominator has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">Redline</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#rocket-launcher">Rocket launcher</a>
-> - OMC Dominator armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Cyber-Arachna#cyber-arachna-turrets">Mech Doom</a> 
+> - OMC Dominator armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator#mech-doom">Mech Doom</a> 
 
 > [!TIP]
 > Dead OMC Dominator may be shredded for: 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
