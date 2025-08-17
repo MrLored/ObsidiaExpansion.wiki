@@ -6,7 +6,7 @@ Mechanoids are advanced, autonomous machines built for war and labor, operating 
 Maid • Octo-Bot  
 
 **Combat**  
-Arachnas • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators">Dominators</a>(<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator">OMC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OTC-Dominators">OTC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OCC-Dominator">OCC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OEC-Dominator">OEC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/ODC-Dominators">ODC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMG-Dominator">OMG</a>) • Maid • Maid • Maid • Octo-Bot
+Arachnas • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators">Dominators</a>(<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator">OMC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OTC-Dominators">OTC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OCC-Dominator">OCC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OEC-Dominator">OEC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/ODC-Dominators">ODC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMG-Dominator">OMG</a>)  
 
 **Boss**  
 Chaos Lord • Arachna Queen(Arachna Drone) • Crimson Arachna(Crimson Arachna Drone) • Fallen Legion(Fallen Legion Guard • Fallen Legion Drone)
