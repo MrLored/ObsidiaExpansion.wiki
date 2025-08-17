@@ -10,7 +10,7 @@
   - Apparel
     - [Obsidia Empire](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Empire)
 	  - [Obsidia Military Corpus](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Military-Corpus)
-	  - Obsidia Tech Corpus
+	  - [Obsidia Tech Corpus](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Tech-Corpus)
 	  - Obsidia Crusaders Corpus
 	  - Obsidia Exalted Corpus
 	- Obsidia Drifter Clans
