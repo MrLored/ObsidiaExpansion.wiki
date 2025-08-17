@@ -2886,7 +2886,7 @@
 </table>
 
 > [!NOTE]
-> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Military-Corpus#omc-tactical-turret">OCC tactical turret</a> is launched toward the target tile, where it deploys and begins operating.
+> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus#occ-tactical-turret">OCC tactical turret</a> is launched toward the target tile, where it deploys and begins operating.
 > - Ability can be activated 3 time before needing to be reloaded for 30x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
 ### OCC tactical turret
