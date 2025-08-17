@@ -2,6 +2,10 @@ The **Dominator** series represents a line of medium-sized, heavily armored comb
 
 ---
 
+<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator">OMC Dominator</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OTC-Dominators">OTC Dominators</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OCC-Dominator">OCC Dominator</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OEC-Dominator">OEC Dominator</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/ODC-Dominators">ODC Dominators</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMG-Dominator">Mercenary Dominator</a>
+
+---
+
 Dominators are equipped with specialized modules that grant them a wide range of unique abilities, making each encounter unpredictable and highly dangerous.
 
 # Redline
