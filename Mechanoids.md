@@ -3,7 +3,7 @@ Mechanoids are advanced, autonomous machines built for war and labor, operating 
 ---
 
 **Labor**  
-Maid • Octo-Bot  
+<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Maid">Maid</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Octo%E2%80%90Bot">Octo-Bot</a>  
 
 **Combat**  
 Arachnas • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators">Dominators</a>(<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator">OMC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OTC-Dominators">OTC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OCC-Dominator">OCC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OEC-Dominator">OEC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/ODC-Dominators">ODC</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMG-Dominator">OMG</a>)  
