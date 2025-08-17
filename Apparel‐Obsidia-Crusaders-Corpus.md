@@ -1120,7 +1120,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>Crafting: 8+</li>
+		<li>Crafting: 10+</li>
 	  </ul>
 	</td>
   </tr>
@@ -1297,7 +1297,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>Crafting: 8+</li>
+		<li>Crafting: 10+</li>
 	  </ul>
 	</td>
   </tr>
@@ -1472,7 +1472,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>Crafting: 8+</li>
+		<li>Crafting: 10+</li>
 	  </ul>
 	</td>
   </tr>
@@ -2896,7 +2896,7 @@
 	  <img src="https://i.imgur.com/pryTbad.png" />
 	</td>
 	<td colspan="6">
-	  <p>An automatic OMC Auto Pistol-equipped turret. It will stop functioning once its battery runs out.</p>
+	  <p>An automatic OCC Revolver-equipped turret. It will stop functioning once its battery runs out.</p>
 	</td>
   </tr>
   <tr>
