@@ -5,10 +5,10 @@ A mysterious and ancient creature approaches your colony. Will you flee, fight, 
 The Elder Beast quest begins automatically without player input-it is an auto-accept quest, meaning it doesn't appear in the standard quest offering window and has no expiration. Colonists start by hearing strange, echoing sounds across the land, and within a randomized delay(between 0,5 and 4 days), an Elder Beast will appear near the colony.
 
 The arriving beast is chosen at random from a pool of powerful creatures:
-* Elder Direwolf
-* Elder Raptor
-* Elder Ogren
-* One of the four Elder Tionants(Blue, Green, Red, Yellow)
+* <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-direwolf">Elder Direwolf</a>
+* <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-raptor">Elder Raptor</a>
+* <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-ogren">Elder Ogren</a>
+* One of the four <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants">Elder Tionants</a>(Blue, Green, Red, Yellow)
 
 Once the beast arrives, a letter is sent to the player titled "Elder Beast Approaching", describing the creature as dangerous but not currently hostile. The player must then decide how to interact with the beast:
 * Leave it alone
@@ -23,6 +23,8 @@ This quest does not offer direct, scripted rewards. Instead, rewards are emergen
 * Killing it may yield rare resources or trophies
 * Ignoring it may lead to future encounters or consequences
 
+---
+
 ## Operation Distraction
 A secretive source asks you to draw enemy attention away from their mission.
 This quest centers around a diversion: your colony becomes the bait while an unknown ally works in the shadows.
@@ -32,7 +34,7 @@ You receive a mysterious message-either from an anonymous contact or a named fac
 
 Once accepted, a random threat will arrive at your colony after a short delay(1 to 4 in-game days). Possible threats include:
 * A standard raid from a permanent enemy faction
-* A raid from the Crimson Arachna Cult
+* A raid from the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Factions#crimson-arachna-cult">Crimson Arachna Cult</a>
 * A manhunter animal pack
 * A mechanoid cluster(Biotech required)
 * A raid by the Horax Cult(Anomaly required)
@@ -45,6 +47,8 @@ The quest ends automatically after the threat is resolved.
 * Items(gear, resources, or artifacts)
 * Goodwill increase with the asker faction
 * Royal Favor(if applicable)
+
+---
 
 ## Weird Bandit Camp
 A suspicious camp has been discovered - possibly tied to the Crimson Arachna Cult.
@@ -64,6 +68,8 @@ If you successfully defeat all enemies at the site, you will receive a reward, a
 * Goodwill increase with the asker faction
 * Royal Favor(if applicable)
 
+---
+
 ## Hunted Messenger (Royalty DLC req.)
 A panicked courier from the Obsidia Empire seeks refuge in your colony while being hunted by deadly pursuers.
 
@@ -75,8 +81,10 @@ This guest is always a fragile "Wimp" pawn, emphasizing their vulnerability and 
 After several in-game hours, a shuttle is dispatched to extract the courier. It remains available for a limited window, during which the guest must board to complete the quest. If they are killed, arrested, or otherwise harmed(including undergoing surgery or xenogerm implantation), the mission fails, resulting in a goodwill loss with the Obsidia Empire. However, if the courier survives and departs safely aboard the shuttle, the quest is a success and rewards are granted.
 
 ### Possible Rewards
-* Guaranteed +5 Royal Favor from the Obsidia Empire
+* Guaranteed +5 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Royal-Titles#obsidia-empire">Royal Favor</a> from the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Factions#obsidia-empire">Obsidia Empire</a>
 * Goodwill increase with the asker faction
+
+---
 
 ## Hunted Agent (Royalty DLC req.)
 A desperate agent from the Obsidia Mercenary Gangs seeks refuge while being hunted by enemies.
@@ -91,5 +99,5 @@ Once enough time has passed, a shuttle will land to extract the agent. You must 
 The quest has a limited acceptance window, typically between 1 and 5 in-game days. Once accepted, the stakes are high, but so are the rewards for a successful defense and safe extraction.
 
 ### Possible Rewards
-* Guaranteed +5 Royal Favor from the Obsidia Mercenary Gangs
+* Guaranteed +5 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Royal-Titles#obsidia-mercenary-gangs">Royal Favor</a> from the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Factions#obsidia-mercenary-gangs">Obsidia Mercenary Gangs</a>
 * Goodwill increase with the asker faction
