@@ -216,7 +216,8 @@
 
 > [!IMPORTANT]
 > - Mercenary Dominator has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">Redline</a>
-> - Mercenary Dominator armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMG-Dominator#mech-bytecrusher">Mech Bytecrusher</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMG-Dominator#mech-etherstrike">Mech Etherstrike</a>  or <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMG-Dominator#mech-void-shredder">Mech Void Shredder</a> 
+> - Mercenary Dominator armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMG-Dominator#mech-bytecrusher">Mech Bytecrusher</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMG-Dominator#mech-etherstrike">Mech Etherstrike</a>  or <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMG-Dominator#mech-void-shredder">Mech Void Shredder</a>
+> - Mercenary Dominator projects a mobile shield with a **4-tile radius**, blocking all incoming ground-level fire while allowing those inside to shoot out. The shield can absorb **up to 350 damage** before collapsing, fully negating the final hit that breaks it. It fully regenerates after **5400 ticks**.
 
 > [!TIP]
 > Dead Mercenary Dominator may be shredded for: 20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
