@@ -260,7 +260,7 @@
 </table>
 
 > [!IMPORTANT]
-> - Crimson Arachna has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">OE_MechQueenGrip</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#provoke">OE_MechQueenCurse</a>
+> - Crimson Arachna has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queens#queens-grip">Queen's grip</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queens#queens-curse">Queen's curse</a>
 > - Crimson Arachna projects a mobile shield with a **6.9-tile radius**, blocking all incoming ground-level fire while allowing those inside to shoot out. The shield can absorb **up to 1500 damage** before collapsing, fully negating the final hit that breaks it. It fully regenerates after **5400 ticks**.
 
 > [!TIP]
@@ -268,8 +268,8 @@
 > - Dead Crimson Arachna may be shredded for: 28x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a>, 28x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>, 12x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a> and 1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#arachna-core">Arachna core</a>
 
 > [!WARNING]
-> - Crimson Arachna can spawn <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Crimson Arachna Drones</a>, creating up to 3 at a time. Each drone requires 4 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a> to produce. The Crimson Arachna is initialized with 120x Syntherius. If the Crimson Arachna is killed before the Crimson Arachna Drones, they all die immediately.
-> - When an apocriton is defeated, it will emit an <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Queen's death cry</a> pulse on death.
+> - Crimson Arachna can spawn <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crimson-Arachna#crimson-arachna-drone">Crimson Arachna Drones</a>, creating up to 3 at a time. Each drone requires 4 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a> to produce. The Crimson Arachna is initialized with 120x Syntherius. If the Crimson Arachna is killed before the Crimson Arachna Drones, they all die immediately.
+> - When an apocriton is defeated, it will emit an <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queens#queens-death-cry">Queen's death cry</a> pulse on death.
 
 ## Crimson Arachna Drone
 <table>
@@ -477,7 +477,7 @@
 </table>
 
 > [!IMPORTANT]
-> Crimson Arachna Drone has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">OE_MechDroneJump</a>
+> Crimson Arachna Drone has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queens#drone-assault">Drone assault</a>
 
 > [!TIP]
 > Dead Crimson Arachna Drone may be shredded for: 1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
