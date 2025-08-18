@@ -256,7 +256,7 @@
 </table>
 
 > [!IMPORTANT]
-> - CAC Arachna armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator#mech-doom">Mech Blackout</a>
+> - CAC Arachna armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/CAC-Arachna#mech-blackout">Mech Blackout</a>
 > - CAC Arachna projects a mobile shield with a **4-tile radius**, blocking all incoming ground-level fire while allowing those inside to shoot out. The shield can absorb **up to 250 damage** before collapsing, fully negating the final hit that breaks it. It fully regenerates after **5400 ticks**.
 
 > [!TIP]
