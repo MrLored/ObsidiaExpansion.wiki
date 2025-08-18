@@ -201,14 +201,14 @@
 </table>
 
 > [!IMPORTANT]
-> - Fallen Legion armed with this weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator#mech-doom">Fallen Legion Spear</a> and 4x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator#mech-doom">Legion beam turret</a>
+> - Fallen Legion armed with this weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Fallen-Legion#fallen-legion-spear">Fallen Legion Spear</a> and 4x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Fallen-Legion#legion-beam-turret">Legion beam turret</a>
 > - Fallen Legion projects a mobile shield with a **2.9-tile radius**, blocking all incoming ground-level fire while allowing those inside to shoot out. The shield can absorb **up to 2000 damage** before collapsing, fully negating the final hit that breaks it. It fully regenerates after **3600 ticks**.
 
 > [!TIP]
 > Dead Fallen Legion may be shredded for: 35x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a>, 35x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>, 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a> and 5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#syntherius-of-sin">Syntherius of Sin</a>
 
 > [!WARNING]
-> Fallen Legion can spawn <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queen#arachna-drone">Fallen Legion Guards</a>, creating up to 3 at a time. Each guard requires 1 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#syntherius-of-sin">Syntherius of Sin</a> to produce. The Fallen Legion is initialized with 35x Syntherius of Sin. If the Fallen Legion is killed before the Fallen Legion Guards, they all die immediately.
+> Fallen Legion can spawn <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Fallen-Legion-Guard#fallen-legion-guard">Fallen Legion Guards</a>, creating up to 3 at a time. Each guard requires 1 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#syntherius-of-sin">Syntherius of Sin</a> to produce. The Fallen Legion is initialized with 35x Syntherius of Sin. If the Fallen Legion is killed before the Fallen Legion Guards, they all die immediately.
 
 ## Fallen Legion Spear
 <table>  
