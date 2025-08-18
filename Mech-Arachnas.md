@@ -2,4 +2,4 @@ The **Arachna** series are medium-sized armored combat <a href="https://github.c
 
 ---
 
-<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Arachna">OMC Arachna</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OTC-Arachnas">OTC Arachnas</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OCC-Arachna">OCC Arachna</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OEC-Arachna">OEC Arachna</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/CAC-Arachna">ODC Arachna</a>
+<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Arachna">OMC Arachna</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OTC-Arachnas">OTC Arachnas</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OCC-Arachna">OCC Arachna</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OEC-Arachna">OEC Arachna</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/CAC-Arachna">CAC Arachna</a>
