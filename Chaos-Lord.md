@@ -257,8 +257,8 @@
 </table>
 
 > [!IMPORTANT]
-> - Chaos Lord has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">Grand Redline</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">Grand Vanguard</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">Chaos Blink</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">Shadow Walk</a>
-> - Chaos Lord armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator#mech-doom">Grand Proton Rifle</a> 
+> - Chaos Lord has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Lord#grand-redline">Grand Redline</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Lord#grand-vanguard">Grand Vanguard</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Lord#chaos-blink">Chaos Blink</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Lord#shadow-walk">Shadow Walk</a>
+> - Chaos Lord armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Lord#grand-proton-rifle">Grand Proton Rifle</a> 
 
 > [!TIP]
 > Dead Chaos Lord may be shredded for: 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a>, 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a> and 2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#compressed-syntherius">Compressed syntherius</a>
