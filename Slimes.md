@@ -6,6 +6,12 @@ Slimes are described as “an amalgam life-form developed as an alternative sour
 
 ---
 
+## How to create your own slime
+> [!TIP]
+> The process begins with **obtaining a <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a>** → then **configuring it** inside an <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-amalgam-vat">Obsidia amalgam vat</a> with the necessary resources to produce a slime heart (Conf.) → placing the configured heart in a sealed space with a safe temperature range between **0°C** and **75°C** → waiting for **5 days** until the slime fully forms → resulting in the birth of a **wild baby slime** → and finally, **taming it** to become part of your colony.
+
+---
+
 **Wild**  
 Ancient slime  
 
