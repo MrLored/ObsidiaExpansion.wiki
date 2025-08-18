@@ -256,7 +256,7 @@
 </table>
 
 > [!IMPORTANT]
-> OCC Arachna armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator#mech-doom">Mech Cerberus</a> 
+> OCC Arachna armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OCC-Arachna#mech-cerberus">Mech Cerberus</a> 
 
 > [!TIP]
 > Dead OCC Arachna may be shredded for: 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
