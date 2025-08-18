@@ -91,7 +91,7 @@
 	- [Wild](https://github.com/MrLored/ObsidiaExpansion/wiki/Wild)
   - Fauna
     - [Animals](https://github.com/MrLored/ObsidiaExpansion/wiki/Animals)
-	- Slimes
+	- [Slimes](https://github.com/MrLored/ObsidiaExpansion/wiki/Slimes)
 	- [Mechanoids](https://github.com/MrLored/ObsidiaExpansion/wiki/Mechanoids)
 	- [Entities](https://github.com/MrLored/ObsidiaExpansion/wiki/Entities)
 	- [Elder Beasts](https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts)
