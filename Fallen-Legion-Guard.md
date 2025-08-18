@@ -202,13 +202,13 @@
 
 > [!IMPORTANT]
 > - Fallen Legion Guard has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">Redline</a>
-> - Fallen Legion Guard armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator#mech-doom">Fallen Legion Guard Spear</a>
+> - Fallen Legion Guard armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Fallen-Legion-Guard#fallen-legion-guard-spear">Fallen Legion Guard Spear</a>
 
 > [!TIP]
 > Dead Fallen Legion Guard may be shredded for: 5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a>, 5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a> and 1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#syntherius-of-sin">Syntherius of Sin</a>
 
 > [!WARNING]
-> Fallen Legion Guard can spawn <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queen#arachna-drone">Fallen Legion Drone</a>, creating up to 3 at a time. Each drone requires 1 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#syntherius-of-sin">Syntherius of Sin</a> to produce. The Fallen Legion Guard is initialized with 9x Syntherius of Sin. If the Fallen Legion Guard is killed before the Fallen Legion Drones, they all die immediately.
+> Fallen Legion Guard can spawn <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Fallen-Legion-Drone#fallen-legion-drone">Fallen Legion Drone</a>, creating up to 3 at a time. Each drone requires 1 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#syntherius-of-sin">Syntherius of Sin</a> to produce. The Fallen Legion Guard is initialized with 9x Syntherius of Sin. If the Fallen Legion Guard is killed before the Fallen Legion Drones, they all die immediately.
 
 ## Fallen Legion Guard Spear
 <table>  
