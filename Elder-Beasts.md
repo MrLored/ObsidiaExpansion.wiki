@@ -147,7 +147,7 @@ Elder Beasts possess unique abilities that set them apart from their common coun
 	  <p><b>Casting Time</b></p>
 	</td>
 	<td>
-	  <p>0.1 secs</p>
+	  <p>-</p>
 	</td>
 	<td>
 	  <p><b>Cooldown</b></p>
@@ -219,7 +219,7 @@ This creature has awakened its elder powers.
 	  <p><b>Casting Time</b></p>
 	</td>
 	<td>
-	  <p>0.1 secs</p>
+	  <p>-</p>
 	</td>
 	<td>
 	  <p><b>Cooldown</b></p>
@@ -292,7 +292,7 @@ This creature has awakened its elder powers.
 	  <p><b>Casting Time</b></p>
 	</td>
 	<td>
-	  <p>0.1 secs</p>
+	  <p>-</p>
 	</td>
 	<td>
 	  <p><b>Cooldown</b></p>
@@ -364,7 +364,7 @@ This creature has awakened its elder powers.
 	  <p><b>Casting Time</b></p>
 	</td>
 	<td>
-	  <p>0.1 secs</p>
+	  <p>-</p>
 	</td>
 	<td>
 	  <p><b>Cooldown</b></p>
