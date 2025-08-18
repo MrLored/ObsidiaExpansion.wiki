@@ -1,0 +1,5 @@
+The **Arachna** series are medium-sized armored combat <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Mechanoids">mechanoids</a>, modeled after the terrifying creatures that share their name. Blending biological inspiration with mechanized warfare, they embody both resilience and aggression on the battlefield. Designed for direct combat, Arachna mechanoids strike a balance between mobility and durability, making them a formidable threat in prolonged engagements.
+
+---
+
+<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Arachna">OMC Arachna</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OTC-Arachnas">OTC Arachnas</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OCC-Arachna">OCC Arachna</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OEC-Arachna">OEC Arachna</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/CAC-Arachna">ODC Arachna</a>
