@@ -28,7 +28,7 @@ Dominators are equipped with specialized modules that grant them a wide range of
 	  <p><b>Casting Time</b></p>
 	</td>
 	<td>
-	  <p>0.1 secs</p>
+	  <p>-</p>
 	</td>
 	<td>
 	  <p><b>Cooldown</b></p>
@@ -293,7 +293,7 @@ Mental debuffs from the effects of the Chaos.
 	  <p><b>Casting Time</b></p>
 	</td>
 	<td>
-	  <p>0.1 secs</p>
+	  <p>-</p>
 	</td>
 	<td>
 	  <p><b>Cooldown</b></p>
@@ -483,7 +483,7 @@ A special Dominator's program that reducing incoming damage with small reducing 
 	  <p><b>Casting Time</b></p>
 	</td>
 	<td>
-	  <p>0.1 secs</p>
+	  <p>-</p>
 	</td>
 	<td>
 	  <p><b>Cooldown</b></p>
