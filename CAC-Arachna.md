@@ -71,19 +71,19 @@
 	  <p><b>Mass</b></p>
 	</td>
 	<td>
-	  <p>110 kg</p>
+	  <p>132 kg</p>
 	</td>
 	<td>
 	  <p><b>Pack Capacity</b></p>
 	</td>
 	<td>
-	  <p>61.25 kg</p>
+	  <p>68.25 kg</p>
 	</td>
 	<td>
 	  <p><b>Carrying Capacity</b></p>
 	</td>
 	<td>
-	  <p>131</p>
+	  <p>146</p>
 	</td>
 	<td>
 	  <p><b>Comfortable Temp Range</b></p>
