@@ -6,11 +6,7 @@ Elder Beasts can only be encountered through the **<a href="https://github.com/M
 
 ---
 
-## List of Elder Beasts  
-- <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-direwolf">Elder direwolf</a>  
-- <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-raptor">Elder raptor</a>  
-- <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-ogren">Elder ogren</a>  
-- <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants">Elder Tionants</a>
+<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-direwolf">Elder direwolf</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-raptor">Elder raptor</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-ogren">Elder ogren</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants">Elder Tionants</a>
 
 ---
 
