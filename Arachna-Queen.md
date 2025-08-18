@@ -260,15 +260,15 @@
 </table>
 
 > [!IMPORTANT]
-> - Arachna Queen has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">OE_MechQueenGrip</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#provoke">OE_MechQueenCurse</a>
+> - Arachna Queen has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queens#queens-grip">Queen's grip</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queens#queens-curse">Queen's curse</a>
 > - Arachna Queen projects a mobile shield with a **5.9-tile radius**, blocking all incoming ground-level fire while allowing those inside to shoot out. The shield can absorb **up to 1000 damage** before collapsing, fully negating the final hit that breaks it. It fully regenerates after **5400 ticks**.
 
 > [!TIP]
 > Dead Arachna Queen may be shredded for: 25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a>, 25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a> and 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
 
 > [!WARNING]
-> - Arachna Queen can spawn <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Arachna Drones</a>, creating up to 3 at a time. Each drone requires 4 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a> to produce. The Arachna Queen is initialized with 96x Syntherius. If the Arachna Queen is killed before the Arachna Drones, they all die immediately.
-> - When an apocriton is defeated, it will emit an <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Queen's death cry</a> pulse on death.
+> - Arachna Queen can spawn <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queen#arachna-drone">Arachna Drones</a>, creating up to 3 at a time. Each drone requires 4 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a> to produce. The Arachna Queen is initialized with 96x Syntherius. If the Arachna Queen is killed before the Arachna Drones, they all die immediately.
+> - When an apocriton is defeated, it will emit an <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queens#queens-death-cry">Queen's death cry</a> pulse on death.
 
 ## Arachna Drone
 <table>
@@ -474,7 +474,7 @@
 </table>
 
 > [!IMPORTANT]
-> Arachna Drone has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dominators#redline">OE_MechDroneJump</a>
+> Arachna Drone has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queens#drone-assault">Drone assault</a>
 
 > [!TIP]
 > Dead Arachna Drone may be shredded for: 1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
