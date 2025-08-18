@@ -1,480 +1,217 @@
-# Arachna Queen
+The Arachna Queen and the more formidable Crimson Arachna are ultra-heavy mechanoids modeled after the terrifying deity revered by the Crimson Arachna Cult. Both possess a built-in mech gestator, allowing them to spawn expendable melee drones from within their massive armored forms. The Queen’s Grasp and Queen’s Curse make them devastating battlefield commanders, and even in death they leave lasting consequences for their foes.
+
+Supporting them are the Arachna Drones and Crimson Arachna Drones-small, deployable combat units created inside their parent mechs. These drones are designed for swarm tactics, relying on sheer numbers and relentless melee assault to overwhelm their enemies.
+
+---
+
+<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queen#arachna-queen">Arachna Queen</a> (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queen#arachna-drone">Arachna Drone</a>) • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crimson-Arachna#crimson-arachna">Crimson Arachna</a> (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crimson-Arachna#crimson-arachna-drone">Crimson Arachna Drone</a>)
+
+---
+
+Both the Arachna Queens and their drones wield unique abilities that set them apart from other mechanoids.
+
+# Queen's grip
 <table>
   <tr>
     <td colspan="2">
 	  <img src="https://i.imgur.com/pryTbad.png" />
 	</td>
+	<td colspan="4">
+	  <p>Queen's Grip grant the Arachna Queen an ability to teleport the target right next to the caster. Objects which are too large cannot be teleported.</p>
+	</td>
+  </tr>
+  <tr>
 	<td colspan="6">
-	  <p>An ultra-tech and ultra-heavy mech with a built-in mech gestator. Fed with appropriate resources, the Arachna Queen can form small Arachna Drones combat mechs within its massive carapace and deploy them into combat.</p>
-	  <p>The Arachna Queen is the avatar's replica of the deity worshiped by the Crimson Arachna Cult. The Queen's Grasp and Queen's Curse abilities help her dominate the battlefield. Even her death has consequences for her enemies.</p>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Base Stats:</p>
+	  <p>Ability:</p>
 	</td>
   </tr>
   <tr>
     <td>
-	  <p><b>Type</b></p>
+	  <p><b>Casting Time</b></p>
 	</td>
 	<td>
-	  <p>Mechanoid</p>
-	</td>
-	<td>
-	  <p><b>Market Value</b></p>
-	</td>
-	<td>
-	  <p>3000</p>
-	</td>
-	<td>
-	  <p><b>Flammability</b></p>
-	</td>
-	<td>
-	  <p>0%</p>
-	</td>
-	<td colspan="2" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Pawn Stats:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Combat Power</b></p>
-	</td>
-	<td>
-	  <p>650</p>
-	</td>
-	<td>
-	  <p><b>Move Speed</b></p>
-	</td>
-	<td>
-	  <p>1.75 c/s</p>
-	</td>
-	<td>
-	  <p><b>Health Scale</b></p>
-	</td>
-	<td>
-	  <p>750%</p>
-	</td>
-	<td>
-	  <p><b>Body Size</b></p>
-	</td>
-	<td>
-	  <p>3</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Mass</b></p>
-	</td>
-	<td>
-	  <p>180 kg</p>
-	</td>
-	<td>
-	  <p><b>Pack Capacity</b></p>
-	</td>
-	<td>
-	  <p>105 kg</p>
-	</td>
-	<td>
-	  <p><b>Carrying Capacity</b></p>
-	</td>
-	<td>
-	  <p>225</p>
-	</td>
-	<td>
-	  <p><b>Comfortable Temp Range</b></p>
-	</td>
-	<td>
-	  <p>-100°C - 250°C</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Filth Rate</b></p>
-	</td>
-	<td>
-	  <p>3</p>
-	</td>
-	<td>
-	  <p><b>Life Expectancy</b></p>
-	</td>
-	<td>
-	  <p>2500 years</p>
-	</td>
-	<td colspan="4" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Armor:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Armor - Sharp</b></p>
-	</td>
-	<td>
-	  <p>105%</p>
-	</td>
-	<td>
-	  <p><b>Armor - Blunt</b></p>
-	</td>
-	<td>
-	  <p>75%</p>
-	</td>
-	<td>
-	  <p><b>Armor - Heat</b></p>
-	</td>
-	<td>
-	  <p>200%</p>
-	</td>
-	<td colspan="2" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Mechanoid:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Bandwidth Cost</b></p>
-	</td>
-	<td>
-	  <p>2</p>
-	</td>
-	<td colspan="6" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Creation:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Crafted At</b></p>
-	</td>
-	<td>
-	  <p>Large mech gestator</p>
-	</td>
-	<td>
-	  <p><b>Required Researches</b></p>
-	</td>
-	<td>
-	  <ul>
-	    <li>OE - Adv. Mechtech</li>
-		<li>CAC - Initiation</li>
-	  </ul>
-	</td>
-	<td>
-	  <p><b>Gestation Cycles</b></p>
-	</td>
-	<td>
-	  <p>12</p>
-	</td>
-	<td colspan="2" />
-  </tr>
-  <tr>
-    <td>
-	  <p>Resources to make</p>
-	</td>
-	<td colspan="7">
-	  <ul>
-	    <li>100x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a></li>
-		<li>75x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a></li>
-		<li>15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#arachna-core">Arachna core</a></li>
-	  </ul>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Melee Combat:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Attack name</b></p>
-	</td>
-	<td>
-	  <p><b>Power</b></p>
-	</td>
-	<td>
-	  <p><b>Armor penetration</b></p>
+	  <p>0.5 secs</p>
 	</td>
 	<td>
 	  <p><b>Cooldown</b></p>
 	</td>
-	<td colspan="4" />
+	<td>
+	  <p>3750 ticks</p>
+	</td>
+	<td>
+	  <p><b>Duration</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
   </tr>
   <tr>
-	<td>
-	  <p>front left leg</p>
+    <td>
+	  <p><b>Range</b></p>
 	</td>
 	<td>
-	  <p>20 dmg (Blunt)</p>
-	  <p>10 dmg (Stun)</p>
+	  <p>24.9 tiles</p>
 	</td>
 	<td>
-	  <p>20%</p>
+	  <p><b>Area of Effect</b></p>
 	</td>
 	<td>
-	  <p>3.5 seconds</p>
+	  <p>2.9 tiles</p>
 	</td>
-	<td colspan="4" />
-  </tr>
-  <tr>
-	<td>
-	  <p>front right leg</p>
-	</td>
-	<td>
-	  <p>20 dmg (Blunt)</p>
-	  <p>10 dmg (Stun)</p>
-	</td>
-	<td>
-	  <p>20%</p>
-	</td>
-	<td>
-	  <p>3.5 seconds</p>
-	</td>
-	<td colspan="4" />
-  </tr>
-  <tr>
-	<td>
-	  <p>head</p>
-	</td>
-	<td>
-	  <p>10 dmg (Blunt)</p>
-	</td>
-	<td>
-	  <p>20%</p>
-	</td>
-	<td>
-	  <p>2 seconds</p>
-	</td>
-	<td colspan="4" />
+	<td colspan="2" />
   </tr>
 </table>
 
-> [!IMPORTANT]
-> - Arachna Queen has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queens#queens-grip">Queen's grip</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queens#queens-curse">Queen's curse</a>
-> - Arachna Queen projects a mobile shield with a **5.9-tile radius**, blocking all incoming ground-level fire while allowing those inside to shoot out. The shield can absorb **up to 1000 damage** before collapsing, fully negating the final hit that breaks it. It fully regenerates after **5400 ticks**.
+> [!NOTE]
+> Target or pawn, is teleported to a caster tile.
 
-> [!TIP]
-> Dead Arachna Queen may be shredded for: 25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a>, 25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a> and 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
+---
 
-> [!WARNING]
-> - Arachna Queen can spawn <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queen#arachna-drone">Arachna Drones</a>, creating up to 3 at a time. Each drone requires 4 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a> to produce. The Arachna Queen is initialized with 96x Syntherius. If the Arachna Queen is killed before the Arachna Drones, they all die immediately.
-> - When an apocriton is defeated, it will emit an <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queens#queens-death-cry">Queen's death cry</a> pulse on death.
-
-## Arachna Drone
+# Queen's curse
 <table>
   <tr>
     <td colspan="2">
 	  <img src="https://i.imgur.com/pryTbad.png" />
 	</td>
-	<td colspan="6">
-	  <p>A small, deployable combat mechanoid usually manufactured inside an ultra-heavy Arachna Queen mech. Arachna Drone are expendable melee fighters designed to swarm-attack enemies. They are mounted with non-rechargeable power source.</p>
+	<td colspan="4">
+	  <p>Queen's Curse grant the Arachna Queen an ability to fully disarm the target and increases incoming damage for an extended 12 hours.</p>
 	</td>
   </tr>
   <tr>
-	<td colspan="8">
-	  <p>Base Stats:</p>
+	<td colspan="6">
+	  <p>Ability:</p>
 	</td>
   </tr>
   <tr>
     <td>
-	  <p><b>Type</b></p>
+	  <p><b>Casting Time</b></p>
 	</td>
 	<td>
-	  <p>Mechanoid</p>
-	</td>
-	<td>
-	  <p><b>Market Value</b></p>
-	</td>
-	<td>
-	  <p>450</p>
-	</td>
-	<td>
-	  <p><b>Flammability</b></p>
-	</td>
-	<td>
-	  <p>0%</p>
-	</td>
-	<td colspan="2" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Pawn Stats:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Combat Power</b></p>
-	</td>
-	<td>
-	  <p>15</p>
-	</td>
-	<td>
-	  <p><b>Move Speed</b></p>
-	</td>
-	<td>
-	  <p>3.75 c/s</p>
-	</td>
-	<td>
-	  <p><b>Health Scale</b></p>
-	</td>
-	<td>
-	  <p>135%</p>
-	</td>
-	<td>
-	  <p><b>Body Size</b></p>
-	</td>
-	<td>
-	  <p>0.7</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Mass</b></p>
-	</td>
-	<td>
-	  <p>42 kg</p>
-	</td>
-	<td>
-	  <p><b>Pack Capacity</b></p>
-	</td>
-	<td>
-	  <p>24.5 kg</p>
-	</td>
-	<td>
-	  <p><b>Carrying Capacity</b></p>
-	</td>
-	<td>
-	  <p>52</p>
-	</td>
-	<td>
-	  <p><b>Comfortable Temp Range</b></p>
-	</td>
-	<td>
-	  <p>-100°C - 250°C</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Filth Rate</b></p>
-	</td>
-	<td>
-	  <p>1</p>
-	</td>
-	<td>
-	  <p><b>Life Expectancy</b></p>
-	</td>
-	<td>
-	  <p>2500 years</p>
-	</td>
-	<td colspan="4" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Armor:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Armor - Sharp</b></p>
-	</td>
-	<td>
-	  <p>25%</p>
-	</td>
-	<td>
-	  <p><b>Armor - Blunt</b></p>
-	</td>
-	<td>
-	  <p>35%</p>
-	</td>
-	<td>
-	  <p><b>Armor - Heat</b></p>
-	</td>
-	<td>
-	  <p>200%</p>
-	</td>
-	<td colspan="2" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Melee Combat:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Attack name</b></p>
-	</td>
-	<td>
-	  <p><b>Power</b></p>
-	</td>
-	<td>
-	  <p><b>Armor penetration</b></p>
+	  <p>1.5 secs</p>
 	</td>
 	<td>
 	  <p><b>Cooldown</b></p>
 	</td>
-	<td colspan="4" />
+	<td>
+	  <p>120000 ticks</p>
+	</td>
+	<td>
+	  <p><b>Duration</b></p>
+	</td>
+	<td>
+	  <p>~588 secs</p>
+	</td>
   </tr>
   <tr>
-	<td>
-	  <p>front left leg</p>
+    <td>
+	  <p><b>Range</b></p>
 	</td>
 	<td>
-	  <p>5 dmg (Cut)</p>
-	  <p>3 dmg (Stun)</p>
+	  <p>24.9 tiles</p>
 	</td>
 	<td>
-	  <p>35%</p>
+	  <p><b>Area of Effect</b></p>
 	</td>
 	<td>
-	  <p>2 seconds</p>
+	  <p>Target</p>
 	</td>
-	<td colspan="4" />
-  </tr>
-  <tr>
-	<td>
-	  <p>front right leg</p>
-	</td>
-	<td>
-	  <p>5 dmg (Cut)</p>
-	  <p>3 dmg (Stun)</p>
-	</td>
-	<td>
-	  <p>35%</p>
-	</td>
-	<td>
-	  <p>2 seconds</p>
-	</td>
-	<td colspan="4" />
-  </tr>
-  <tr>
-	<td>
-	  <p>head</p>
-	</td>
-	<td>
-	  <p>10 dmg (Blunt)</p>
-	</td>
-	<td>
-	  <p>25%</p>
-	</td>
-	<td>
-	  <p>2 seconds</p>
-	</td>
-	<td colspan="4" />
+	<td colspan="2" />
   </tr>
 </table>
 
-> [!IMPORTANT]
-> Arachna Drone has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queens#drone-assault">Drone assault</a>
+## Cursed effect
+The curse fully disarms the target and increases incoming damage. The curse has a very long duration.
+<table>
+  <tr>
+	<td>
+	  <p>Effect</p>
+	</td>
+  </tr>
+  <tr>	
+	<td>
+	  <ul>
+		<li>$\color{Red}{\textsf{Incoming Damage Factor: +150\%}}$</li>
+		<li>$\color{Red}{\textsf{Manipulation: x0\%}}$</li>
+	  </ul>
+	</td>
+  </tr>	
+</table>
 
-> [!TIP]
-> Dead Arachna Drone may be shredded for: 1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
+---
+
+# Queen's death cry
+Upon death, the Arachna Queen releases a final surge of energy, creating a debilitating effect on all nearby. This aftermath weakens the working efficiency of those exposed.
+<table>
+  <tr>
+	<td>
+	  <p>Effect</p>
+	</td>
+  </tr>
+  <tr>	
+	<td>
+	  <ul>
+		<li>$\color{Red}{\textsf{Research Speed: -25\%}}$</li>
+		<li>$\color{Red}{\textsf{Global Learning Factor: -25\%}}$</li>
+		<li>$\color{Red}{\textsf{Global Work Speed: -25\%}}$</li>
+		<li>$\color{Red}{\textsf{Mech Work Speed Offset: -25\%}}$</li>
+	  </ul>
+	</td>
+  </tr>	
+</table>
+
+---
+
+# Drone assault
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="4">
+	  <p>Jumps towards its target.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Ability:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Casting Time</b></p>
+	</td>
+	<td>
+	  <p>0.25 secs</p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
+	</td>
+	<td>
+	  <p>2500 ticks</p>
+	</td>
+	<td>
+	  <p><b>Duration</b></p>
+	</td>
+	<td>
+	  <p>-</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Range</b></p>
+	</td>
+	<td>
+	  <p>12.9 tiles</p>
+	</td>
+	<td>
+	  <p><b>Area of Effect</b></p>
+	</td>
+	<td>
+	  <p>Target</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+</table>
+
+> [!NOTE]
+> Jump to the selected target, quickly but not instantly. Immune to all damage during the jump.
