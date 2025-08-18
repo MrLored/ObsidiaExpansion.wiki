@@ -256,7 +256,7 @@
 </table>
 
 > [!IMPORTANT]
-> OEC Arachna armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator#mech-doom">Mech Judgement</a> 
+> OEC Arachna armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OEC-Arachna#mech-judgement">Mech Judgement</a> 
 
 > [!TIP]
 > Dead OEC Arachna may be shredded for: 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
