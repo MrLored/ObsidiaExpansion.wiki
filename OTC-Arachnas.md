@@ -257,7 +257,7 @@
 </table>
 
 > [!IMPORTANT]
-> OTC Arachna(Acid) armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator#mech-doom">Mech Quasar(Acid)</a> 
+> OTC Arachna(Acid) armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OTC-Arachnas#mech-quasaracid">Mech Quasar(Acid)</a> 
 
 > [!TIP]
 > Dead OTC Arachna(Acid) may be shredded for: 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
@@ -666,7 +666,7 @@
 </table>
 
 > [!IMPORTANT]
-> OTC Arachna(Cryo) armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator#mech-doom">Mech Quasar(Cryo)</a> 
+> OTC Arachna(Cryo) armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OTC-Arachnas#mech-quasarcryo">Mech Quasar(Cryo)</a> 
 
 > [!TIP]
 > Dead OTC Arachna(Cryo) may be shredded for: 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
@@ -1075,7 +1075,7 @@
 </table>
 
 > [!IMPORTANT]
-> OTC Arachna(Fire) armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator#mech-doom">Mech Quasar(Fire)</a> 
+> OTC Arachna(Fire) armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OTC-Arachnas#mech-quasarfire">Mech Quasar(Fire)</a> 
 
 > [!TIP]
 > Dead OTC Arachna(Fire) may be shredded for: 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
@@ -1484,7 +1484,7 @@
 </table>
 
 > [!IMPORTANT]
-> OTC Arachna(EMP) armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OMC-Dominator#mech-doom">Mech Quasar(EMP)</a> 
+> OTC Arachna(EMP) armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/OTC-Arachnas#mech-quasaremp">Mech Quasar(EMP)</a> 
 
 > [!TIP]
 > Dead OTC Arachna(EMP) may be shredded for: 15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
