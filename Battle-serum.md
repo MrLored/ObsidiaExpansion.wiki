@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/ptw46ZS.png" />
 	</td>
 	<td colspan="6">
 	  <p>A capsule of thick fluid containing a mixture concentrated combat stimulant Torraxin. Intended for use by melee fighters.</p>
@@ -167,7 +167,7 @@ Torraxin Serum in the bloodstream. Boosts melee combat stats.
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/KAE9dMC.png" />
 	</td>
 	<td colspan="6">
 	  <p>A capsule of thick fluid containing a mixture concentrated combat stimulant Joltixin. Intended for use by gunners.</p>
@@ -329,7 +329,7 @@ Joltixin Serum in the bloodstream. Boosts ranged combat stats.
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/EWoXxf4.png" />
 	</td>
 	<td colspan="6">
 	  <p>A capsule of thick fluid containing a mixture concentrated combat stimulant Luraxin. Intended for use by psy-users.</p>
@@ -491,7 +491,7 @@ Luraxin Serum in the bloodstream. Boosts psycasts stats.
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/1MnuDzq.png" />
 	</td>
 	<td colspan="6">
 	  <p>A capsule of thick fluid containing a mixture concentrated combat stimulant Alcrexin. Intended for use by mechanitors.</p>
