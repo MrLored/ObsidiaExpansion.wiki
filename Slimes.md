@@ -13,19 +13,19 @@ Slimes are described as “an amalgam life-form developed as an alternative sour
 ---
 
 **Wild**  
-Ancient slime  
+<a href=https://github.com/MrLored/ObsidiaExpansion/wiki/Ancient-slime">Ancient slime</a>  
 
 **Liquid**  
-Jelly slime • Chemfuel slime • Neutroamine slime • Beer slime • Hemogen slime • Animal hemogen slime • Corpse hemogen slime • Sanguophage hemogen slime • Honey slime  
+<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Jelly-slime">Jelly slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chemfuel-slime">Chemfuel slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Neutroamine-slime">Neutroamine slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Beer-slime">Beer slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Honey-slime">Honey slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Royal-jelly-slime">Royal jelly slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Hemogen-slime">Hemogen slime</a> (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Animal-hemogen-slime">Animal hemogen slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Corpse-hemogen-slime">Corpse hemogen slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Sanguophage-hemogen-slime">Sanguophage hemogen slime</a>)  
 
 **Rock**  
-Steel slime • Gold slime • Silver slime • Uranium slime • Jade slime • Obsidian slime • Mythril slime • Platinum slime • Syntherius slime • Syntherius of Sin slime • Bioferrite slime  
+<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Steel-slime">Steel slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Gold-slime">Gold slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Silver-slime">Silver slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Uranium-slime">Uranium slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Jade-slime">Jade slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Obsidian-slime">Obsidian slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Mythril-slime">Mythril slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Platinum-slime">Platinum slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Syntherius-slime">Syntherius slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Eltex-slime">Eltex slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Syntherius-of-Sin-slime">Syntherius of Sin slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Bioferrite-slime">Bioferrite slime</a>  
 
 **Floral**  
-Herbal slime • Ambrosia slime • Fungus slime • Jumy slime • Grape slime  
+<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Herbal-slime">Herbal slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ambrosia-slime">Ambrosia slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Fungus-slime">Fungus slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Jumy-slime">Jumy slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Grape-slime">Grape slime</a>  
 
 **Battle**  
-Bone slime • Acid demon slime • Cryo demon slime • Fire demon slime • EMP demon slime • Toxic demon slime  
+<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Bone-slime">Bone slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Demons-slimes#acid-demon-slime">Acid demon slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Demons-slimes#cryo-demon-slime">Cryo demon slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Demons-slimes#fire-demon-slime">Fire demon slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Demons-slimes#emp-demon-slime">EMP demon slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Demons-slimes#toxic-demon-slime">Toxic demon slime</a>  
 
 **Special**  
-Hauler slime • Worker companion slime • Battle companion slime • Anima companion slime • Waste slime
+<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Hauler-slime">Hauler slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Companions-Slimes#worker-companion-slime">Worker companion slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Companions-Slimes#battle-companion-slime">Battle companion slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Companions-Slimes#anima-companion-slime">Anima companion slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Waste-slime">Waste slime</a>
