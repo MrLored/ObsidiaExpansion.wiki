@@ -13,7 +13,7 @@ Slimes are described as “an amalgam life-form developed as an alternative sour
 ---
 
 **Wild**  
-<a href=https://github.com/MrLored/ObsidiaExpansion/wiki/Ancient-slime">Ancient slime</a>  
+<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ancient-slime">Ancient slime</a>  
 
 **Liquid**  
 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Jelly-slime">Jelly slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chemfuel-slime">Chemfuel slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Neutroamine-slime">Neutroamine slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Beer-slime">Beer slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Honey-slime">Honey slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Royal-jelly-slime">Royal jelly slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Hemogen-slime">Hemogen slime</a> (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Animal-hemogen-slime">Animal hemogen slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Corpse-hemogen-slime">Corpse hemogen slime</a> • <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Sanguophage-hemogen-slime">Sanguophage hemogen slime</a>)  
