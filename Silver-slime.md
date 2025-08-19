@@ -97,7 +97,7 @@
 	  <p><b>Diet</b></p>
 	</td>
 	<td>
-	  <p>VegetarianRoughAnimal</p>
+	  <p>herbivorous</p>
 	</td>
 	<td>
 	  <p><b>Hunger Rate</b></p>
