@@ -103,6 +103,9 @@
   </tr>
 </table>
 
+> [!NOTE]
+> Obtained through standard ways: Trade or Quests
+
 > [!IMPORTANT]
 > - Beacon can be activated by a **mechanitor** to summon the hostile force, which will drop a <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#compressed-syntherius">Compressed syntherius</a> when defeated. This destroys the beacon, turning it into: 10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a>, 5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a> and 5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
 > - It cannot be used in the time between another hostile force or mech boss being summoned and that force arriving. In addition, there is a **2 day cooldown** between summoning any hostile force or mech boss, regardless of when the hostile force actually arrive.
