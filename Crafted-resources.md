@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/XSoYQPU.png" />
 	</td>
 	<td colspan="6">
 	  <p>Universal set of ammo used in Obsidia weaponry.</p>
@@ -131,7 +131,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/iVyBPNL.png" />
 	</td>
 	<td colspan="6">
 	  <p>Universal set of components for upgrading Obsidia gear from a simple to an modded version.</p>
@@ -254,7 +254,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/ja4DBeR.png" />
 	</td>
 	<td colspan="6">
 	  <p>Universal set of components for upgrading Obsidia Drifters Clans gear from a simple to an modded version.</p>
@@ -373,14 +373,14 @@
 
 ---
 
-# <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /><img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Persona kit
+# <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /><img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Armament kit
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/30t3oUQ.png" />
 	</td>
 	<td colspan="6">
-	  <p>Advanced set of components to Persona upgrading Obsidia weapon.</p>
+	  <p>Advanced set of components bond both Persona and Paragon-class Obsidia weaponry.</p>
 	</td>
   </tr>
   <tr>
@@ -499,7 +499,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/h0IHA7n.png" />
 	</td>
 	<td colspan="6">
 	  <p>Universal seed infused with advanced symbiotic properties. Can be used to create amalgam technologies.</p>
@@ -621,7 +621,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/Lcglh7P.png" />
 	</td>
 	<td colspan="6">
 	  <p>Universal set of strange resources and components from cultists gear. Can be used in cultist technologies.</p>
@@ -743,7 +743,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/3MoGZmj.png" />
 	</td>
 	<td colspan="6">
 	  <p>Universal set of highly modified components for building and upgrading Obsidia Mercenary Gangs gear.</p>
@@ -867,7 +867,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/hOXGikq.png" />
 	</td>
 	<td colspan="6">
 	  <p>Universal set of rare resources and components from the heroic gear. Can be used to restore lost heroic technologies.</p>
