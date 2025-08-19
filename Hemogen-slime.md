@@ -97,7 +97,7 @@
 	  <p><b>Diet</b></p>
 	</td>
 	<td>
-	  <p>CarnivoreAnimalStrict</p>
+	  <p>raw meat and corpses</p>
 	</td>
 	<td>
 	  <p><b>Hunger Rate</b></p>
