@@ -1,4 +1,7 @@
 # Grape slime
+> [!IMPORTANT]
+> Mod required: Vanilla Factions Expanded - Medieval 2
+
 <table>
   <tr>
     <td colspan="2">
