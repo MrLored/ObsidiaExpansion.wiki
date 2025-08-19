@@ -97,7 +97,7 @@
 	  <p><b>Diet</b></p>
 	</td>
 	<td>
-	  <p>OmnivoreRoughAnimal, VegetarianRoughAnimal, DendrovoreAnimal</p>
+	  <p>omnivorous grazer, herbivorous, dendrovorous</p>
 	</td>
 	<td>
 	  <p><b>Hunger Rate</b></p>
