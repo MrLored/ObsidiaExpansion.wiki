@@ -97,7 +97,7 @@
 	  <p><b>Diet</b></p>
 	</td>
 	<td>
-	  <p>CarnivoreAnimal</p>
+	  <p>carnivorous</p>
 	</td>
 	<td>
 	  <p><b>Hunger Rate</b></p>
