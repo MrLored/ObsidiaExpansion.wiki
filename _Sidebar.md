@@ -78,6 +78,7 @@
   - [Misc](https://github.com/MrLored/ObsidiaExpansion/wiki/Misk)
   - Biotech DLC
     - [Mechtech](https://github.com/MrLored/ObsidiaExpansion/wiki/Mechtech)
+	  - [Obsidia beacons](https://github.com/MrLored/ObsidiaExpansion/wiki/Obsidia-beacons)
 	- [Genetics](https://github.com/MrLored/ObsidiaExpansion/wiki/Genetics)
 	- [Deathrest](https://github.com/MrLored/ObsidiaExpansion/wiki/Deathrest)
   - Anomaly DLC
