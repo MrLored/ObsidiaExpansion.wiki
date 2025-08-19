@@ -253,7 +253,7 @@
 </table>
 
 > [!IMPORTANT]
-> When bonded, a Worker companion slime grants its master the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Worker companion slime bond</a>. However, if the bonded pawn dies, the slime will also perish as a side effect of the bond.
+> When bonded, a Worker companion slime grants its master the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Companions-Slimes#worker-companion-slime-heart-%D1%81onf">Worker companion slime bond</a>. However, if the bonded pawn dies, the slime will also perish as a side effect of the bond.
 
 > [!TIP]
 > Dead Worker companion slime may be butchered for: 25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Wood#dragonian-wood">Dragonian wood</a> and 5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
@@ -652,7 +652,7 @@ Psychic connection with a companion slime that increasing working skills.
 </table>
 
 > [!IMPORTANT]
-> When bonded, a Battle companion slime grants its master the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Battle companion slime bond</a>. However, if the bonded pawn dies, the slime will also perish as a side effect of the bond.
+> When bonded, a Battle companion slime grants its master the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Companions-Slimes#battle-companion-slime-heart-%D1%81onf">Battle companion slime bond</a>. However, if the bonded pawn dies, the slime will also perish as a side effect of the bond.
 
 > [!TIP]
 > Dead Battle companion slime may be butchered for: 25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Wood#dragonian-wood">Dragonian wood</a> and 5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
@@ -800,7 +800,7 @@ Psychic connection with a companion slime that increasing combat skills.
 
 ---
 
-## Anima companion slime
+## <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Anima companion slime
 <table>
   <tr>
     <td colspan="2">
@@ -1051,12 +1051,12 @@ Psychic connection with a companion slime that increasing combat skills.
 </table>
 
 > [!IMPORTANT]
-> When bonded, an Anima companion slime grants its master the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Anima companion slime bond</a>. However, if the bonded pawn dies, the slime will also perish as a side effect of the bond.
+> When bonded, an Anima companion slime grants its master the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Companions-Slimes#anima-companion-slime-heart-%D1%81onf">Anima companion slime bond</a>. However, if the bonded pawn dies, the slime will also perish as a side effect of the bond.
 
 > [!TIP]
 > Dead Anima companion slime may be butchered for: 25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Wood#dragonian-wood">Dragonian wood</a> and 5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
 
-### Anima companion slime bond
+### <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Anima companion slime bond
 Psychic connection with a companion slime that increasing psychic powers.
 <table>
   <tr>
@@ -1074,7 +1074,7 @@ Psychic connection with a companion slime that increasing psychic powers.
   </tr>	
 </table>
 
-## Anima companion slime heart (Сonf.)
+## <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Anima companion slime heart (Сonf.)
 <table>
   <tr>
     <td colspan="2">
