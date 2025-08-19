@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/yoM4Rja.png" />
 	</td>
 	<td colspan="6">
 	  <p>A special immunostimulant used to enhance immunity and treat various diseases. Obsidia technology, the drug is non-addictive and has no after-effects.</p>
@@ -166,7 +166,7 @@ Active cosmol immunostimulant in the bloodstream. Helps preventing infections be
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/RKQKalY.png" />
 	</td>
 	<td colspan="6">
 	  <p>A unique medical specialty, a potent drug based on Luciferium, is used to treat serious wounds and diseases. Obsidia technology, the drug is non-addictive and has no after-effects.</p>
@@ -328,7 +328,7 @@ Unique slugol compounds in the bloodstream. Slowly healing of wounds, removes sc
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/0PVU1SC.png" />
 	</td>
 	<td colspan="6">
 	  <p>Deadly poison, used by assassins or as a means of execution. Obsidia technology gradually weakens the body, with a minor lethal outcome.</p>
