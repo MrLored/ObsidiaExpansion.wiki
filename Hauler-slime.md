@@ -251,7 +251,7 @@
 
 > [!TIP]
 > - Hauler slimes can be brought on caravans as pack animals, they can carry 175 kg of weight.
-> - Dead Ancient slime may be butchered for: 20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Wood#dragonian-wood">Dragonian wood</a>
+> - Dead Hauler slime may be butchered for: 20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Wood#dragonian-wood">Dragonian wood</a>
 
 # Hauler slime heart (Сonf.)
 <table>
