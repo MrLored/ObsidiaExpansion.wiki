@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/18HkdwM.png" />
 	</td>
 	<td colspan="6">
 	  <p>A datapad which describes obsidia technology and methods for using it. Reading datapad can help unlock new obsidia technologies.</p>
@@ -72,7 +72,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/WWFuolr.png" />
 	</td>
 	<td colspan="6">
 	  <p>A batch of syntherius hermetically compressed into a special container for safe transportation and storage.</p>
@@ -136,7 +136,7 @@
 > [!NOTE]
 > - Decompress to obtain: 15x [Syntherius](https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius)
 > - Obtained through standard ways: Trade or Quests
-> - Obtained as reward for victory after activation: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Ancient obsidia beacon, <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Crimson arachna beacon or <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Fallen Legion beacon
+> - Obtained as reward for victory after activation: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" /><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Obsidia-beacons">Obsidia beacons</a>
 
 ---
 
@@ -144,7 +144,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/swaylMf.png" />
 	</td>
 	<td colspan="6">
 	  <p>A hyper-advanced slime core with correct configuration and the addition of materials it is able to grow a real slime. It's a lost technology from Obsidia, developed by mad scientist and slime master Rimuru Tempest.</p>
@@ -208,10 +208,10 @@
 > - Obtained through standard ways: Trade or Quests
 > - Obtained when a cook butchers: Ancient slime
 > - Obtained through killing: Tribal opponents
-> - Obtained through killing: any <img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" />Chaos Slimes
+> - Obtained through killing: any <img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" /><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes">Chaos Slimes</a>
 
 > [!TIP]
-> - Used to create a variety of Сonfigured variants of Slime hearts. With which you can grow your own Slimes.
+> - Used to create a variety of Сonfigured variants of Slime hearts. With which you can grow your own <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Slimes">Slimes</a>.
 
 ---
 
@@ -219,7 +219,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/zHZIq06.png" />
 	</td>
 	<td colspan="6">
 	  <p>Once the seed of an EGO tree, this specimen mutated under unknown conditions after entering the body of an Elder Direwolf. It sprouted within the host, forming an amalgam symbiosis. It can no longer be used to grow an EGO tree.</p>
@@ -289,7 +289,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/h0Dl9M3.png" />
 	</td>
 	<td colspan="6">
 	  <p>Once the seed of an EGO tree, this specimen mutated under unknown conditions after entering the body of an Elder Raptor. It sprouted within the host, forming an amalgam symbiosis. It can no longer be used to grow an EGO tree.</p>
@@ -359,7 +359,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/E7TYm3M.png" />
 	</td>
 	<td colspan="6">
 	  <p>Once the seed of an EGO tree, this specimen mutated under unknown conditions after entering the body of an Elder Ogren. It sprouted within the host, forming an amalgam symbiosis. It can no longer be used to grow an EGO tree.</p>
@@ -429,7 +429,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/fCwbKAa.png" />
 	</td>
 	<td colspan="6">
 	  <p>Once the seed of an EGO tree, this specimen mutated under unknown conditions after entering the body of an Elder Tionant. It sprouted within the host, forming an amalgam symbiosis. It can no longer be used to grow an EGO tree.</p>
@@ -499,7 +499,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/wNcSP11.png" />
 	</td>
 	<td colspan="6">
 	  <p>A hyper-advanced computer core containing the AI persona of the Arachne Queen. It's unknown how the Crimson Arachna Cult got it, but with proper tuning it has huge potential.</p>
@@ -561,7 +561,7 @@
 
 > [!NOTE]
 > - Obtained through standard ways: Trade or Quests
-> - Obtained through killing bosses: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Arachna Queen or <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Crimson Arachna
+> - Obtained through killing bosses: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" /><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Arachna-Queen#arachna-queen">Arachna Queen</a> or <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" /><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crimson-Arachna#crimson-arachna">Crimson Arachna</a>
 
 ---
 
@@ -569,7 +569,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/ogPYB6W.png" />
 	</td>
 	<td colspan="6">
 	  <p>An unstable power stone from legends. By studying it, you can be able to stabilize and use its power.</p>
@@ -631,7 +631,7 @@
 
 > [!NOTE]
 > - Obtained through standard ways: Trade or Quests
-> - Obtained as a rare resource during work: [Obsidia broken drill](https://github.com/MrLored/ObsidiaExpansion/wiki/Misk#obsidia-broken-drill)
+> - Obtained as a rare resource during work: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Misk#obsidia-broken-drill">Obsidia broken drill</a>
 
 ---
 
@@ -639,7 +639,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/lZRJuzA.png" />
 	</td>
 	<td colspan="6">
 	  <p>A fragment of a strange Syntherius used at the heart of the Fallen Legion.</p>
@@ -701,4 +701,4 @@
 
 > [!NOTE]
 > - Obtained through standard ways: Trade or Quests
-> - Obtained through killing bosses: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Fallen Legion
+> - Obtained through killing bosses: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" /><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Fallen-Legion">Fallen Legion</a>
