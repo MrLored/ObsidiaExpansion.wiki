@@ -100,7 +100,7 @@
 	  <p><b>Diet</b></p>
 	</td>
 	<td>
-	  <p>OmnivoreAnimal</p>
+	  <p>omnivorous</p>
 	</td>
 	<td>
 	  <p><b>Hunger Rate</b></p>
