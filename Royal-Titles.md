@@ -399,7 +399,7 @@ A High Master is a recognized expert in a specific discipline, whether it be in 
 	</td>
 	<td>
 	  <ui>
-	    <li><a href="url_RoyalTarget">Royal Target</a> - ability</li>
+	    <li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Royal-Titles#royal-target">Royal Target</a> - ability</li>
 		<li>+2 Permit Point</li>
 	  </ui>
 	</td>
@@ -1678,7 +1678,7 @@ The highest title — Orichalcum Client — is not merely trust; it’s a symbol
 	<td>
 	  <ui>
 	    <li>+2 Permit Point</li>
-		<li><a href="url_RoyalTarget">Royal Target</a> - ability</li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Royal-Titles#royal-target">Royal Target</a> - ability</li>
 	  </ui>
 	</td>
   </tr>
