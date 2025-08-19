@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/1bHb6Cq.png" />
 	</td>
 	<td colspan="6">
 	  <p>A true culinary masterpiece, this dish captivates the senses and brings pure joy to the soul.</p>
@@ -170,7 +170,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/0w8jeFA.png" />
 	</td>
 	<td colspan="6">
 	  <p>A true culinary masterpiece, this dish captivates the senses and brings pure joy to the soul.</p>
@@ -336,7 +336,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/r6KAzPF.png" />
 	</td>
 	<td colspan="6">
 	  <p>A true culinary masterpiece, this dish captivates the senses and brings pure joy to the soul.</p>
@@ -508,7 +508,7 @@ $\color{Green}{\textsf{+15}}$ Mood: Ate Obsidia can meal - That obsidia can meal
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/AZC5Iwm.png" />
 	</td>
 	<td colspan="6">
 	  <p>These small but very sweet candies are coocked from selected Jumy berries and delicious chocolate.</p>
