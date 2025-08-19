@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/SgcDf1Z.png" />
 	</td>
 	<td colspan="6">
 	  <p>A common antipsychotic medicine used to prevent mental breakdowns and improve overall mood. Obsidia technology, the drug is non-addictive and has no after-effects.</p>
@@ -212,7 +212,7 @@ $\color{Green}{\textsf{+5}}$ Mood: Relaxed from azulium - That azulium makes me 
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/pVy4AF7.png" />
 	</td>
 	<td colspan="6">
 	  <p>Hard stimpack for workers, used by Obsidia workers to increase productivity. Obsidia technology, a stimpack can be addictive but has no after-effects.</p>
@@ -452,7 +452,7 @@ $\color{Red}{\textsf{-10}}$ Mood: Timbium withdrawal - I feel my weakness. I nev
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/vV7d6rY.png" />
 	</td>
 	<td colspan="6">
 	  <p>A unique medical specialty, a potent drug based on Luciferium, is used a concoction of mechanites that dramatically improve the body's functioning.</p>
@@ -639,7 +639,7 @@ Without garganadol, the mechanite decoherence will reach a critical state, causi
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/rmtLHc6.png" />
 	</td>
 	<td colspan="6">
 	  <p>A unique medical specialty, a potent drug based on Luciferium, is used a concoction of mechanites that dramatically improve the body's functioning.</p>
@@ -826,7 +826,7 @@ Without cofagradol, the mechanite decoherence will reach a critical state, causi
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/0YYNgFb.png" />
 	</td>
 	<td colspan="6">
 	  <p>A unique medical specialty, a potent drug based on Luciferium, is used a concoction of mechanites that dramatically improve the body's functioning.</p>
@@ -1013,7 +1013,7 @@ Without cressadol, the mechanite decoherence will reach a critical state, causin
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/sANf8Fv.png" />
 	</td>
 	<td colspan="6">
 	  <p>A unique medical specialty, a potent drug based on Luciferium, is used a concoction of mechanites that dramatically improve the body's functioning.</p>
