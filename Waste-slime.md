@@ -80,13 +80,13 @@
 	  <p><b>Mass</b></p>
 	</td>
 	<td>
-	  <p>24 kg</p>
+	  <p>60 kg</p>
 	</td>
 	<td>
 	  <p><b>Carrying Capacity</b></p>
 	</td>
 	<td>
-	  <p>30</p>
+	  <p>75</p>
 	</td>
 	<td>
 	  <p><b>Comfortable Temp Range</b></p>
@@ -100,13 +100,13 @@
 	  <p><b>Diet</b></p>
 	</td>
 	<td>
-	  <p>Toxic wastepack</p>
+	  <p>Toxic wastepack, ovivorous</p>
 	</td>
 	<td>
 	  <p><b>Hunger Rate</b></p>
 	</td>
 	<td>
-	  <p>0.56</p>
+	  <p>1.6</p>
 	</td>
 	<td>
 	  <p><b>Filth Rate</b></p>
