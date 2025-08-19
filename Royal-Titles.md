@@ -127,12 +127,12 @@ Arbiters are entrusted with maintaining order and justice within the territories
 		<li>Milk</li>
 		<li>Ambrosia</li>
 		<li>Berries</li>
-		<li>Jumy Berries</li>
-		<li>Pearlapple Fruit</li>
-		<li>Pearlpeach Fruit</li>
-		<li>Green Tionant Jelly</li>
-		<li>Red Tionant Jelly</li>
-		<li>Yellow Tionant Jelly</li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#pearlapple-fruit">Pearlapple fruit</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#pearlpeach-fruit">Pearlpeach fruit</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#green-tionant-jelly">Green Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#red-tionant-jelly">Red Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#yellow-tionant-jelly">Yellow Tionant Jelly</a></li>
 	  </ui>
 	</td>
 	<td>
@@ -209,12 +209,12 @@ The title of Custodian is given to those responsible for preserving the Obsidia 
 		<li>Milk</li>
 		<li>Ambrosia</li>
 		<li>Berries</li>
-		<li>Jumy Berries</li>
-		<li>Pearlapple Fruit</li>
-		<li>Pearlpeach Fruit</li>
-		<li>Green Tionant Jelly</li>
-		<li>Red Tionant Jelly</li>
-		<li>Yellow Tionant Jelly</li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#pearlapple-fruit">Pearlapple fruit</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#pearlpeach-fruit">Pearlpeach fruit</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#green-tionant-jelly">Green Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#red-tionant-jelly">Red Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#yellow-tionant-jelly">Yellow Tionant Jelly</a></li>
 	  </ui>
 	</td>
 	<td>
@@ -291,12 +291,12 @@ An Overseer holds authority over a region or critical operation within the Obsid
 		<li>Allowed Types: $\color{Orange}{\textsf{Processed}}$, $\color{Orange}{\textsf{Liquor}}$</li>
 		<li>Milk</li>
 		<li>Ambrosia</li>
-		<li>Jumy Berries</li>
-		<li>Pearlapple Fruit</li>
-		<li>Pearlpeach Fruit</li>
-		<li>Green Tionant Jelly</li>
-		<li>Red Tionant Jelly</li>
-		<li>Yellow Tionant Jelly</li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#pearlapple-fruit">Pearlapple fruit</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#pearlpeach-fruit">Pearlpeach fruit</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#green-tionant-jelly">Green Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#red-tionant-jelly">Red Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#yellow-tionant-jelly">Yellow Tionant Jelly</a></li>
 	  </ui>
 	</td>
 	<td>
@@ -360,7 +360,7 @@ A High Master is a recognized expert in a specific discipline, whether it be in 
 		<li>Impressiveness: 160</li>
 		<li>All floored</li>
 		<li>Meditation Throne</li>
-		<li>2x Obsidia Ceiling Lamp</li>
+		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Furniture#obsidia-ceiling-lamps">Obsidia Ceiling Lamp</a></li>
 		<li>4x Column</li>
 		<li>2x Plant Pot</li>
 		<li>Harp</li>
@@ -383,12 +383,12 @@ A High Master is a recognized expert in a specific discipline, whether it be in 
 		<li>Allowed Types: $\color{Orange}{\textsf{Processed}}$, $\color{Orange}{\textsf{Liquor}}$</li>
 		<li>Milk</li>
 		<li>Ambrosia</li>
-		<li>Jumy Berries</li>
-		<li>Pearlapple Fruit</li>
-		<li>Pearlpeach Fruit</li>
-		<li>Green Tionant Jelly</li>
-		<li>Red Tionant Jelly</li>
-		<li>Yellow Tionant Jelly</li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#pearlapple-fruit">Pearlapple fruit</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#pearlpeach-fruit">Pearlpeach fruit</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#green-tionant-jelly">Green Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#red-tionant-jelly">Red Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#yellow-tionant-jelly">Yellow Tionant Jelly</a></li>
 	  </ui>
 	</td>
 	<td>
@@ -399,7 +399,7 @@ A High Master is a recognized expert in a specific discipline, whether it be in 
 	</td>
 	<td>
 	  <ui>
-	    <li>Royal Target - ability</li>
+	    <li><a href="url_RoyalTarget">Royal Target</a> - ability</li>
 		<li>+2 Permit Point</li>
 	  </ui>
 	</td>
@@ -453,8 +453,8 @@ The Chief Advisor serves as the closest counsel to the most powerful leaders of 
 		<li>Impressiveness: 180</li>
 		<li>All floored</li>
 		<li>Meditation Throne</li>
-		<li>2x Obsidia Ceiling Lamp</li>
-		<li>4x Obsidia Column</li>
+		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Furniture#obsidia-ceiling-lamps">Obsidia Ceiling Lamp</a></li>
+		<li>4x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Structure#columns">Obsidia Column</a></li>
 		<li>2x Plant Pot</li>
 		<li>2x Drape</li>
 		<li>Harp</li>
@@ -476,11 +476,11 @@ The Chief Advisor serves as the closest counsel to the most powerful leaders of 
 	    <li>Min Quality: $\color{Orange}{\textsf{Lavish meal}}$</li>
 		<li>Allowed Types: $\color{Orange}{\textsf{Processed}}$, $\color{Orange}{\textsf{Liquor}}$</li>
 		<li>Ambrosia</li>
-		<li>Jumy Berries</li>
-		<li>Pearlapple Fruit</li>
-		<li>Green Tionant Jelly</li>
-		<li>Red Tionant Jelly</li>
-		<li>Yellow Tionant Jelly</li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#pearlapple-fruit">Pearlapple fruit</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#green-tionant-jelly">Green Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#red-tionant-jelly">Red Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#yellow-tionant-jelly">Yellow Tionant Jelly</a></li>
 	  </ui>
 	</td>
 	<td>
@@ -544,8 +544,8 @@ The Grand Executor is responsible for enforcing the will of the Obsidia Empire a
 		<li>Impressiveness: 200</li>
 		<li>All fine floored</li>
 		<li>Grand Meditation Throne</li>
-		<li>2x Obsidia Ceiling Lamp</li>
-		<li>6x Obsidia Column</li>
+		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Furniture#obsidia-ceiling-lamps">Obsidia Ceiling Lamp</a></li>
+		<li>6x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Structure#columns">Obsidia Column</a></li>
 		<li>4x Plant Pot</li>
 		<li>4x Drape</li>
 		<li>2x Brazier</li>
@@ -568,11 +568,11 @@ The Grand Executor is responsible for enforcing the will of the Obsidia Empire a
 	    <li>Min Quality: $\color{Orange}{\textsf{Lavish meal}}$</li>
 		<li>Allowed Types: $\color{Orange}{\textsf{Processed}}$, $\color{Orange}{\textsf{Liquor}}$</li>
 		<li>Ambrosia</li>
-		<li>Jumy Berries</li>
-		<li>Pearlapple Fruit</li>
-		<li>Green Tionant Jelly</li>
-		<li>Red Tionant Jelly</li>
-		<li>Yellow Tionant Jelly</li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#pearlapple-fruit">Pearlapple fruit</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#green-tionant-jelly">Green Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#red-tionant-jelly">Red Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#yellow-tionant-jelly">Yellow Tionant Jelly</a></li>
 	  </ui>
 	</td>
 	<td>
@@ -638,8 +638,8 @@ The title of Supreme Regent is reserved for those who govern in the absence of t
 		<li>Impressiveness: 220</li>
 		<li>All fine floored</li>
 		<li>Grand Meditation Throne</li>
-		<li>4x Obsidia Ceiling Lamp</li>
-		<li>8x Obsidia Column</li>
+		<li>4x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Furniture#obsidia-ceiling-lamps">Obsidia Ceiling Lamp</a></li>
+		<li>8x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Structure#columns">Obsidia Column</a></li>
 		<li>6x Plant Pot</li>
 		<li>6x Drape</li>
 		<li>4x Brazier</li>
@@ -664,11 +664,11 @@ The title of Supreme Regent is reserved for those who govern in the absence of t
 	    <li>Min Quality: $\color{Orange}{\textsf{Lavish meal}}$</li>
 		<li>Allowed Types: $\color{Orange}{\textsf{Processed}}$, $\color{Orange}{\textsf{Liquor}}$</li>
 		<li>Ambrosia</li>
-		<li>Jumy Berries</li>
-		<li>Pearlapple Fruit</li>
-		<li>Green Tionant Jelly</li>
-		<li>Red Tionant Jelly</li>
-		<li>Yellow Tionant Jelly</li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#pearlapple-fruit">Pearlapple fruit</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#green-tionant-jelly">Green Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#red-tionant-jelly">Red Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#yellow-tionant-jelly">Yellow Tionant Jelly</a></li>
 	  </ui>
 	</td>
 	<td>
@@ -734,8 +734,8 @@ The Eternal Dominator is a title of unmatched authority and strength within the 
 		<li>Impressiveness: 240</li>
 		<li>All fine floored</li>
 		<li>Grand Meditation Throne</li>
-		<li>4x Obsidia Ceiling Lamp</li>
-		<li>10x Obsidia Column</li>
+		<li>4x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Furniture#obsidia-ceiling-lamps">Obsidia Ceiling Lamp</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Structure#columns">Obsidia Column</a></li>
 		<li>8x Plant Pot</li>
 		<li>8x Drape</li>
 		<li>4x Brazier</li>
@@ -760,11 +760,11 @@ The Eternal Dominator is a title of unmatched authority and strength within the 
 	    <li>Min Quality: $\color{Orange}{\textsf{Lavish meal}}$</li>
 		<li>Allowed Types: $\color{Orange}{\textsf{Processed}}$, $\color{Orange}{\textsf{Liquor}}$</li>
 		<li>Ambrosia</li>
-		<li>Jumy Berries</li>
-		<li>Pearlapple Fruit</li>
-		<li>Green Tionant Jelly</li>
-		<li>Red Tionant Jelly</li>
-		<li>Yellow Tionant Jelly</li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#pearlapple-fruit">Pearlapple fruit</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#green-tionant-jelly">Green Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#red-tionant-jelly">Red Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#yellow-tionant-jelly">Yellow Tionant Jelly</a></li>
 	  </ui>
 	</td>
 	<td>
@@ -830,8 +830,8 @@ The Exalted Emperor is the supreme ruler of the Obsidia Empire, holding absolute
 		<li>Impressiveness: 240</li>
 		<li>All fine floored</li>
 		<li>Grand Meditation Throne</li>
-		<li>4x Obsidia Ceiling Lamp</li>
-		<li>10x Obsidia Column</li>
+		<li>4x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Furniture#obsidia-ceiling-lamps">Obsidia Ceiling Lamp</a></li>
+		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Structure#columns">Obsidia Column</a></li>
 		<li>8x Plant Pot</li>
 		<li>8x Drape</li>
 		<li>4x Brazier</li>
@@ -856,11 +856,11 @@ The Exalted Emperor is the supreme ruler of the Obsidia Empire, holding absolute
 	    <li>Min Quality: $\color{Orange}{\textsf{Lavish meal}}$</li>
 		<li>Allowed Types: $\color{Orange}{\textsf{Processed}}$, $\color{Orange}{\textsf{Liquor}}$</li>
 		<li>Ambrosia</li>
-		<li>Jumy Berries</li>
-		<li>Pearlapple Fruit</li>
-		<li>Green Tionant Jelly</li>
-		<li>Red Tionant Jelly</li>
-		<li>Yellow Tionant Jelly</li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#jumy-berries">Jumy berries</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#pearlapple-fruit">Pearlapple fruit</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#green-tionant-jelly">Green Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#red-tionant-jelly">Red Tionant Jelly</a></li>
+		<li><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#yellow-tionant-jelly">Yellow Tionant Jelly</a></li>
 	  </ui>
 	</td>
 	<td>
@@ -915,7 +915,7 @@ The Exalted Emperor is the supreme ruler of the Obsidia Empire, holding absolute
 	  <p>4</p>
 	</td>
 	<td>
-	  <p>Call for a drop of 100 syntherius.</p>
+	  <p>Call for a drop of 100 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.</p>
 	</td>
   </tr>
   <tr>
@@ -932,7 +932,7 @@ The Exalted Emperor is the supreme ruler of the Obsidia Empire, holding absolute
 	  <p>4</p>
 	</td>
 	<td>
-	  <p>Call for a drop of 10 blue tionant jelly, 10 green tionant jelly, 10 red tionant jelly and 10 yellow tionant jelly.</p>
+	  <p>Call for a drop of 10 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Medical-Items#blue-tionant-jelly">Blue Tionant Jelly</a>, 10 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#green-tionant-jelly">Green Tionant Jelly</a>, 10 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#red-tionant-jelly">Red Tionant Jelly</a> and 10 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raw-food#yellow-tionant-jelly">Yellow Tionant Jelly</a>.</p>
 	</td>
   </tr>
   <tr>
@@ -949,7 +949,7 @@ The Exalted Emperor is the supreme ruler of the Obsidia Empire, holding absolute
 	  <p>4</p>
 	</td>
 	<td>
-	  <p>Call for a drop of 250 obsidian, 150 mythril and 150 platinum.</p>
+	  <p>Call for a drop of 250 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a>, 150 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a> and 150 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a>.</p>
 	</td>
   </tr>
   <tr>
@@ -966,7 +966,7 @@ The Exalted Emperor is the supreme ruler of the Obsidia Empire, holding absolute
 	  <p>6</p>
 	</td>
 	<td>
-	  <p>Call for a drop of 3 unconfigured slime heart.</p>
+	  <p>Call for a drop of 8 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a>.</p>
 	</td>
   </tr>
   <tr>
@@ -1678,7 +1678,7 @@ The highest title — Orichalcum Client — is not merely trust; it’s a symbol
 	<td>
 	  <ui>
 	    <li>+2 Permit Point</li>
-		<li>Royal Target - ability</li>
+		<li><a href="url_RoyalTarget">Royal Target</a> - ability</li>
 	  </ui>
 	</td>
   </tr>
@@ -1871,4 +1871,78 @@ The highest title — Orichalcum Client — is not merely trust; it’s a symbol
 	  <p>Call a salvo of orbital strikes around a target position.</p>
 	</td>
   </tr>
-</table>  
+</table>
+
+---
+
+# Royal Target
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="4">
+	  <p>This ability places a lasting mark on the target, designating them as prey for the nobility of Obsidia Empire. The marked target suffers mental weakening, takes increased damage, and experiences a reduction in movement speed, making escape nearly impossible.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="6">
+	  <p>Ability:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Casting Time</b></p>
+	</td>
+	<td>
+	  <p>1.5 secs</p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
+	</td>
+	<td>
+	  <p>300000 ticks</p>
+	</td>
+	<td>
+	  <p><b>Duration</b></p>
+	</td>
+	<td>
+	  <p>~588 secs</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Range</b></p>
+	</td>
+	<td>
+	  <p>14.9 tiles</p>
+	</td>
+	<td>
+	  <p><b>Area of Effect</b></p>
+	</td>
+	<td>
+	  <p>Target</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+</table>
+
+## Royal Target effect
+A sinister emblem branded upon the target, signaling their doom at the hands of Obsidia Empire noble. It drains the target’s mental resilience, making them vulnerable to attacks and slowing their movements, as they falter under the weight of inevitable capture.
+<table>
+  <tr>
+	<td>
+	  <p>Effect</p>
+	</td>
+  </tr>
+  <tr>	
+	<td>
+	  <ul>
+		<li>$\color{Red}{\textsf{Incoming Damage Multiplier: +25\%}}$</li>
+		<li>$\color{Red}{\textsf{Mental Break Threshold: +25\%}}$</li>
+		<li>$\color{Red}{\textsf{Manipulation: x75\%}}$</li>
+		<li>$\color{Red}{\textsf{Moving: x75\%}}$</li>
+	  </ul>
+	</td>
+  </tr>	
+</table>
