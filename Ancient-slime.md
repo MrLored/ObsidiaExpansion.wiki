@@ -252,3 +252,6 @@
 
 > [!NOTE]
 > If killed, may drop: 0-1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and 0-5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
+
+> [!TIP]
+> Dead Ancient slime may be butchered for: 1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a>
