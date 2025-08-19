@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/u3XoUdw.png" />
 	</td>
 	<td colspan="6">
 	  <p>A specialized combat stimpack with 3 stages of effect (the effect weakens over time), intended for use by melee fighters. Obsidia technology, a stimpack can be addictive and has unpleasant side effects.</p>
@@ -282,7 +282,7 @@ $\color{Red}{\textsf{-20}}$ Mood: Torraxin withdrawal - I feel my weakness. I ne
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/IGLOnd5.png" />
 	</td>
 	<td colspan="6">
 	  <p>A specialized combat stimpack with 3 stages of effect (the effect weakens over time), intended for use by gunners. Obsidia technology, a stimpack can be addictive and has unpleasant side effects.</p>
@@ -562,7 +562,7 @@ $\color{Red}{\textsf{-20}}$ Mood: Joltixin withdrawal - I feel my weakness. I ne
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/upNDleY.png" />
 	</td>
 	<td colspan="6">
 	  <p>A specialized combat stimpack with 3 stages of effect (the effect weakens over time), intended for use by psy-users. Obsidia technology, a stimpack can be addictive and has unpleasant side effects.</p>
@@ -842,7 +842,7 @@ $\color{Red}{\textsf{-20}}$ Mood: Luraxin withdrawal - I feel my weakness. I nev
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/mBxofnO.png" />
 	</td>
 	<td colspan="6">
 	  <p>A specialized combat stimpack with 3 stages of effect (the effect weakens over time), intended for use by mechanitors. Obsidia technology, a stimpack can be addictive and has unpleasant side effects.</p>
