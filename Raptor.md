@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/wtfCD1q.png" />
 	</td>
 	<td colspan="6">
 	  <p>Raptors are large, aggressive theropods, but seem to be very intelligent for beasts. These theropods prefer to live in warmer climates. Difficult but accessible to taming, which makes these fast and deadly predators an excellent fighting unit.</p>
@@ -32,6 +32,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -351,4 +352,7 @@
 </table>
 
 > [!NOTE]
-> Uniquely, Raptor can crossbreed with Elder Raptor, with the resultant child being the same race as the mother.
+> Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raptor">Raptor</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-raptor">Elder Raptor</a>, with the resultant child being the same race as the mother.
+
+> [!NOTE]
+> Raptor can be found in: Tropical rainforest, Tropical swamp, Arid shrubland, Desert, Extreme desert, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Grassland and some mods biomes.
