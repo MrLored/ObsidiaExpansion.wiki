@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/qTDmKlB.png" />
 	</td>
 	<td colspan="6">
 	  <p>Caterpillar is a genetically engineered creature. Scientists planned to create a small, peaceful creature that would serve as a convenient source of meat.</p>
@@ -33,6 +33,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -256,7 +257,7 @@
 	</td>
 	<td>
 	  <p>5.8 dmg (Blunt)</p>
-	  <p>3 dmg (Acid)</p>
+	  <p>3 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>9%</p>
@@ -283,11 +284,16 @@
   </tr>
 </table>
 
+> [!NOTE]
+> Obsidia caterpillar can be found in: Temperate forest, Temperate swamp, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Scarlands and some mods biomes.
+
+---
+
 # Obsidia caterpillar (arctic)
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/4Hh7oKi.png" />
 	</td>
 	<td colspan="6">
 	  <p>Caterpillar is a genetically engineered creature. Scientists planned to create a small, peaceful creature that would serve as a convenient source of meat.</p>
@@ -318,6 +324,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -541,7 +548,7 @@
 	</td>
 	<td>
 	  <p>5.8 dmg (Blunt)</p>
-	  <p>3 dmg (Acid)</p>
+	  <p>3 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>9%</p>
@@ -568,11 +575,16 @@
   </tr>
 </table>
 
+> [!NOTE]
+> Obsidia caterpillar can be found in: Boreal forest, Cold bog, Tundra, Ice sheet, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glacial plain, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Scarlands and some mods biomes.
+
+---
+
 # Obsidia caterpillar (desert)
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/xvmlHj1.png" />
 	</td>
 	<td colspan="6">
 	  <p>Caterpillar is a genetically engineered creature. Scientists planned to create a small, peaceful creature that would serve as a convenient source of meat.</p>
@@ -603,6 +615,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -826,7 +839,7 @@
 	</td>
 	<td>
 	  <p>5.8 dmg (Blunt)</p>
-	  <p>3 dmg (Acid)</p>
+	  <p>3 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>9%</p>
@@ -853,11 +866,16 @@
   </tr>
 </table>
 
+> [!NOTE]
+> Obsidia caterpillar can be found in: Arid shrubland Desert Extreme desert <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Lava field <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Scarlands and some mods biomes.
+
+---
+
 ## <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Obsidia tox caterpillar
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/RnOFeQA.png" />
 	</td>
 	<td colspan="6">
 	  <p>Caterpillar is a genetically engineered creature. Scientists planned to create a small, peaceful creature that would serve as a convenient source of meat.</p>
@@ -888,6 +906,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -1111,7 +1130,7 @@
 	</td>
 	<td>
 	  <p>5.8 dmg (Blunt)</p>
-	  <p>3 dmg (Acid)</p>
+	  <p>3 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>9%</p>
@@ -1137,3 +1156,6 @@
 	<td colspan="4" />
   </tr>
 </table>
+
+> [!NOTE]
+> Obsidia caterpillar can be found in: polluted areas, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Scarlands and some mods biomes.
