@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/nGYi44K.png" />
 	</td>
 	<td colspan="6">
 	  <p>A large genetically-modified shark. The ancestors of these creatures were sea predators, but during the course of evolution they came to land, which led to their evolution as land predators. This species was genetically-modified by Obsidia scientists. They were made more faster and agile, but to do this they had to reduce their body size and life expectancy.</p>
@@ -32,6 +32,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -302,3 +303,6 @@
 	<td colspan="4" />
   </tr>
 </table>
+
+> [!NOTE]
+> Sharkaradon can be found in: Temperate swamp, Tropical rainforest, Tropical swamp and some mods biomes.
