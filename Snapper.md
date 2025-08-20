@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/hhNez4D.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium sized obsidia crab species. A very calm creature. But on the planet Obsidia, they are considered pests due to their high reproduction rate.</p>
@@ -32,6 +32,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -303,3 +304,6 @@
 	<td colspan="4" />
   </tr>
 </table>
+
+> [!NOTE]
+> Snapper can be found in: Temperate swamp, Tropical rainforest, Tropical swamp, Arid shrubland, Desert, Extreme desert and some mods biomes.
