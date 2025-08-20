@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/YEsyuBM.png" />
 	</td>
 	<td colspan="6">
 	  <p>Obsidia Ogren are huge and very strong creatures. By themselves, they are not aggressive unless disturbed. Their strength allows them to carry huge loads, which makes them excellent pack animals.</p>
@@ -312,5 +312,8 @@
 > [!NOTE]
 > Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ogren">Ogren</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-ogren">Elder Ogren</a>, with the resultant child being the same race as the mother.
 
+> [!NOTE]
+> Elder ogren rarely can be found in: Ice sheet.
+
 > [!IMPORTANT]
-> The Elder Raptor has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-provoke">Elder provoke</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-ogren-power">Elder Ogren power</a>
+> The Elder Ogren has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-provoke">Elder provoke</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-ogren-power">Elder Ogren power</a>
