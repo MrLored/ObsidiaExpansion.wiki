@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/6Fj7xHR.png" />
 	</td>
 	<td colspan="6">
 	  <p>Tionants are the scourge of Obsidia. In ancient times, these creatures terrorized the entire planet, the ancient Obsidia humans worshiped them as gods, but several thousand years ago they disappeared without a trace ... But suddenly, a hundred years ago, these creatures again declared themselves. Continuing their terror on the planet. The reason for their disappearance and reappearance is not yet clear, since the Tionantes are very difficult to study.</p>
@@ -33,6 +33,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -331,7 +332,7 @@
 	</td>
 	<td>
 	  <p>10 dmg (Bite)</p>
-	  <p>15 dmg (Acid)</p>
+	  <p>15 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>30%</p>
@@ -359,13 +360,18 @@
 </table>
 
 > [!NOTE]
-> Uniquely, Tionant (blue) can crossbreed with Elder Tionant (blue), with the resultant child being the same race as the mother.
+> Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-blue">Tionant (blue)</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-blue">Elder Tionant (blue)</a>, with the resultant child being the same race as the mother.
+
+> [!NOTE]
+> Tionant (blue) can be found in: Temperate forest, Temperate swamp, Tropical rainforest, Tropical swamp, Arid shrubland, Desert, Extreme desert, Boreal forest, Cold bog, Tundra, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Grassland, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glacial plain, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Lava field, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Scarlands and some mods biomes.
+
+---
 
 # Tionant (green)
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/I4Oqwsl.png" />
 	</td>
 	<td colspan="6">
 	  <p>Tionants are the scourge of Obsidia. In ancient times, these creatures terrorized the entire planet, the ancient Obsidia humans worshiped them as gods, but several thousand years ago they disappeared without a trace ... But suddenly, a hundred years ago, these creatures again declared themselves. Continuing their terror on the planet. The reason for their disappearance and reappearance is not yet clear, since the Tionantes are very difficult to study.</p>
@@ -396,6 +402,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -694,7 +701,7 @@
 	</td>
 	<td>
 	  <p>10 dmg (Bite)</p>
-	  <p>15 dmg (Acid)</p>
+	  <p>15 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>30%</p>
@@ -722,13 +729,18 @@
 </table>
 
 > [!NOTE]
-> Uniquely, Tionant (green) can crossbreed with Elder Tionant (green), with the resultant child being the same race as the mother.
+> Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-green">Tionant (green)</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-green">Elder Tionant (green)</a>, with the resultant child being the same race as the mother.
+
+> [!NOTE]
+> Tionant (green) can be found in: Temperate forest, Temperate swamp, Tropical rainforest, Tropical swamp, Arid shrubland, Desert, Extreme desert, Boreal forest, Cold bog, Tundra, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Grassland, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glacial plain, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Lava field, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Scarlands and some mods biomes.
+
+---
 
 # Tionant (red)
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/YAAOnnJ.png" />
 	</td>
 	<td colspan="6">
 	  <p>Tionants are the scourge of Obsidia. In ancient times, these creatures terrorized the entire planet, the ancient Obsidia humans worshiped them as gods, but several thousand years ago they disappeared without a trace ... But suddenly, a hundred years ago, these creatures again declared themselves. Continuing their terror on the planet. The reason for their disappearance and reappearance is not yet clear, since the Tionantes are very difficult to study.</p>
@@ -759,6 +771,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -1057,7 +1070,7 @@
 	</td>
 	<td>
 	  <p>10 dmg (Bite)</p>
-	  <p>15 dmg (Acid)</p>
+	  <p>15 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>30%</p>
@@ -1085,13 +1098,18 @@
 </table>
 
 > [!NOTE]
-> Uniquely, Tionant (red) can crossbreed with Elder Tionant (red), with the resultant child being the same race as the mother.
+> Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-red">Tionant (red)</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-red">Elder Tionant (red)</a>, with the resultant child being the same race as the mother.
+
+> [!NOTE]
+> Tionant (red) can be found in: Temperate forest, Temperate swamp, Tropical rainforest, Tropical swamp, Arid shrubland, Desert, Extreme desert, Boreal forest, Cold bog, Tundra, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Grassland, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glacial plain, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Lava field, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Scarlands and some mods biomes.
+
+---
 
 # Tionant (yellow)
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/NBQrG5M.png" />
 	</td>
 	<td colspan="6">
 	  <p>Tionants are the scourge of Obsidia. In ancient times, these creatures terrorized the entire planet, the ancient Obsidia humans worshiped them as gods, but several thousand years ago they disappeared without a trace ... But suddenly, a hundred years ago, these creatures again declared themselves. Continuing their terror on the planet. The reason for their disappearance and reappearance is not yet clear, since the Tionantes are very difficult to study.</p>
@@ -1122,6 +1140,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -1420,7 +1439,7 @@
 	</td>
 	<td>
 	  <p>10 dmg (Bite)</p>
-	  <p>15 dmg (Acid)</p>
+	  <p>15 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>30%</p>
@@ -1448,4 +1467,7 @@
 </table>
 
 > [!NOTE]
-> Uniquely, Tionant (yellow) can crossbreed with Elder Tionant (yellow), with the resultant child being the same race as the mother.
+> Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-yellow">Tionant (yellow)</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-yellow">Elder Tionant (yellow)</a>, with the resultant child being the same race as the mother.
+
+> [!NOTE]
+> Tionant (yellow) can be found in: Temperate forest, Temperate swamp, Tropical rainforest, Tropical swamp, Arid shrubland, Desert, Extreme desert, Boreal forest, Cold bog, Tundra, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Grassland, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glacial plain, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Lava field, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Scarlands and some mods biomes.
