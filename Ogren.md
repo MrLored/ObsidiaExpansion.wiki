@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/iZvjeIW.png" />
 	</td>
 	<td colspan="6">
 	  <p>Obsidia Ogren are huge and very strong creatures. By themselves, they are not aggressive unless disturbed. Their strength allows them to carry huge loads, which makes them excellent pack animals.</p>
@@ -32,6 +32,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -306,4 +307,7 @@
 </table>
 
 > [!NOTE]
-> Uniquely, Ogren can crossbreed with Elder Ogren, with the resultant child being the same race as the mother.
+> Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ogren">Ogren</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-ogren">Elder Ogren</a>, with the resultant child being the same race as the mother.
+
+> [!NOTE]
+> Ogren can be found in: Temperate forest, Temperate swamp, Tropical rainforest, Tropical swamp, Arid shrubland, Desert, Extreme desert, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Grassland, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glacial plain and some mods biomes.
