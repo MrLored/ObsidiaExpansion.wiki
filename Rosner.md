@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/Y5nPVrQ.png" />
 	</td>
 	<td colspan="6">
 	  <p>An Obsidia giant mammal with giant horn, domesticated in ancient times for fur, meat and milk. Rosner are peaceful creatures that can be tamed. But at the same time, they are very easy to enrage if you attack them. Once angered, its massive strength and sharp horn make it a brutal opponent.</p>
@@ -32,6 +32,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -301,3 +302,6 @@
 	<td colspan="4" />
   </tr>
 </table>
+
+> [!NOTE]
+> Rosner can be found in: Temperate forest, Temperate swamp, Boreal forest, Cold bog, Tundra, Ice sheet, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glacial plain and some mods biomes.
