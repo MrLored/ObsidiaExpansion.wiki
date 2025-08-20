@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/1kpO7ov.png" />
 	</td>
 	<td colspan="6">
 	  <p>Raptors are large, aggressive theropods, but seem to be very intelligent for beasts. These theropods prefer to live in warmer climates. Difficult but accessible to taming, which makes these fast and deadly predators an excellent fighting unit.</p>
@@ -356,6 +356,9 @@
 
 > [!NOTE]
 > Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Raptor">Raptor</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-raptor">Elder Raptor</a>, with the resultant child being the same race as the mother.
+
+> [!NOTE]
+> Elder raptor rarely can be found in: Extreme desert.
 
 > [!IMPORTANT]
 > The Elder Raptor has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-jump">Elder jump</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-raptor-power">Elder Raptor power</a>
