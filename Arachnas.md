@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/UtL939g.png" />
 	</td>
 	<td colspan="6">
 	  <p>Obsidia Arachna are huge arthropod. These strong and fast creatures prefer to form small hunting groups. They are very difficult to tame and almost impossible to train. Also, many are mistaken in thinking that Arachnas produce webs.</p>
@@ -33,6 +33,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -277,7 +278,7 @@
 	</td>
 	<td>
 	  <p>5 dmg (Bite)</p>
-	  <p>10 dmg (Cryo)</p>
+	  <p>10 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Cryo</a>)</p>
 	</td>
 	<td>
 	  <p>28%</p>
@@ -305,11 +306,16 @@
   </tr>
 </table>
 
+> [!NOTE]
+> Tundra arachna can be found in: Boreal forest, Cold bog, Tundra, Ice sheet, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glacial plain, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest and some mods biomes.
+
+---
+
 # Jungle arachna
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/p7NCnNG.png" />
 	</td>
 	<td colspan="6">
 	  <p>Obsidia Arachna are huge arthropod. These strong and fast creatures prefer to form small hunting groups. They are very difficult to tame and almost impossible to train. Also, many are mistaken in thinking that Arachnas produce webs.</p>
@@ -340,6 +346,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -584,7 +591,7 @@
 	</td>
 	<td>
 	  <p>5 dmg (Bite)</p>
-	  <p>10 dmg (Acid)</p>
+	  <p>10 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>28%</p>
@@ -612,11 +619,16 @@
   </tr>
 </table>
 
+> [!NOTE]
+> Jungle arachna can be found in: Temperate forest, Temperate swamp, Tropical rainforest, Tropical swamp, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest and some mods biomes.
+
+---
+
 # Dune arachna
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/WmUQjKw.png" />
 	</td>
 	<td colspan="6">
 	  <p>Obsidia Arachna are huge arthropod. These strong and fast creatures prefer to form small hunting groups. They are very difficult to tame and almost impossible to train. Also, many are mistaken in thinking that Arachnas produce webs.</p>
@@ -647,6 +659,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -919,11 +932,16 @@
   </tr>
 </table>
 
+> [!NOTE]
+> Dune arachna can be found in: Arid shrubland, Extreme desert, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Lava field and some mods biomes.
+
+---
+
 # Swamp arachna
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/MOMhNAV.png" />
 	</td>
 	<td colspan="6">
 	  <p>Obsidia Arachna are huge arthropod. These strong and fast creatures prefer to form small hunting groups. They are very difficult to tame and almost impossible to train. Also, many are mistaken in thinking that Arachnas produce webs.</p>
@@ -954,6 +972,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -1226,11 +1245,16 @@
   </tr>
 </table>
 
+> [!NOTE]
+> Swamp arachna can be found in: Temperate forest, Temperate swamp, Tropical rainforest, Tropical swamp, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest and some mods biomes.
+
+---
+
 # <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Waste arachna
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/SWAj7h9.png" />
 	</td>
 	<td colspan="6">
 	  <p>Obsidia Arachna are huge arthropod. These strong and fast creatures prefer to form small hunting groups. They are very difficult to tame and almost impossible to train. Also, many are mistaken in thinking that Arachnas produce webs.</p>
@@ -1261,6 +1285,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -1532,3 +1557,6 @@
 	<td colspan="4" />
   </tr>
 </table>
+
+> [!NOTE]
+> Waste arachna can be found in: polluted areas, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest and some mods biomes.
