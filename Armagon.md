@@ -299,4 +299,4 @@
 </table>
 
 > [!NOTE]
-> Obsidia caterpillar can be found in: Temperate forest, Temperate swamp, Tropical rainforest, Tropical swamp, Arid shrubland, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Grassland, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest and some mods biomes.
+> Armagon can be found in: Temperate forest, Temperate swamp, Tropical rainforest, Tropical swamp, Arid shrubland, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Grassland, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest and some mods biomes.
