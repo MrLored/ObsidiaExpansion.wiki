@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/qBkzFrC.png" />
 	</td>
 	<td colspan="6">
 	  <p>One of the oldest creatures of Obsidia. Scorpid is a huge insectoid with a durable chitinous shell, powerful claws and a poisonous sting.</p>
@@ -33,6 +33,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -247,7 +248,7 @@
 	</td>
 	<td>
 	  <p>10 dmg (Poke)</p>
-	  <p>20 dmg (Acid)</p>
+	  <p>20 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>28%</p>
@@ -293,7 +294,7 @@
 	</td>
 	<td>
 	  <p>8 dmg (Bite)</p>
-	  <p>10 dmg (Acid)</p>
+	  <p>10 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>28%</p>
@@ -320,11 +321,16 @@
   </tr>
 </table>
 
+> [!NOTE]
+> Red scorpid can be found in: Temperate swamp, Tropical rainforest, Tropical swamp, Arid shrubland, Desert, Extreme desert, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Grassland, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Lava field, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Scarlands and some mods biomes.
+
+---
+
 # Blue scorpid
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/ToSY5f0.png" />
 	</td>
 	<td colspan="6">
 	  <p>One of the oldest creatures of Obsidia. Scorpid is a huge insectoid with a durable chitinous shell, powerful claws and a poisonous sting.</p>
@@ -355,6 +361,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -569,7 +576,7 @@
 	</td>
 	<td>
 	  <p>10 dmg (Poke)</p>
-	  <p>20 dmg (Acid)</p>
+	  <p>20 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>28%</p>
@@ -615,7 +622,7 @@
 	</td>
 	<td>
 	  <p>8 dmg (Bite)</p>
-	  <p>10 dmg (Acid)</p>
+	  <p>10 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>28%</p>
@@ -642,11 +649,16 @@
   </tr>
 </table>
 
+> [!NOTE]
+> Blue scorpid can be found in: Boreal forest, Cold bog, Tundra, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glacial plain, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Scarlands and some mods biomes.
+
+---
+
 # <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Waste scorpid
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/Dl0SO6x.png" />
 	</td>
 	<td colspan="6">
 	  <p>One of the oldest creatures of Obsidia. Scorpid is a huge insectoid with a durable chitinous shell, powerful claws and a poisonous sting.</p>
@@ -677,6 +689,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -891,7 +904,7 @@
 	</td>
 	<td>
 	  <p>10 dmg (Poke)</p>
-	  <p>20 dmg (Acid)</p>
+	  <p>20 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>28%</p>
@@ -937,7 +950,7 @@
 	</td>
 	<td>
 	  <p>8 dmg (Bite)</p>
-	  <p>10 dmg (Acid)</p>
+	  <p>10 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Acid</a>)</p>
 	</td>
 	<td>
 	  <p>28%</p>
@@ -963,3 +976,6 @@
 	<td colspan="4" />
   </tr>
 </table>
+
+> [!NOTE]
+> Waste scorpid can be found in: polluted areas, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glowforest, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Scarlands and some mods biomes.
