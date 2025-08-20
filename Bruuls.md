@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/n9jeU9u.png" />
 	</td>
 	<td colspan="6">
 	  <p>Bruul is a genetically engineered creature similar to a cephalopod, the design was made using the genes of an unknown creature on Obsidia. Scientists planned to create a living weapon and they succeeded. Bruul is an excellent fighting unit, having the ability to secrete dangerous ink... However, their rather weak and fragile body, as the difficulty in taming and training them, didn't live up to expectations. All test samples had to be disposed of.</p>
@@ -374,13 +374,16 @@
   </tr>
 </table>
 
+> [!NOTE]
+> Acid Bruul can be found in: Temperate forest, Temperate swamp, Tropical rainforest, Tropical swamp, Arid shrubland, Desert, Extreme desert, Boreal forest, Cold bog, Tundra and some mods biomes.
+
 ---
 
 # Cryo Bruul
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/tKI0rJU.png" />
 	</td>
 	<td colspan="6">
 	  <p>Bruul is a genetically engineered creature similar to a cephalopod, the design was made using the genes of an unknown creature on Obsidia. Scientists planned to create a living weapon and they succeeded. Bruul is an excellent fighting unit, having the ability to secrete dangerous ink... However, their rather weak and fragile body, as the difficulty in taming and training them, didn't live up to expectations. All test samples had to be disposed of.</p>
@@ -752,13 +755,16 @@
   </tr>
 </table>
 
+> [!NOTE]
+> Cryo Bruul can be found in: Temperate forest, Temperate swamp, Tropical rainforest, Tropical swamp, Arid shrubland, Desert, Extreme desert, Boreal forest, Cold bog, Tundra and some mods biomes.
+
 ---
 
 # Fire Bruul
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/yhAINMX.png" />
 	</td>
 	<td colspan="6">
 	  <p>Bruul is a genetically engineered creature similar to a cephalopod, the design was made using the genes of an unknown creature on Obsidia. Scientists planned to create a living weapon and they succeeded. Bruul is an excellent fighting unit, having the ability to secrete dangerous ink... However, their rather weak and fragile body, as the difficulty in taming and training them, didn't live up to expectations. All test samples had to be disposed of.</p>
@@ -1167,13 +1173,16 @@
   </tr>
 </table>
 
+> [!NOTE]
+> Fire Bruul can be found in: Temperate forest, Temperate swamp, Tropical rainforest, Tropical swamp, Arid shrubland, Desert, Extreme desert, Boreal forest, Cold bog, Tundra and some mods biomes.
+
 ---
 
 # EMP Bruul
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/ht4jR7g.png" />
 	</td>
 	<td colspan="6">
 	  <p>Bruul is a genetically engineered creature similar to a cephalopod, the design was made using the genes of an unknown creature on Obsidia. Scientists planned to create a living weapon and they succeeded. Bruul is an excellent fighting unit, having the ability to secrete dangerous ink... However, their rather weak and fragile body, as the difficulty in taming and training them, didn't live up to expectations. All test samples had to be disposed of.</p>
@@ -1544,3 +1553,6 @@
 	<td colspan="6" />
   </tr>
 </table>
+
+> [!NOTE]
+> EMP Bruul can be found in: Temperate forest, Temperate swamp, Tropical rainforest, Tropical swamp, Arid shrubland, Desert, Extreme desert, Boreal forest, Cold bog, Tundra and some mods biomes.
