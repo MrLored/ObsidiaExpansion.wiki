@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/bEsWThz.png" />
 	</td>
 	<td colspan="6">
 	  <p>Obsidia Astrinx resembles a large domestic cat, that's what they can be. But it's very hard to tame them, because they are very fast and strong hunters.</p>
@@ -32,6 +32,7 @@
 	<td>
 	  <p>70%</p>
 	</td>
+	<td colspan="2" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -304,3 +305,6 @@
 	<td colspan="4" />
   </tr>
 </table>
+
+> [!NOTE]
+> Astrinx can be found in: Temperate forest, Boreal forest, Cold bog, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Grassland, <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Glacial plain and some mods biomes.
