@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/46zXiS0.png" />
 	</td>
 	<td colspan="6">
 	  <p>Tionants are the scourge of Obsidia. In ancient times, these creatures terrorized the entire planet, the ancient Obsidia humans worshiped them as gods, but several thousand years ago they disappeared without a trace... But suddenly, a hundred years ago, these creatures again declared themselves. Continuing their terror on the planet. The reason for their disappearance and reappearance is not yet clear, since the Tionants are very difficult to study.</p>
@@ -364,6 +364,9 @@
 > [!NOTE]
 > Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-blue">Tionant (blue)</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-blue">Elder Tionant (blue)</a>, with the resultant child being the same race as the mother.
 
+> [!NOTE]
+> Elder tionant (blue) rarely can be found in: Temperate forest and Tropical rainforest.
+
 > [!IMPORTANT]
 > The Elder Tionant (blue) has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-provoke">Elder provoke</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-tionant-power">Elder Tionant power</a>
 
@@ -373,7 +376,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/LPsjCew.png" />
 	</td>
 	<td colspan="6">
 	  <p>Tionants are the scourge of Obsidia. In ancient times, these creatures terrorized the entire planet, the ancient Obsidia humans worshiped them as gods, but several thousand years ago they disappeared without a trace... But suddenly, a hundred years ago, these creatures again declared themselves. Continuing their terror on the planet. The reason for their disappearance and reappearance is not yet clear, since the Tionants are very difficult to study.</p>
@@ -735,6 +738,9 @@
 > [!NOTE]
 > Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-green">Tionant (green)</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-green">Elder Tionant (green)</a>, with the resultant child being the same race as the mother.
 
+> [!NOTE]
+> Elder tionant (green) rarely can be found in: Temperate forest and Tropical rainforest.
+
 > [!IMPORTANT]
 > The Elder Tionant (green) has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-provoke">Elder provoke</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-tionant-power">Elder Tionant power</a>
 
@@ -744,7 +750,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/iAIZRlB.png" />
 	</td>
 	<td colspan="6">
 	  <p>Tionants are the scourge of Obsidia. In ancient times, these creatures terrorized the entire planet, the ancient Obsidia humans worshiped them as gods, but several thousand years ago they disappeared without a trace... But suddenly, a hundred years ago, these creatures again declared themselves. Continuing their terror on the planet. The reason for their disappearance and reappearance is not yet clear, since the Tionants are very difficult to study.</p>
@@ -1106,6 +1112,9 @@
 > [!NOTE]
 > Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-red">Tionant (red)</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-red">Elder Tionant (red)</a>, with the resultant child being the same race as the mother.
 
+> [!NOTE]
+> Elder tionant (red) rarely can be found in: Temperate forest and Tropical rainforest.
+
 > [!IMPORTANT]
 > The Elder Tionant (red) has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-provoke">Elder provoke</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-tionant-power">Elder Tionant power</a>
 
@@ -1115,7 +1124,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/3jwJOqT.png" />
 	</td>
 	<td colspan="6">
 	  <p>Tionants are the scourge of Obsidia. In ancient times, these creatures terrorized the entire planet, the ancient Obsidia humans worshiped them as gods, but several thousand years ago they disappeared without a trace... But suddenly, a hundred years ago, these creatures again declared themselves. Continuing their terror on the planet. The reason for their disappearance and reappearance is not yet clear, since the Tionants are very difficult to study.</p>
@@ -1476,6 +1485,9 @@
 
 > [!NOTE]
 > Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Tionants#tionant-yellow">Tionant (yellow)</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-tionants#elder-tionant-yellow">Elder Tionant (yellow)</a>, with the resultant child being the same race as the mother.
+
+> [!NOTE]
+> Elder tionant (yellow) rarely can be found in: Temperate forest and Tropical rainforest.
 
 > [!IMPORTANT]
 > The Elder Tionant (yellow) has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-provoke">Elder provoke</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-tionant-power">Elder Tionant power</a>
