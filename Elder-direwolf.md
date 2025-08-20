@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/ZRYwQPd.png" />
 	</td>
 	<td colspan="6">
 	  <p>Obsidia Direwolves look like normal wolves, but these creatures are nearly twice the size. Because of their fur, they prefer to live in cool climates. Hard to tame, but once tamed, they become loyal protectors.</p>
@@ -311,6 +311,9 @@
 
 > [!NOTE]
 > Uniquely, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Direwolf">Direwolf</a> can crossbreed with <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-direwolf">Elder Direwolf</a>, with the resultant child being the same race as the mother.
+
+> [!NOTE]
+> Elder direwolf rarely can be found in: Tundra.
 
 > [!IMPORTANT]
 > The Elder Direwolf has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-jump">Elder jump</a> and <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Elder-Beasts#elder-direwolf-power">Elder Direwolf power</a>
