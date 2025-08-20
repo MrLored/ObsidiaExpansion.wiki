@@ -1,1 +1,1 @@
-[Steam Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=2898193508) • [Ko-Fi](https://ko-fi.com/lored) • Discord - WIP
+[Home](https://github.com/MrLored/ObsidiaExpansion/wiki) • [Steam Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=2898193508) • [Ko-Fi](https://ko-fi.com/lored) • Discord - WIP
