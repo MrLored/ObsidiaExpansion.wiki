@@ -319,7 +319,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/03k3vY8.png" />
 	</td>
 	<td colspan="6">
 	  <p>An unfertilized hootie egg. It can be eaten raw, but it's much, much better cooked.</p>
@@ -419,7 +419,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/EYOwJlJ.png" />
 	</td>
 	<td colspan="6">
 	  <p>Fertilized hootie egg. If all goes well, it should hatch into a baby hootie. It can be eaten raw, but it's much better cooked.</p>
@@ -525,7 +525,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/VyYSG9z.png" />
 	</td>
 	<td colspan="6">
 	  <p>An unfertilized Snapper caviar. It can be eaten raw, but it's much, much better cooked.</p>
@@ -625,7 +625,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/oB5Elkb.png" />
 	</td>
 	<td colspan="6">
 	  <p>Fertilized Snapper caviar. If all goes well, it should hatch into a baby snapper. It can be eaten raw, but it's much better cooked.</p>
@@ -731,7 +731,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/18LealC.png" />
 	</td>
 	<td colspan="6">
 	  <p>An unfertilized bruul caviar. It can be eaten raw, but it's much, much better cooked.</p>
@@ -834,7 +834,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/18LealC.png" />
 	</td>
 	<td colspan="6">
 	  <p>Fertilized acid bruul caviar. If all goes well, it should hatch into a baby raptor. It can be eaten raw, but it's much better cooked.</p>
@@ -937,7 +937,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/18LealC.png" />
 	</td>
 	<td colspan="6">
 	  <p>Fertilized cryo bruul caviar. If all goes well, it should hatch into a baby raptor. It can be eaten raw, but it's much better cooked.</p>
@@ -1040,7 +1040,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/18LealC.png" />
 	</td>
 	<td colspan="6">
 	  <p>Fertilized fire bruul caviar. If all goes well, it should hatch into a baby raptor. It can be eaten raw, but it's much better cooked.</p>
@@ -1143,7 +1143,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/18LealC.png" />
 	</td>
 	<td colspan="6">
 	  <p>Fertilized EMP bruul caviar. If all goes well, it should hatch into a baby raptor. It can be eaten raw, but it's much better cooked.</p>
@@ -1249,7 +1249,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/aU5qqY9.png" />
 	</td>
 	<td colspan="6">
 	  <p>An unfertilized raptor egg. It can be eaten raw, but it's much, much better cooked.</p>
@@ -1349,7 +1349,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/Dvy2ijT.png" />
 	</td>
 	<td colspan="6">
 	  <p>Fertilized raptor egg. If all goes well, it should hatch into a baby raptor. It can be eaten raw, but it's much better cooked.</p>
@@ -1452,7 +1452,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/aU5qqY9.png" />
 	</td>
 	<td colspan="6">
 	  <p>An unfertilized elder raptor egg. It can be eaten raw, but it's much, much better cooked.</p>
@@ -1552,7 +1552,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/Dvy2ijT.png" />
 	</td>
 	<td colspan="6">
 	  <p>Fertilized elder raptor egg. If all goes well, it should hatch into a baby raptor. It can be eaten raw, but it's much better cooked.</p>
@@ -1658,7 +1658,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/zcy4XFq.png" />
 	</td>
 	<td colspan="6">
 	  <p>An unfertilized tionant egg. It can be eaten raw, but it's much, much better cooked.</p>
@@ -1761,7 +1761,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/yDT7GLP.png" />
 	</td>
 	<td colspan="6">
 	  <p>Fertilized blue tionante egg. If all goes well, it should hatch into a blue baby tionante. Not recommended for use in food, very toxic.</p>
@@ -1864,7 +1864,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/to9liye.png" />
 	</td>
 	<td colspan="6">
 	  <p>Fertilized green tionante egg. If all goes well, it should hatch into a green baby tionante. Not recommended for use in food, very toxic.</p>
@@ -1967,7 +1967,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/oRgmAKx.png" />
 	</td>
 	<td colspan="6">
 	  <p>Fertilized red tionante egg. If all goes well, it should hatch into a red baby tionante. Not recommended for use in food, very toxic.</p>
@@ -2070,7 +2070,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/upkN68g.png" />
 	</td>
 	<td colspan="6">
 	  <p>Fertilized yellow tionante egg. If all goes well, it should hatch into a yellow baby tionante. Not recommended for use in food, very toxic.</p>
@@ -2173,7 +2173,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/zcy4XFq.png" />
 	</td>
 	<td colspan="6">
 	  <p>An unfertilized elder tionant egg. It can be eaten raw, but it's much, much better cooked.</p>
@@ -2276,7 +2276,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/yDT7GLP.png" />
 	</td>
 	<td colspan="6">
 	  <p>Fertilized elder blue tionante egg. If all goes well, it should hatch into a blue baby tionante. Not recommended for use in food, very toxic.</p>
@@ -2379,7 +2379,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/to9liye.png" />
 	</td>
 	<td colspan="6">
 	  <p>Fertilized elder green tionante egg. If all goes well, it should hatch into a green baby tionante. Not recommended for use in food, very toxic.</p>
@@ -2482,7 +2482,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/oRgmAKx.png" />
 	</td>
 	<td colspan="6">
 	  <p>Fertilized elder red tionante egg. If all goes well, it should hatch into a red baby tionante. Not recommended for use in food, very toxic.</p>
@@ -2585,7 +2585,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/upkN68g.png" />
 	</td>
 	<td colspan="6">
 	  <p>Fertilized elder yellow tionante egg. If all goes well, it should hatch into a yellow baby tionante. Not recommended for use in food, very toxic.</p>
@@ -2691,7 +2691,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/oOh4gqY.png" />
 	</td>
 	<td colspan="6">
 	  <p>Unique jelly produced by the green tionant. This vegetable jelly is used as food or in cooking.</p>
@@ -2794,7 +2794,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/PMHiao8.png" />
 	</td>
 	<td colspan="6">
 	  <p>Unique jelly produced by the red tionant. This meat jelly is used as food or in cooking.</p>
@@ -2897,7 +2897,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/bcCmLgB.png" />
 	</td>
 	<td colspan="6">
 	  <p>Unique jelly produced by the yellow tionant. This animal jelly is used as food or in cooking.</p>
