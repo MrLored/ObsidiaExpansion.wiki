@@ -14,7 +14,7 @@
 	  - [Obsidia Crusaders Corpus](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus)
 	  - [Obsidia Exalted Corpus](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus)
 	- [Obsidia Drifter Clans](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans)
-	- Crimson Arachna Cult
+	- [Crimson Arachna Cult](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult)
 	- Obsidia Mercenary Gangs
 	- Obsidia Empire Sins
   - Melee Weapons
@@ -83,6 +83,8 @@
 	- [Deathrest](https://github.com/MrLored/ObsidiaExpansion/wiki/Deathrest)
   - Anomaly DLC
     - [Containment](https://github.com/MrLored/ObsidiaExpansion/wiki/Containment)
+  - Odyssey DLC
+    - Gravship  
 - **Lifeforms**
   - Flora
     - [Decorative](https://github.com/MrLored/ObsidiaExpansion/wiki/Decorative)
