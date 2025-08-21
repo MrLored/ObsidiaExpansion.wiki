@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/Dse7Rwi.png" />
 	</td>
 	<td colspan="8">
 	  <p>Fabric spun from microfibers extracted from Moonplants. It is tough, light, strong, luxurious and insulates well.</p>
@@ -152,7 +152,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/6001cJS.png" />
 	</td>
 	<td colspan="8">
 	  <p>Tanned, dried, scraped obsidia fauna skin. It is tough, strong, but insulates bad.</p>
@@ -302,7 +302,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/NvmQ0dB.png" />
 	</td>
 	<td colspan="8">
 	  <p>Lightweight, thin obsidia fauna leather. It is very fragile and weak, but at the same time it perfectly protects against temperature and is incredibly beautiful.</p>
@@ -461,7 +461,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/qo3bCpl.png" />
 	</td>
 	<td colspan="8">
 	  <p>A soft furry pelt harvested from obsidia fauna. It is beautiful, very durable and insulates well against cold.</p>
@@ -611,7 +611,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/XpCIU0L.png" />
 	</td>
 	<td colspan="8">
 	  <p>A soft furry pelt harvested from obsidia fauna. It is very beautiful, durable and insulates well against heat.</p>
@@ -882,7 +882,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/J0GR02T.png" />
 	</td>
 	<td colspan="8">
 	  <p>Tanned obsidia fauna leather. Very beautiful, strong and protects well from the heat.</p>
@@ -1032,7 +1032,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/HKu8AJz.png" />
 	</td>
 	<td colspan="8">
 	  <p>Fabric synthesized from Obsidian. Synthweave is similar in properties to the original.</p>
@@ -1237,7 +1237,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/XHTIJrx.png" />
 	</td>
 	<td colspan="8">
 	  <p>Fabric synthesized from Mythril. Synthweave is similar in properties to the original.</p>
@@ -1564,7 +1564,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/EaVZX7i.png" />
 	</td>
 	<td colspan="8">
 	  <p>Fabric synthesized from Platinum. Synthweave is similar in properties to the original.</p>
@@ -1778,7 +1778,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/e74a7cG.png" />
 	</td>
 	<td colspan="8">
 	  <p>Fabric synthesized from Empyrium. Synthweave is similar in properties to the original.</p>
@@ -1992,7 +1992,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/jNNyeCl.png" />
 	</td>
 	<td colspan="8">
 	  <p>Fabric synthesized from Orichalcum. Synthweave is similar in properties to the original.</p>
