@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/a60GUSK.png" />
 	</td>
 	<td colspan="6">
 	  <p>Unique jelly produced by blue tionant. This medicinal jelly is used in medicine or in the synthesis of certain substances.</p>
