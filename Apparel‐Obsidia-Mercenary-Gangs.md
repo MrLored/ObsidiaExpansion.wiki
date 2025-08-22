@@ -307,6 +307,9 @@
 </table>
 
 > [!NOTE]
+> Obtained through standard ways: Trade or Quests
+
+> [!NOTE]
 > - A built-in weather control module grants access to orbital satellites capable of generating a tornado at any targeted tile within line of sight. The device has had its failsafes bypassed, allowing it to trigger massive air current disturbances on command. Use with caution - the resulting tornado is fully destructive and affects all entities within its path, regardless of faction.
 > - Ability can be activated **2 times** before needing to be reloaded for 60x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
@@ -437,6 +440,9 @@
 	</td>
   </tr>
 </table>
+
+> [!NOTE]
+> Obtained through standard ways: Trade or Quests
 
 > [!NOTE]
 > - A built-in orbital bombardment module designates a target and transmits its coordinates to a satellite network, which responds with a devastating strike of kinetic impactors. The bombardment can be called down on any tile within **44.9 tiles** and line of sight, making it one of the most destructive abilities available to the user.
@@ -571,6 +577,9 @@
 </table>
 
 > [!NOTE]
+> Obtained through standard ways: Trade or Quests
+
+> [!NOTE]
 > - A built-in orbital power beam module allows the user to designate a target tile within **44.9 tiles** and line of sight. Once activated, ancient satellites unleash a colossal column of electromagnetic energy, instantly turning the impact zone into a blazing inferno capable of annihilating anything caught inside.
 > - Ability can be activated **2 times** before needing to be reloaded for 60x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
@@ -702,6 +711,9 @@
 </table>
 
 > [!NOTE]
+> Obtained through standard ways: Trade or Quests
+
+> [!NOTE]
 > - A built-in psychic shock lance module can be manually activated by the player to target any pawn within **41.9 tiles** and line of sight, after a **2.5-second** warm-up. When triggered, it overwhelms the target’s mind with chaotic psychic force, dropping them into a state of shock and carrying the risk of permanent brain damage.
 > - Ability can be activated **2 times** before needing to be reloaded for 60x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
@@ -831,6 +843,9 @@
 	</td>
   </tr>
 </table>
+
+> [!NOTE]
+> Obtained through standard ways: Trade or Quests
 
 > [!NOTE]
 > - A built-in psychic insanity lance module can be manually activated by the player to target any pawn within **41.9 tiles** and line of sight, after a **2.5-second** warm-up. When triggered, it overwhelms the target’s mind with terrifying distortions, driving them into a berserk state and carrying the risk of permanent brain damage.
@@ -969,6 +984,9 @@
 </table>
 
 > [!NOTE]
+> Obtained through standard ways: Trade or Quests
+
+> [!NOTE]
 > - A built-in orbital mech cluster targeter can be manually activated by the player to designate a tile within **44.9 tiles** and line of sight, after a **3-second** warm-up. Once activated, it signals an orbital platform to deploy a combat cluster at the chosen location, which may include a mix of mechanoids and defensive structures. These mechs no longer serve their ancient masters and will indiscriminately attack all humans in sight, including the summoner.
 > - Ability can be activated **2 times** before needing to be reloaded for 60x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
@@ -1097,6 +1115,9 @@
 	</td>
   </tr>
 </table>
+
+> [!NOTE]
+> Obtained through standard ways: Trade or Quests
 
 > [!NOTE]
 > - A built-in tox pack can be manually activated by the player, causing it to vent toxic gas that gradually spreads around the wearer in a small radius. The emission continues for **13 seconds**.
@@ -1228,6 +1249,9 @@
 	</td>
   </tr>
 </table>
+
+> [!NOTE]
+> Obtained through standard ways: Trade or Quests
 
 > [!NOTE]
 > - A built-in flare dispenser allows the user to manually launch a flare to any tile within line of sight, with a maximum range of **22.9 tiles**. Upon impact, the flare briefly stuns and weakens all pawns in the area of effect, while also revealing any invisible units caught within its radius..
@@ -1362,6 +1386,9 @@
 </table>
 
 > [!NOTE]
+> Obtained through standard ways: Trade or Quests
+
+> [!NOTE]
 > - A built-in biomutation lance module can be manually activated by the player to target any pawn within **25.9 tiles** and line of sight, after a **1.5-second** warm-up. When triggered, it twists and reshapes the musculature of the target, causing them to transform into a terrifying creature.
 > - Ability can be activated **2 times** before needing to be reloaded for 60x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
@@ -1491,6 +1518,9 @@
 	</td>
   </tr>
 </table>
+
+> [!NOTE]
+> Obtained through standard ways: Trade or Quests
 
 > [!NOTE]
 > - A built-in deadlife pack can be manually activated by the player to target a tile within **25.9 tiles** and line of sight, after a **1.5-second** warm-up. Upon activation, a Deadlife shell is deployed at the selected location, releasing clouds of Deadlife dust. This dust expands outward in a small radius before slowly collapsing inward, animating nearby corpses into hostile shamblers. The dust lingers for about an hour before dissipating completely.
@@ -2128,7 +2158,7 @@
 </table>
 
 > [!NOTE]
-> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus#occ-tactical-turret">OMG tactical turret</a> is launched toward the target tile, where it deploys and begins operating.
+> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Mercenary-Gangs#omg-tactical-turret">OMG tactical turret</a> is launched toward the target tile, where it deploys and begins operating.
 > - Ability can be activated **3 times** before needing to be reloaded for 30x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
 ---
@@ -2315,12 +2345,12 @@
 </table>
 
 > [!NOTE]
-> - A built-in drone pack allows the user to manually deploy a <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cultist-swarmling-drone">Mercenary Swarmling Drone</a> to any tile within line of sight, with a maximum deployment range of **22.9 tiles**. The drone is battery-powered and operates autonomously once deployed.
+> - A built-in drone pack allows the user to manually deploy a <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Mercenary-Gangs#mercenary-swarmling-drone">Mercenary Swarmling Drone</a> to any tile within line of sight, with a maximum deployment range of **22.9 tiles**. The drone is battery-powered and operates autonomously once deployed.
 > - Ability can be activated **4 times** before needing to be reloaded for 40x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
 ---
 
-### <img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" />OMG tactical turret
+#### <img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" />OMG tactical turret
 <table>
   <tr>
     <td colspan="2">
@@ -2499,7 +2529,7 @@
 
 ---
 
-### <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Mercenary Swarmling Drone
+#### <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Mercenary Swarmling Drone
 <table>
   <tr>
     <td colspan="2">
