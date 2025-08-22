@@ -15,7 +15,7 @@
 	  - [Obsidia Exalted Corpus](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus)
 	- [Obsidia Drifter Clans](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans)
 	- [Crimson Arachna Cult](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult)
-	- Obsidia Mercenary Gangs
+	- [Obsidia Mercenary Gangs](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Mercenary-Gangs)
 	- Obsidia Empire Sins
   - Melee Weapons
     - Obsidia Empire
