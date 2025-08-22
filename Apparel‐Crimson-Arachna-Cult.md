@@ -4221,19 +4221,19 @@
 	  <p><b>Mass</b></p>
 	</td>
 	<td>
-	  <p>42 kg</p>
+	  <p>15 kg</p>
 	</td>
 	<td>
 	  <p><b>Pack Capacity</b></p>
 	</td>
 	<td>
-	  <p>24.5 kg</p>
+	  <p>8.75 kg</p>
 	</td>
 	<td>
 	  <p><b>Carrying Capacity</b></p>
 	</td>
 	<td>
-	  <p>52</p>
+	  <p>-</p>
 	</td>
 	<td>
 	  <p><b>Comfortable Temp Range</b></p>
