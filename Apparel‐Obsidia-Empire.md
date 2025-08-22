@@ -2042,7 +2042,7 @@
 	<td colspan="8">
 	  <ul>
 		<li>$\color{Green}{\textsf{Move Speed: +0.10}}$</li>
-		<li>$\color{Green}{\textsf{Pain Shock Threshold: +0.10}}$</li>
+		<li>$\color{Green}{\textsf{Pain Shock Threshold: +10\%}}$</li>
 		<li>$\color{Green}{\textsf{Vacuum Resistance: +10\%}}$</li>
 	  </ul>
 	</td>
@@ -2212,7 +2212,7 @@
 	<td colspan="8">
 	  <ul>
 		<li>$\color{Green}{\textsf{Move Speed: +0.10}}$</li>
-		<li>$\color{Green}{\textsf{Trap Spring Chance: -0.10}}$</li>
+		<li>$\color{Green}{\textsf{Trap Spring Chance: -10\%}}$</li>
 		<li>$\color{Green}{\textsf{Vacuum Resistance: +10\%}}$</li>
 	  </ul>
 	</td>
