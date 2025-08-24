@@ -279,7 +279,7 @@
 	<td colspan="7">
 	  <ul>
 	    <li>50x Meat</li>
-		<li>1x <a href="EGO_Helmet_Mask">EGO Mask</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-mask">EGO Mask</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -462,7 +462,7 @@
 	  <ul>
 	    <li>50x Meat</li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
-		<li>1x <a href="EGO_Helmet_Helm">EGO Helm</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-helm">EGO Helm</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -647,7 +647,7 @@
 	  <ul>
 	    <li>50x Meat</li>
 		<li>20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
-		<li>1x <a href="EGO_Helmet_Helm">EGO Helm</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-helm">EGO Helm</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -833,7 +833,7 @@
 	  <ul>
 	    <li>50x Meat</li>
 		<li>15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
-		<li>1x <a href="EGO_Helmet_Helm">EGO Helm</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-helm">EGO Helm</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -1019,7 +1019,7 @@
 	  <ul>
 	    <li>50x Meat</li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
-		<li>1x <a href="EGO_Helmet_Helm">EGO Helm</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-helm">EGO Helm</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -1205,7 +1205,7 @@
 	  <ul>
 	    <li>50x Meat</li>
 		<li>15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
-		<li>1x <a href="EGO_Helmet_Helm">EGO Helm</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-helm">EGO Helm</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -1580,7 +1580,7 @@
 	<td colspan="7">
 	  <ul>
 	    <li>50x Meat</li>
-		<li>1x <a href="EGO_Armor_Suit">EGO Suit</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-suit">EGO Suit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -1765,7 +1765,7 @@
 	  <ul>
 	    <li>50x Meat</li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
-		<li>1x <a href="EGO_Armor_Carapace">EGO Carapace</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-carapace">EGO Carapace</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -1952,7 +1952,7 @@
 	  <ul>
 	    <li>50x Meat</li>
 		<li>20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
-		<li>1x <a href="EGO_Armor_Carapace">EGO Carapace</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-carapace">EGO Carapace</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -2144,7 +2144,7 @@
 	  <ul>
 	    <li>50x Meat</li>
 		<li>15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
-		<li>1x <a href="EGO_Armor_Carapace">EGO Carapace</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-carapace">EGO Carapace</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -2408,7 +2408,7 @@
 	  <ul>
 	    <li>50x Meat</li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
-		<li>1x <a href="EGO_Armor_Carapace">EGO Carapace</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-carapace">EGO Carapace</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -2600,7 +2600,7 @@
 	  <ul>
 	    <li>50x Meat</li>
 		<li>15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
-		<li>1x <a href="EGO_Armor_Carapace">EGO Carapace</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-carapace">EGO Carapace</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -2693,7 +2693,7 @@
 </table>
 
 > [!NOTE]
-> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="EGO_Turret_TacticalTurret">EGO automancer turret</a> is launched toward the target tile, where it deploys and begins operating.
+> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-automancer-turret">EGO automancer turret</a> is launched toward the target tile, where it deploys and begins operating.
 > - Ability can be activated **5 times** before needing to be reloaded for 5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#ego-seed">EGO seed</a>.
 
 ### <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />EGO automancer turret
