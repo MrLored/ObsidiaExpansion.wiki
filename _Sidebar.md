@@ -17,6 +17,7 @@
 	- [Crimson Arachna Cult](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult)
 	- [Obsidia Mercenary Gangs](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Mercenary-Gangs)
 	- [Obsidia Empire Sins](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Empire-Sins)
+	- [Engineered Growth Organism](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism)
   - Melee Weapons
     - Obsidia Empire
 	  - Obsidia Military Corpus
@@ -26,7 +27,8 @@
 	- Obsidia Drifter Clans
 	- Crimson Arachna Cult
 	- Obsidia Mercenary Gangs
-	- Obsidia Empire Sins  
+	- Obsidia Empire Sins
+	- Engineered Growth Organism
   - Ranged Weapons
     - Obsidia Empire
 	  - Obsidia Military Corpus
@@ -37,7 +39,18 @@
 	- Crimson Arachna Cult
 	- Obsidia Mercenary Gangs
 	- Obsidia Empire Sins
+	- Engineered Growth Organism
   - Utility
+    - Obsidia Empire
+	  - Obsidia Military Corpus
+	  - Obsidia Tech Corpus
+	  - Obsidia Crusaders Corpus
+	  - Obsidia Exalted Corpus
+	- Obsidia Drifter Clans
+	- Crimson Arachna Cult
+	- Obsidia Mercenary Gangs
+	- Obsidia Empire Sins
+	- Engineered Growth Organism  
 - **Artificial body parts**
   - [Prosthetics](https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics)
   - [Implants](https://github.com/MrLored/ObsidiaExpansion/wiki/Implants)
