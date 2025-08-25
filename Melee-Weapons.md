@@ -2,8 +2,8 @@
 
 ---
 
-- Obsidia Empire
-  - Obsidia Military Corpus
+- [Obsidia Empire](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Empire)
+  - [Obsidia Military Corpus](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus)
   - Obsidia Tech Corpus
   - Obsidia Crusaders Corpus
   - Obsidia Exalted Corpus
