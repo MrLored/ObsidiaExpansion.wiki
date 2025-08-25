@@ -402,7 +402,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-weapon-workbench">Obsidia weapon workbench</a></p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armament-table">Obsidia armament table</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -889,7 +889,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-weapon-workbench">Obsidia weapon workbench</a></p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armament-table">Obsidia armament table</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -1464,7 +1464,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-weapon-workbench">Obsidia weapon workbench</a></p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armament-table">Obsidia armament table</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -2093,7 +2093,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-weapon-workbench">Obsidia weapon workbench</a></p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armament-table">Obsidia armament table</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -2722,7 +2722,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-weapon-workbench">Obsidia weapon workbench</a></p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armament-table">Obsidia armament table</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -3351,7 +3351,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-weapon-workbench">Obsidia weapon workbench</a></p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armament-table">Obsidia armament table</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -3983,7 +3983,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-weapon-workbench">Obsidia weapon workbench</a></p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armament-table">Obsidia armament table</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
