@@ -268,7 +268,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OMC_Sword">Delimiter</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus#delimiter">Delimiter</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -439,7 +439,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OMC_Sword_M">Delimiter MK-II</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus#delimiter-mk-ii">Delimiter MK-II</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -769,7 +769,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OMC_Axe">Furious</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus#furious">Furious</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -926,7 +926,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OMC_Axe_M">Furious MK-II</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus#furious-mk-ii">Furious MK-II</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1293,7 +1293,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OMC_Whip">Bloodspiller</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus#bloodspiller">Bloodspiller</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1501,7 +1501,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OMC_Whip_M">Bloodspiller MK-II</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus#bloodspiller-mk-ii">Bloodspiller MK-II</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1921,7 +1921,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OMC_Whip_Acid">Bloodspiller(Acid)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus#bloodspilleracid">Bloodspiller(Acid)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -2130,7 +2130,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OMC_Whip_M_Acid">Bloodspiller MK-II(Acid)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus#bloodspiller-mk-iiacid">Bloodspiller MK-II(Acid)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -2550,7 +2550,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OMC_Whip_Cryo">Bloodspiller(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus#bloodspillercryo">Bloodspiller(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -2759,7 +2759,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OMC_Whip_M_Cryo">Bloodspiller MK-II(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus#bloodspiller-mk-iicryo">Bloodspiller MK-II(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -3179,7 +3179,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OMC_Whip_Fire">Bloodspiller(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus#bloodspillerfire">Bloodspiller(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -3388,7 +3388,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OMC_Whip_M_Fire">Bloodspiller MK-II(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus#bloodspiller-mk-iifire">Bloodspiller MK-II(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -3810,7 +3810,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OMC_Whip_EMP">Bloodspiller(EMP)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus#bloodspilleremp">Bloodspiller(EMP)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -4020,7 +4020,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OMC_Whip_EMP">Bloodspiller MK-II(EMP)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus#bloodspiller-mk-iiemp">Bloodspiller MK-II(EMP)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
