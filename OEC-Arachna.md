@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/H2Mk54L.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium-sized armored combat mechanoid. The creatures of the same name are taken as the basis for the design.</p>
@@ -265,7 +265,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/VL0M0NT.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed OEC Sniper Rifle for use by mechanoids. Extremely armor-piercing and equipped with a melee blade.</p>
