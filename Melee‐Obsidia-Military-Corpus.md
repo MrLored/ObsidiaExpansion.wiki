@@ -1,4 +1,5 @@
-# Delimiter
+# Regular weapons
+## Delimiter
 <table>
   <tr>
     <td colspan="2">
@@ -46,7 +47,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -171,7 +178,7 @@
 
 ---
 
-# Delimiter MK-II
+## Delimiter MK-II
 <table>
   <tr>
     <td colspan="2">
@@ -219,7 +226,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -342,7 +355,7 @@
 
 ---
 
-# <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Persona Delimiter MK-II
+## <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Persona Delimiter MK-II
 <table>
   <tr>
     <td colspan="2">
@@ -390,7 +403,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -513,7 +532,7 @@
 
 ---
 
-# Furious
+## Furious
 <table>
   <tr>
     <td colspan="2">
@@ -561,7 +580,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -672,7 +697,7 @@
 
 ---
 
-# Furious MK-II
+## Furious MK-II
 <table>
   <tr>
     <td colspan="2">
@@ -720,7 +745,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -829,7 +860,7 @@
 
 ---
 
-# <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Persona Furious MK-II
+## <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Persona Furious MK-II
 <table>
   <tr>
     <td colspan="2">
@@ -877,7 +908,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -986,7 +1023,7 @@
 
 ---
 
-# Bloodspiller
+## Bloodspiller
 <table>
   <tr>
     <td colspan="2">
@@ -1034,7 +1071,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -1196,7 +1239,7 @@
 
 ---
 
-# Bloodspiller MK-II
+## Bloodspiller MK-II
 <table>
   <tr>
     <td colspan="2">
@@ -1244,7 +1287,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -1404,7 +1453,7 @@
 
 ---
 
-# <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Persona Bloodspiller MK-II
+## <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Persona Bloodspiller MK-II
 <table>
   <tr>
     <td colspan="2">
@@ -1452,7 +1501,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -1612,7 +1667,7 @@
 
 ---
 
-# Bloodspiller(Acid)
+## Bloodspiller(Acid)
 <table>
   <tr>
     <td colspan="2">
@@ -1661,7 +1716,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -1823,7 +1884,7 @@
 
 ---
 
-# Bloodspiller MK-II(Acid)
+## Bloodspiller MK-II(Acid)
 <table>
   <tr>
     <td colspan="2">
@@ -1872,7 +1933,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -2032,7 +2099,7 @@
 
 ---
 
-# <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Persona Bloodspiller MK-II(Acid)
+## <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Persona Bloodspiller MK-II(Acid)
 <table>
   <tr>
     <td colspan="2">
@@ -2081,7 +2148,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -2241,7 +2314,7 @@
 
 ---
 
-# Bloodspiller(Cryo)
+## Bloodspiller(Cryo)
 <table>
   <tr>
     <td colspan="2">
@@ -2290,7 +2363,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -2452,7 +2531,7 @@
 
 ---
 
-# Bloodspiller MK-II(Cryo)
+## Bloodspiller MK-II(Cryo)
 <table>
   <tr>
     <td colspan="2">
@@ -2501,7 +2580,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -2661,7 +2746,7 @@
 
 ---
 
-# <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Persona Bloodspiller MK-II(Cryo)
+## <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Persona Bloodspiller MK-II(Cryo)
 <table>
   <tr>
     <td colspan="2">
@@ -2710,7 +2795,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -2870,7 +2961,7 @@
 
 ---
 
-# Bloodspiller(Fire)
+## Bloodspiller(Fire)
 <table>
   <tr>
     <td colspan="2">
@@ -2919,7 +3010,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -3081,7 +3178,7 @@
 
 ---
 
-# Bloodspiller MK-II(Fire)
+## Bloodspiller MK-II(Fire)
 <table>
   <tr>
     <td colspan="2">
@@ -3130,7 +3227,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -3290,7 +3393,7 @@
 
 ---
 
-# <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Persona Bloodspiller MK-II(Fire)
+## <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Persona Bloodspiller MK-II(Fire)
 <table>
   <tr>
     <td colspan="2">
@@ -3339,7 +3442,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -3499,7 +3608,7 @@
 
 ---
 
-# Bloodspiller(EMP)
+## Bloodspiller(EMP)
 <table>
   <tr>
     <td colspan="2">
@@ -3549,7 +3658,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -3711,7 +3826,7 @@
 
 ---
 
-# Bloodspiller MK-II(EMP)
+## Bloodspiller MK-II(EMP)
 <table>
   <tr>
     <td colspan="2">
@@ -3761,7 +3876,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -3921,7 +4042,7 @@
 
 ---
 
-# <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Persona Bloodspiller MK-II(EMP)
+## <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Persona Bloodspiller MK-II(EMP)
 <table>
   <tr>
     <td colspan="2">
@@ -3971,7 +4092,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -4128,3 +4255,7 @@
 	<td colspan="4" />
   </tr>
 </table>
+
+---
+
+# Trophy weapons
