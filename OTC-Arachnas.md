@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/H2Mk54L.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium-sized armored combat mechanoid. The creatures of the same name are taken as the basis for the design.</p>
@@ -266,7 +266,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/mnJ9l1r.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed OTC Shotgun for use by mechanoids. Balanced weapon with Acid charges.</p>
@@ -412,7 +412,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/H2Mk54L.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium-sized armored combat mechanoid. The creatures of the same name are taken as the basis for the design.</p>
@@ -675,7 +675,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/qslpUIL.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed OTC Shotgun for use by mechanoids. Balanced weapon with Cryo charges.</p>
@@ -821,7 +821,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/H2Mk54L.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium-sized armored combat mechanoid. The creatures of the same name are taken as the basis for the design.</p>
@@ -1084,7 +1084,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/Qo4RegQ.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed OTC Shotgun for use by mechanoids. Balanced weapon with Fire charges.</p>
@@ -1230,7 +1230,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/H2Mk54L.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium-sized armored combat mechanoid. The creatures of the same name are taken as the basis for the design.</p>
@@ -1493,7 +1493,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/1YmHrpM.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed OTC Shotgun for use by mechanoids. Balanced weapon with EMP charges.</p>
