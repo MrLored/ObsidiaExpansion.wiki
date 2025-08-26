@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/e77xGt1.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium-sized armored combat mechanoid. The creatures of the same name are taken as the basis for the design.</p>
@@ -266,7 +266,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/jtAtxb6.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed CAC Minigun for use by mechanoids. Specially modified weapon with increased power but difficult to handle.</p>
