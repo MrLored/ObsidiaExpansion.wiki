@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/H2Mk54L.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium-sized armored combat mechanoid. The creatures of the same name are taken as the basis for the design.</p>
@@ -265,7 +265,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/w9GDCK0.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed OMC Assault Rifle for use by mechanoids. Rapid-fire and multiple-charge weapons with reduced damage.</p>
