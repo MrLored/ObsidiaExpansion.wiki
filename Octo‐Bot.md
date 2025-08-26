@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/oDfNpTs.png" />
 	</td>
 	<td colspan="6">
 	  <p>A mechanoid designed as worker. Lacking a ranged weapon, it can make only weak melee attacks. Octo-Bot is designed to perform a large number of tasks such as construction, crafting, hauling, mining, smithing, and tailoring.</p>
