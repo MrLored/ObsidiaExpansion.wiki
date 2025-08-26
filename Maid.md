@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/p1mpgSi.png" />
 	</td>
 	<td colspan="6">
 	  <p>A mechanoid designed as homemaker. Lacking a ranged weapon, it can make only weak melee attacks. Maid can cleaning, cooking, hauling also rescue the wounded, fight fires, treat the sick, and even perform surgery when a more-qualified human is not available.</p>
