@@ -1,4 +1,5 @@
-# Proto Delimiter
+# Regular weapons
+## Proto Delimiter
 <table>
   <tr>
     <td colspan="2">
@@ -46,7 +47,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -171,7 +178,7 @@
 
 ---
 
-# Proto Nemesis
+## Proto Nemesis
 <table>
   <tr>
     <td colspan="2">
@@ -219,7 +226,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -329,7 +342,7 @@
 
 ---
 
-# Proto Elitra
+## Proto Elitra
 <table>
   <tr>
     <td colspan="2">
@@ -377,7 +390,13 @@
 	<td>
 	  <p>Melee</p>
 	</td>
-	<td colspan="6" />
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
   </tr>
   <tr>
 	<td colspan="8">
@@ -496,3 +515,7 @@
 	<td colspan="4" />
   </tr>
 </table>
+
+---
+
+# Trophy weapons
