@@ -263,7 +263,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Military-Corpus/_edit#omc-soldier-helmet">OMC Soldier Helmet</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Military-Corpus#omc-soldier-helmet">OMC Soldier Helmet</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -436,7 +436,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Military-Corpus/_edit#omc-officer-helmet">OMC Officer Helmet</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Military-Corpus#omc-officer-helmet">OMC Officer Helmet</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -610,7 +610,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Military-Corpus/_edit#omc-officer-helmet">OMC Officer Helmet</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Military-Corpus#omc-officer-helmet">OMC Officer Helmet</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -784,7 +784,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Military-Corpus/_edit#omc-officer-helmet">OMC Officer Helmet</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Military-Corpus#omc-officer-helmet">OMC Officer Helmet</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -958,7 +958,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Military-Corpus/_edit#omc-officer-helmet">OMC Officer Helmet</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Military-Corpus#omc-officer-helmet">OMC Officer Helmet</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
