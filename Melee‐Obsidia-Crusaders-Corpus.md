@@ -292,7 +292,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Shikigami</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Crusaders-Corpus#shikigami">Shikigami</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -481,7 +481,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Reforged Shikigami</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Crusaders-Corpus#reforged-shikigami">Reforged Shikigami</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -847,7 +847,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Oni</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Crusaders-Corpus#oni">Oni</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1022,7 +1022,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Reforged Oni</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Crusaders-Corpus#reforged-oni">Reforged Oni</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1346,7 +1346,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Typhon</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Crusaders-Corpus#typhon">Typhon</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1493,7 +1493,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Reforged Typhon</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Crusaders-Corpus#reforged-typhon">Reforged Typhon</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1792,7 +1792,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Typhon(Acid)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Crusaders-Corpus#typhonacid">Typhon(Acid)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1941,7 +1941,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Reforged Typhon(Acid)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Crusaders-Corpus#reforged-typhonacid">Reforged Typhon(Acid)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -2241,7 +2241,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Cryo">Typhon(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Crusaders-Corpus#typhoncryo">Typhon(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -2390,7 +2390,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Cryo">Reforged Typhon(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Crusaders-Corpus#reforged-typhoncryo">Reforged Typhon(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -2690,7 +2690,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Fire">Typhon(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Crusaders-Corpus#typhonfire">Typhon(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -2839,7 +2839,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Fire">Reforged Typhon(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Crusaders-Corpus#reforged-typhonfire">Reforged Typhon(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -3141,7 +3141,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_EMP">Typhon(EMP)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Crusaders-Corpus#typhonemp">Typhon(EMP)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -3291,7 +3291,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_EMP">Reforged Typhon(EMP)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Crusaders-Corpus#reforged-typhonemp">Reforged Typhon(EMP)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
