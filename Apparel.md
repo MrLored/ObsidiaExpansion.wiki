@@ -3,13 +3,13 @@
 ---
 
 # List of categories
-- [Obsidia Empire](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Empire)
-  - [Obsidia Military Corpus](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Military-Corpus)
-  - [Obsidia Tech Corpus](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Tech-Corpus)
-  - [Obsidia Crusaders Corpus](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Crusaders-Corpus)
-  - [Obsidia Exalted Corpus](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Exalted-Corpus)
-- [Obsidia Drifter Clans](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans)
-- [Crimson Arachna Cult](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult)
-- [Obsidia Mercenary Gangs](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Mercenary-Gangs)
-- [Obsidia Empire Sins](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Empire-Sins)
-- [Engineered Growth Organism](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism)
+- **Obsidia Empire** ([Apparel](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Empire) • [Helmet](https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Empire#obsidia-kid-helmet) • [Armor](https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Empire))
+  - **Obsidia Military Corpus** ([Helmet](https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Military-Corpus) • [Armor](https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Military-Corpus) • Shield)
+  - **Obsidia Tech Corpus** ([Helmet](https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Tech-Corpus) • [Armor](https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Tech-Corpus) • Shield)
+  - **Obsidia Crusaders Corpus** ([Helmet](https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Crusaders-Corpus) • [Armor](https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Crusaders-Corpus) • Shield)
+  - **Obsidia Exalted Corpus** ([Helmet](https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Exalted-Corpus) • [Armor](https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Exalted-Corpus) • Shield)
+- **Obsidia Drifter Clans** ([Helmet](https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Drifter-Clans) • [Armor](https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans) • Shield)
+- **Crimson Arachna Cult** ([Helmet](https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Crimson-Arachna-Cult) • [Armor](https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult) • Shield)
+- **Obsidia Mercenary Gangs** ([Helmet](https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Mercenary-Gangs) • [Trophy Helmet](https://github.com/MrLored/ObsidiaExpansion/wiki/Trophy-Helmet%E2%80%90Obsidia-Mercenary-Gangs) • [Armor](https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Mercenary-Gangs) • Shield)
+- **Obsidia Empire Sins** ([Helmet](https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Empire-Sins) • [Armor](https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Empire-Sins) • Shield)
+- **Engineered Growth Organism** ([Helmet](https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Engineered-Growth-Organism) • [Armor](https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Engineered-Growth-Organism) • Shield)
