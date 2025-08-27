@@ -1,5 +1,4 @@
-# Regular weapons
-## Proto Delimiter
+# Proto Delimiter
 <table>
   <tr>
     <td colspan="2">
@@ -178,7 +177,7 @@
 
 ---
 
-## Proto Nemesis
+# Proto Nemesis
 <table>
   <tr>
     <td colspan="2">
@@ -342,7 +341,7 @@
 
 ---
 
-## Proto Elitra
+# Proto Elitra
 <table>
   <tr>
     <td colspan="2">
@@ -515,7 +514,3 @@
 	<td colspan="4" />
   </tr>
 </table>
-
----
-
-# Trophy weapons
