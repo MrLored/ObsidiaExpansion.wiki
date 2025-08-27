@@ -266,7 +266,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Fire">Nemesis(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#nemesisfire">Nemesis(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -429,7 +429,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Fire">Nemesis Prototype(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#nemesis-prototypefire">Nemesis Prototype(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -770,7 +770,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Fire">Genesis(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#genesisfire">Genesis(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -946,7 +946,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Fire">Genesis Prototype(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#genesis-prototypefire">Genesis Prototype(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1287,7 +1287,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Fire">Netherbane(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#netherbanefire">Netherbane(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1445,7 +1445,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Fire">Netherbane Prototype(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#netherbane-prototypefire">Netherbane Prototype(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
