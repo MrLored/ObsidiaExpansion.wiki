@@ -266,7 +266,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Nemesis(Acid)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Acid%E2%80%90Obsidia-Tech-Corpus#nemesisacid">Nemesis(Acid)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -429,7 +429,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Nemesis Prototype(Acid)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Acid%E2%80%90Obsidia-Tech-Corpus#nemesis-prototypeacid">Nemesis Prototype(Acid)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -770,7 +770,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Genesis(Acid)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Acid%E2%80%90Obsidia-Tech-Corpus#genesisacid">Genesis(Acid)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -946,7 +946,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Genesis Prototype(Acid)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Acid%E2%80%90Obsidia-Tech-Corpus#genesis-prototypeacid">Genesis Prototype(Acid)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1287,7 +1287,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Netherbane(Acid)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Acid%E2%80%90Obsidia-Tech-Corpus#netherbaneacid">Netherbane(Acid)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1445,7 +1445,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Netherbane Prototype(Acid)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Acid%E2%80%90Obsidia-Tech-Corpus#netherbane-prototypeacid">Netherbane Prototype(Acid)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
