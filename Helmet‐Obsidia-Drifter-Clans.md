@@ -262,7 +262,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
 		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Mooncloth</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
@@ -436,7 +436,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
 		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#luxurious-obsidia-fur">Luxurious obsidia fur</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
@@ -612,7 +612,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
 		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#insulated-obsidia-fur">Insulated obsidia fur</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
@@ -788,7 +788,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
 		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
@@ -964,7 +964,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
 		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
@@ -1140,7 +1140,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
 		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
@@ -1316,7 +1316,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
 		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
@@ -1492,7 +1492,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
 		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
@@ -1668,7 +1668,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
 		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
@@ -1844,7 +1844,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Drifter-Clans#odc-nomad-mask">ODC Nomad Mask</a></li>
 		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#platinum">Platinum</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
