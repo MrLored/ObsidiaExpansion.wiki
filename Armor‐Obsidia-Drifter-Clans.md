@@ -264,7 +264,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-nomad-armor">ODC Nomad Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-nomad-armor">ODC Nomad Armor</a></li>
 		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#luxurious-obsidia-fur">Luxurious obsidia fur</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
@@ -443,7 +443,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-recon-armor">ODC Recon Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-recon-armor">ODC Recon Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -622,7 +622,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-recon-armor">ODC Recon Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-recon-armor">ODC Recon Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -804,7 +804,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-recon-armor">ODC Recon Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-recon-armor">ODC Recon Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -986,7 +986,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-recon-armor">ODC Recon Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-recon-armor">ODC Recon Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -1168,7 +1168,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-recon-armor">ODC Recon Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-recon-armor">ODC Recon Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -1350,7 +1350,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-recon-armor">ODC Recon Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-recon-armor">ODC Recon Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -1530,7 +1530,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-recon-armor">ODC Recon Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-recon-armor">ODC Recon Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -1712,7 +1712,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-recon-armor">ODC Recon Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-recon-armor">ODC Recon Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -1796,7 +1796,8 @@
   </tr>
 </table>
 
-> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-tactical-turret">ODC tactical turret</a> is launched toward the target tile, where it deploys and begins operating.
+> [!NOTE]
+> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-tactical-turret">ODC tactical turret</a> is launched toward the target tile, where it deploys and begins operating.
 > - Ability can be activated 3 time before needing to be reloaded for 30x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
 ---
@@ -1893,7 +1894,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-nomad-armor">ODC Nomad Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-nomad-armor">ODC Nomad Armor</a></li>
 		<li>5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#rough-obsidia-skin">Rough obsidia skin</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
@@ -2072,7 +2073,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-duelist-armor">ODC Duelist Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-duelist-armor">ODC Duelist Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -2251,7 +2252,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-duelist-armor">ODC Duelist Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-duelist-armor">ODC Duelist Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -2433,7 +2434,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-duelist-armor">ODC Duelist Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-duelist-armor">ODC Duelist Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -2615,7 +2616,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-duelist-armor">ODC Duelist Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-duelist-armor">ODC Duelist Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -2797,7 +2798,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-duelist-armor">ODC Duelist Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-duelist-armor">ODC Duelist Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -2979,7 +2980,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-duelist-armor">ODC Duelist Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-duelist-armor">ODC Duelist Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -3159,7 +3160,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-duelist-armor">ODC Duelist Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-duelist-armor">ODC Duelist Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -3341,7 +3342,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-duelist-armor">ODC Duelist Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-duelist-armor">ODC Duelist Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -3426,7 +3427,7 @@
 </table>
 
 > [!NOTE]
-> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-tactical-turret">ODC tactical turret</a> is launched toward the target tile, where it deploys and begins operating.
+> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-tactical-turret">ODC tactical turret</a> is launched toward the target tile, where it deploys and begins operating.
 > - Ability can be activated 3 time before needing to be reloaded for 30x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
 ---
@@ -3524,7 +3525,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-nomad-armor">ODC Nomad Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-nomad-armor">ODC Nomad Armor</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#insulated-obsidia-fur">Insulated obsidia fur</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#mutated-ego-seed--elder-direwolf">Mutated EGO seed – Elder Direwolf</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
@@ -3703,7 +3704,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-nomad-armor">ODC Nomad Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-nomad-armor">ODC Nomad Armor</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#thermal-obsidia-scale">Thermal obsidia scale</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#mutated-ego-seed--elder-raptor">Mutated EGO seed – Elder Raptor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
@@ -3882,7 +3883,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-nomad-armor">ODC Nomad Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-nomad-armor">ODC Nomad Armor</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#rough-obsidia-skin">Rough obsidia skin</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#mutated-ego-seed--elder-ogren">Mutated EGO seed – Elder Ogren</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
@@ -4061,7 +4062,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Drifter-Clans#odc-nomad-armor">ODC Nomad Armor</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Drifter-Clans#odc-nomad-armor">ODC Nomad Armor</a></li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#mutated-ego-seed--elder-ogren">Mutated EGO seed – Elder Ogren</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
