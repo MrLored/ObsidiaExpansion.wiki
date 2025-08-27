@@ -268,7 +268,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cac-cultist-light-armor">CAC Cultist Light Armor</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult#cac-cultist-light-armor">CAC Cultist Light Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 	  </ul>
 	</td>
@@ -449,7 +449,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cac-cultist-light-armor">CAC Cultist Light Armor</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult#cac-cultist-light-armor">CAC Cultist Light Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 	  </ul>
 	</td>
@@ -630,7 +630,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cac-cultist-light-armor">CAC Cultist Light Armor</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult#cac-cultist-light-armor">CAC Cultist Light Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 	  </ul>
 	</td>
@@ -809,7 +809,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cac-cultist-light-armor">CAC Cultist Light Armor</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult#cac-cultist-light-armor">CAC Cultist Light Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 	  </ul>
 	</td>
@@ -990,7 +990,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cac-cultist-light-armor">CAC Cultist Light Armor</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult#cac-cultist-light-armor">CAC Cultist Light Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 	  </ul>
 	</td>
@@ -1075,7 +1075,7 @@
 </table>
 
 > [!NOTE]
-> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cac-tactical-turret">CAC tactical turret</a> is launched toward the target tile, where it deploys and begins operating.
+> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult#cac-tactical-turret">CAC tactical turret</a> is launched toward the target tile, where it deploys and begins operating.
 > - Ability can be activated 3 time before needing to be reloaded for 30x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
 ---
@@ -1171,7 +1171,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cac-cultist-light-armor">CAC Cultist Light Armor</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult#cac-cultist-light-armor">CAC Cultist Light Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 	  </ul>
 	</td>
@@ -1256,7 +1256,7 @@
 </table>
 
 > [!NOTE]
-> - A built-in drone pack allows the user to manually deploy a <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cultist-swarmling-drone">Cultist Swarmling Drone</a> to any tile within line of sight, with a maximum deployment range of **22.9 tiles**. The drone is battery-powered and operates autonomously once deployed.
+> - A built-in drone pack allows the user to manually deploy a <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult#cultist-swarmling-drone">Cultist Swarmling Drone</a> to any tile within line of sight, with a maximum deployment range of **22.9 tiles**. The drone is battery-powered and operates autonomously once deployed.
 > - Ability can be activated **3 times** before needing to be reloaded for 30x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
 ---
@@ -1531,7 +1531,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cac-cultist-heavy-armor">CAC Cultist Heavy Armor</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult#cac-cultist-heavy-armor">CAC Cultist Heavy Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 	  </ul>
 	</td>
@@ -1712,7 +1712,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cac-cultist-heavy-armor">CAC Cultist Heavy Armor</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult#cac-cultist-heavy-armor">CAC Cultist Heavy Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 	  </ul>
 	</td>
@@ -1893,7 +1893,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cac-cultist-heavy-armor">CAC Cultist Heavy Armor</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult#cac-cultist-heavy-armor">CAC Cultist Heavy Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 	  </ul>
 	</td>
@@ -2072,7 +2072,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cac-cultist-heavy-armor">CAC Cultist Heavy Armor</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult#cac-cultist-heavy-armor">CAC Cultist Heavy Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 	  </ul>
 	</td>
@@ -2253,7 +2253,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cac-cultist-heavy-armor">CAC Cultist Heavy Armor</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult#cac-cultist-heavy-armor">CAC Cultist Heavy Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 	  </ul>
 	</td>
@@ -2338,7 +2338,7 @@
 </table>
 
 > [!NOTE]
-> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cac-tactical-turret">CAC tactical turret</a> is launched toward the target tile, where it deploys and begins operating.
+> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult#cac-tactical-turret">CAC tactical turret</a> is launched toward the target tile, where it deploys and begins operating.
 > - Ability can be activated 3 time before needing to be reloaded for 30x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
 ---
@@ -2434,7 +2434,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cac-cultist-heavy-armor">CAC Cultist Heavy Armor</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult#cac-cultist-heavy-armor">CAC Cultist Heavy Armor</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#cultist-kit">Cultist kit</a></li>
 	  </ul>
 	</td>
@@ -2519,7 +2519,7 @@
 </table>
 
 > [!NOTE]
-> - A built-in drone pack allows the user to manually deploy a <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Crimson-Arachna-Cult#cultist-swarmling-drone">Cultist Swarmling Drone</a> to any tile within line of sight, with a maximum deployment range of **22.9 tiles**. The drone is battery-powered and operates autonomously once deployed.
+> - A built-in drone pack allows the user to manually deploy a <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Crimson-Arachna-Cult#cultist-swarmling-drone">Cultist Swarmling Drone</a> to any tile within line of sight, with a maximum deployment range of **22.9 tiles**. The drone is battery-powered and operates autonomously once deployed.
 > - Ability can be activated **3 times** before needing to be reloaded for 30x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
 ---
