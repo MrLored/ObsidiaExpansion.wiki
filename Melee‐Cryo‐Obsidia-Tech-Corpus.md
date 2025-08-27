@@ -266,7 +266,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Cryo">Nemesis(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#nemesiscryo">Nemesis(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -429,7 +429,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Cryo">Nemesis Prototype(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#nemesis-prototypecryo">Nemesis Prototype(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -770,7 +770,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Cryo">Genesis(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#genesiscryo">Genesis(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -946,7 +946,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Cryo">Genesis Prototype(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#genesis-prototypecryo">Genesis Prototype(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1287,7 +1287,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Cryo">Netherbane(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#netherbanecryo">Netherbane(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1445,7 +1445,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Cryo">Netherbane Prototype(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#netherbane-prototypecryo">Netherbane Prototype(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
