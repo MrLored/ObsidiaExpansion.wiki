@@ -435,7 +435,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Empire#obsidia-kid-helmet">Obsidia kid helmet</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Obsidia-Empire#obsidia-kid-helmet">Obsidia kid helmet</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
