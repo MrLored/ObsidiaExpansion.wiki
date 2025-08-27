@@ -627,7 +627,7 @@
 </table>
 
 > [!NOTE]
-> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Mercenary-Gangs#omg-tactical-turret">OMG tactical turret</a> is launched toward the target tile, where it deploys and begins operating.
+> - A built-in tactical turret pack can be manually activated by the player to target an empty space within **22.9 tiles** and line of sight. After a brief **1 second** warm-up, a battery-powered <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Mercenary-Gangs#omg-tactical-turret">OMG tactical turret</a> is launched toward the target tile, where it deploys and begins operating.
 > - Ability can be activated **3 times** before needing to be reloaded for 30x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
 ---
@@ -814,7 +814,7 @@
 </table>
 
 > [!NOTE]
-> - A built-in drone pack allows the user to manually deploy a <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Obsidia-Mercenary-Gangs#mercenary-swarmling-drone">Mercenary Swarmling Drone</a> to any tile within line of sight, with a maximum deployment range of **22.9 tiles**. The drone is battery-powered and operates autonomously once deployed.
+> - A built-in drone pack allows the user to manually deploy a <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Armor%E2%80%90Obsidia-Mercenary-Gangs#mercenary-swarmling-drone">Mercenary Swarmling Drone</a> to any tile within line of sight, with a maximum deployment range of **22.9 tiles**. The drone is battery-powered and operates autonomously once deployed.
 > - Ability can be activated **4 times** before needing to be reloaded for 40x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>.
 
 ---
