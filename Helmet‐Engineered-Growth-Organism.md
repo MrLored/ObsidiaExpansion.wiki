@@ -278,7 +278,7 @@
 	<td colspan="7">
 	  <ul>
 	    <li>50x Meat</li>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-mask">EGO Mask</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Engineered-Growth-Organism#ego-mask">EGO Mask</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -461,7 +461,7 @@
 	  <ul>
 	    <li>50x Meat</li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-helm">EGO Helm</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Engineered-Growth-Organism#ego-helm">EGO Helm</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -646,7 +646,7 @@
 	  <ul>
 	    <li>50x Meat</li>
 		<li>20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-helm">EGO Helm</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Engineered-Growth-Organism#ego-helm">EGO Helm</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -832,7 +832,7 @@
 	  <ul>
 	    <li>50x Meat</li>
 		<li>15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-helm">EGO Helm</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Engineered-Growth-Organism#ego-helm">EGO Helm</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -1018,7 +1018,7 @@
 	  <ul>
 	    <li>50x Meat</li>
 		<li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-helm">EGO Helm</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Engineered-Growth-Organism#ego-helm">EGO Helm</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
@@ -1204,7 +1204,7 @@
 	  <ul>
 	    <li>50x Meat</li>
 		<li>15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
-		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel%E2%80%90Engineered-Growth-Organism#ego-helm">EGO Helm</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Helmet%E2%80%90Engineered-Growth-Organism#ego-helm">EGO Helm</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#ego-amalgamation-core">EGO amalgamation core</a></li>
 	  </ul>
 	</td>
