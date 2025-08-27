@@ -2,13 +2,14 @@
 
 ---
 
-- [Obsidia Empire](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Empire)
-  - [Obsidia Military Corpus](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus)
-  - Obsidia Tech Corpus
-  - Obsidia Crusaders Corpus
-  - Obsidia Exalted Corpus
-- Obsidia Drifter Clans
-- Crimson Arachna Cult
-- Obsidia Mercenary Gangs
-- Obsidia Empire Sins
-- Engineered Growth Organism
+# List of categories
+- **Obsidia Empire** ([Regular](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Empire) • Trophy)
+  - **Obsidia Military Corpus** ([Regular](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Military-Corpus) • Trophy)
+  - **Obsidia Tech Corpus** ([Acid](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Acid%E2%80%90Obsidia-Tech-Corpus) • [Cryo](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus) • [Fire](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus) • [EMP](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90EMP%E2%80%90Obsidia-Tech-Corpus) • Trophy)
+  - **Obsidia Crusaders Corpus** (Regular • Trophy)
+  - **Obsidia Exalted Corpus** (Regular • Trophy)
+- **Obsidia Drifter Clans** (Regular • Trophy)
+- **Crimson Arachna Cult** (Regular • Trophy)
+- **Obsidia Mercenary Gangs** (Regular • Trophy)
+- **Obsidia Empire Sins** (Regular • Trophy)
+- **Engineered Growth Organism** (Regular • Trophy)
