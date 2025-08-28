@@ -2,13 +2,14 @@
 
 ---
 
-- [Prosthetics](https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics)
-- [Implants](https://github.com/MrLored/ObsidiaExpansion/wiki/Implants)
-- [Cyberwares](https://github.com/MrLored/ObsidiaExpansion/wiki/Cyberwares)
-- [Cyberwares AI](https://github.com/MrLored/ObsidiaExpansion/wiki/Cyberwares-AI)
-- [Symbiont Mutations](https://github.com/MrLored/ObsidiaExpansion/wiki/Symbiont-Mutations)
-- [Ghoul Augmentations](https://github.com/MrLored/ObsidiaExpansion/wiki/Ghoul-Augmentations)
-- [Surgical Procedures](https://github.com/MrLored/ObsidiaExpansion/wiki/Surgical-Procedures)
+# List of categories
+- [**Prosthetics**](https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics)
+- [**Implants**](https://github.com/MrLored/ObsidiaExpansion/wiki/Implants)
+- [**Cyberwares**](https://github.com/MrLored/ObsidiaExpansion/wiki/Cyberwares)
+- [**Cyberwares AI**](https://github.com/MrLored/ObsidiaExpansion/wiki/Cyberwares-AI)
+- [**Symbiont Mutations**](https://github.com/MrLored/ObsidiaExpansion/wiki/Symbiont-Mutations)
+- [**Ghoul Augmentations**](https://github.com/MrLored/ObsidiaExpansion/wiki/Ghoul-Augmentations)
+- [**Surgical Procedures**](https://github.com/MrLored/ObsidiaExpansion/wiki/Surgical-Procedures)
 
 ---
 
