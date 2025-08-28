@@ -51,7 +51,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armor-station">Obsidia armor station</a></p></li>
+	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-amalgam-vat">Obsidia amalgam vat</a></p></li>
 	  </ul>
 	</td>
 	<td>
@@ -234,7 +234,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armor-station">Obsidia armor station</a></p></li>
+	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-amalgam-vat">Obsidia amalgam vat</a></p></li>
 	  </ul>
 	</td>
 	<td>
@@ -416,7 +416,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armor-station">Obsidia armor station</a></p></li>
+	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-amalgam-vat">Obsidia amalgam vat</a></p></li>
 	  </ul>
 	</td>
 	<td>
@@ -601,7 +601,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armor-station">Obsidia armor station</a></p></li>
+	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-amalgam-vat">Obsidia amalgam vat</a></p></li>
 	  </ul>
 	</td>
 	<td>
@@ -787,7 +787,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armor-station">Obsidia armor station</a></p></li>
+	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-amalgam-vat">Obsidia amalgam vat</a></p></li>
 	  </ul>
 	</td>
 	<td>
@@ -973,7 +973,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armor-station">Obsidia armor station</a></p></li>
+	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-amalgam-vat">Obsidia amalgam vat</a></p></li>
 	  </ul>
 	</td>
 	<td>
@@ -1159,7 +1159,7 @@
 	</td>
 	<td>
 	  <ul>
-	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armor-station">Obsidia armor station</a></p></li>
+	    <li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-amalgam-vat">Obsidia amalgam vat</a></p></li>
 	  </ul>
 	</td>
 	<td>
