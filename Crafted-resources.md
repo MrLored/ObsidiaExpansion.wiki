@@ -597,7 +597,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>Crafting: 8+</li>
+		<li>Intellectual: 8+</li>
 	  </ul>
 	</td>
   </tr>
