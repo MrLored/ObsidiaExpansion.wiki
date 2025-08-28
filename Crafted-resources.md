@@ -588,7 +588,7 @@
 	  <p><b>Work Speed Stat</b></p>
 	</td>
 	<td>
-	  <p>General Labor Speed</p>
+	  <p>Drug Synthesis Speed</p>
 	</td>
   </tr>
   <tr>
