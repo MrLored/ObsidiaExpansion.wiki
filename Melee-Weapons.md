@@ -8,7 +8,7 @@
   - **Obsidia Tech Corpus** ([Acid](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Acid%E2%80%90Obsidia-Tech-Corpus) • [Cryo](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus) • [Fire](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus) • [EMP](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90EMP%E2%80%90Obsidia-Tech-Corpus) • Trophy)
   - **Obsidia Crusaders Corpus** ([Regular](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Crusaders-Corpus) • Trophy)
   - **Obsidia Exalted Corpus** ([Regular](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Exalted-Corpus) • Trophy)
-- **Obsidia Drifter Clans** (Regular • Trophy)
+- **Obsidia Drifter Clans** ([Regular](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans) • Trophy)
 - **Crimson Arachna Cult** (Regular • Trophy)
 - **Obsidia Mercenary Gangs** (Regular • Trophy)
 - **Obsidia Empire Sins** (Regular • Trophy)
