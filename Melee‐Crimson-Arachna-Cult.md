@@ -117,7 +117,7 @@
 	<td colspan="8">
 	  <ul>
 	    <li>$\color{Green}{\textsf{Flammability: -75\%}}$</li>
-		<li>$\color{Red}{\textsf{Global Work Speed: -35\%}}$</li>
+		<li>$\color{Red}{\textsf{Global Work Speed: -20\%}}$</li>
 	  </ul>
 	</td>
   </tr>
@@ -279,7 +279,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_EMP">Souldrinker</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Crimson-Arachna-Cult#souldrinker">Souldrinker</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -293,7 +293,7 @@
 	<td colspan="8">
 	  <ul>
 	    <li>$\color{Green}{\textsf{Flammability: -75\%}}$</li>
-		<li>$\color{Red}{\textsf{Global Work Speed: -35\%}}$</li>
+		<li>$\color{Red}{\textsf{Global Work Speed: -20\%}}$</li>
 	  </ul>
 	</td>
   </tr>
@@ -471,7 +471,7 @@
 	<td colspan="8">
 	  <ul>
 	    <li>$\color{Green}{\textsf{Flammability: -75\%}}$</li>
-		<li>$\color{Red}{\textsf{Global Work Speed: -35\%}}$</li>
+		<li>$\color{Red}{\textsf{Global Work Speed: -20\%}}$</li>
 		<li>$\color{Red}{\textsf{Move Speed: -0.1}}$</li>
 	  </ul>
 	</td>
@@ -634,7 +634,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_EMP">Souleater</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Crimson-Arachna-Cult#souleater">Souleater</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -648,7 +648,7 @@
 	<td colspan="8">
 	  <ul>
 	    <li>$\color{Green}{\textsf{Flammability: -75\%}}$</li>
-		<li>$\color{Red}{\textsf{Global Work Speed: -35\%}}$</li>
+		<li>$\color{Red}{\textsf{Global Work Speed: -20\%}}$</li>
 		<li>$\color{Red}{\textsf{Move Speed: -0.1}}$</li>
 	  </ul>
 	</td>
@@ -827,7 +827,7 @@
 	<td colspan="8">
 	  <ul>
 	    <li>$\color{Green}{\textsf{Flammability: -75\%}}$</li>
-		<li>$\color{Red}{\textsf{Global Work Speed: -35\%}}$</li>
+		<li>$\color{Red}{\textsf{Global Work Speed: -20\%}}$</li>
 	  </ul>
 	</td>
   </tr>
@@ -1040,7 +1040,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_EMP">Apathy</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Crimson-Arachna-Cult#apathy">Apathy</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1054,7 +1054,7 @@
 	<td colspan="8">
 	  <ul>
 	    <li>$\color{Green}{\textsf{Flammability: -75\%}}$</li>
-		<li>$\color{Red}{\textsf{Global Work Speed: -35\%}}$</li>
+		<li>$\color{Red}{\textsf{Global Work Speed: -20\%}}$</li>
 	  </ul>
 	</td>
   </tr>
