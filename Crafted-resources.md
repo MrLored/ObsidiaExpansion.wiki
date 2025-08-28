@@ -445,7 +445,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Obsidia armament table</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-armament-table">Obsidia armament table</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
@@ -567,7 +567,7 @@
 	  <p><b>Crafted At</b></p>
 	</td>
 	<td>
-	  <p>Obsidia amalgam vat</p>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-amalgam-vat">Obsidia amalgam vat</a></p>
 	</td>
 	<td>
 	  <p><b>Required Researches</b></p>
