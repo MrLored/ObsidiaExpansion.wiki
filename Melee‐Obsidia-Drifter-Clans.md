@@ -251,7 +251,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Basher</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#basher">Basher</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -578,7 +578,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Scar</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#scar">Scar</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -755,7 +755,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Scar</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#scar">Scar</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -932,7 +932,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Scar</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#scar">Scar</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -944,7 +944,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Mercy - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#mercy---emergent">Mercy - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1121,7 +1121,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Mercy - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#mercy---emergent">Mercy - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -1310,7 +1310,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Mercy - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#mercy---emergent">Mercy - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -1322,7 +1322,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Bequest - Apex</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#bequest---apex">Bequest - Apex</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1511,7 +1511,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Mercy - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#mercy---emergent">Mercy - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -1524,8 +1524,6 @@
   <tr>
 	<td colspan="8">
 	  <ul>
-	    <li>$\color{Green}{\textsf{Psychic Sensitivity: +25\%}}$</li>
-		<li>$\color{Green}{\textsf{Neural Heat Recovery Rate: +0.04}}$</li>
 		<li>$\color{Red}{\textsf{Move Speed: -0.1}}$</li>
 	  </ul>
 	</td>
@@ -1687,7 +1685,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Mercy - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#mercy---emergent">Mercy - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -1699,7 +1697,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Guillotine - Apex</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#guillotine---apex">Guillotine - Apex</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1712,8 +1710,6 @@
   <tr>
 	<td colspan="8">
 	  <ul>
-	    <li>$\color{Green}{\textsf{Psychic Sensitivity: +25\%}}$</li>
-		<li>$\color{Green}{\textsf{Neural Heat Recovery Rate: +0.04}}$</li>
 		<li>$\color{Red}{\textsf{Move Speed: -0.1}}$</li>
 	  </ul>
 	</td>
@@ -1875,22 +1871,8 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Scar</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#scar">Scar</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
-	  </ul>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Effect:</p>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <ul>
-	    <li>$\color{Green}{\textsf{Psychic Sensitivity: +25\%}}$</li>
-		<li>$\color{Green}{\textsf{Neural Heat Recovery Rate: +0.04}}$</li>
-		<li>$\color{Red}{\textsf{Move Speed: -0.1}}$</li>
 	  </ul>
 	</td>
   </tr>
@@ -2051,7 +2033,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Scar</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#scar">Scar</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -2063,22 +2045,8 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Imperfect - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#imperfect---emergent">Imperfect - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
-	  </ul>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Effect:</p>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <ul>
-	    <li>$\color{Green}{\textsf{Psychic Sensitivity: +25\%}}$</li>
-		<li>$\color{Green}{\textsf{Neural Heat Recovery Rate: +0.04}}$</li>
-		<li>$\color{Red}{\textsf{Move Speed: -0.1}}$</li>
 	  </ul>
 	</td>
   </tr>
@@ -2239,7 +2207,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Imperfect - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#imperfect---emergent">Imperfect - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -2413,7 +2381,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Imperfect - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#imperfect---emergent">Imperfect - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -2425,7 +2393,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Defiant - Apex</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#defiant---apex">Defiant - Apex</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -2599,7 +2567,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Imperfect - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#imperfect---emergent">Imperfect - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -2762,7 +2730,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Imperfect - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#imperfect---emergent">Imperfect - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -2774,7 +2742,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Acid">Enigma - Apex(Acid)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#enigma---apexacid">Enigma - Apex(Acid)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -2937,7 +2905,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Cryo">Imperfect - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#imperfect---emergent">Imperfect - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -3100,7 +3068,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Cryo">Imperfect - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#imperfect---emergent">Imperfect - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -3112,7 +3080,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Cryo">Enigma - Apex(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#enigma---apexcryo">Enigma - Apex(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -3275,7 +3243,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Fire">Imperfect - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#imperfect---emergent">Imperfect - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -3438,7 +3406,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Fire">Imperfect - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#imperfect---emergent">Imperfect - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -3450,7 +3418,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_Fire">Enigma - Apex(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#enigma---apexfire">Enigma - Apex(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -3614,7 +3582,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_EMP">Imperfect - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#imperfect---emergent">Imperfect - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -3778,7 +3746,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_EMP">Imperfect - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#imperfect---emergent">Imperfect - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -3790,7 +3758,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="OTC_Hammer_EMP">Enigma - Apex(EMP)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Drifter-Clans#enigma---apexemp">Enigma - Apex(EMP)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
