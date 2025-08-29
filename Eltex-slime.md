@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/NLc6nLq.png" />
 	</td>
 	<td colspan="6">
 	  <p>Slimes - an amalgam life-form that was developed as an alternative source of necessary materials for Obsidia Expansion.</p>
@@ -280,7 +280,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/ke8IuPs.png" />
 	</td>
 	<td colspan="6">
 	  <p>A hyper-advanced slime core with configuration to grow up into Eltex slime in 7 days. Eltex slime produces 5 Eltex every 10 days.</p>
