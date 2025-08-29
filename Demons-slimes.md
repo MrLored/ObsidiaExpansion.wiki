@@ -6,7 +6,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/ezzyNlJ.png" />
 	</td>
 	<td colspan="6">
 	  <p>Slimes - an amalgam life-form that was developed as an alternative source of necessary materials for Obsidia Expansion.</p>
@@ -333,7 +333,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/8E90xFt.png" />
 	</td>
 	<td colspan="6">
 	  <p>A hyper-advanced slime core with configuration to grow up into Acid demon slime in 5 days. Acid demon slime ranged battle type, with increased intelligence for training.</p>
@@ -459,7 +459,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/dI1eAD7.png" />
 	</td>
 	<td colspan="6">
 	  <p>Slimes - an amalgam life-form that was developed as an alternative source of necessary materials for Obsidia Expansion.</p>
@@ -786,7 +786,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/TSJubLE.png" />
 	</td>
 	<td colspan="6">
 	  <p>A hyper-advanced slime core with configuration to grow up into Cryo demon slime in 5 days. Cryo demon slime ranged battle type, with increased intelligence for training.</p>
@@ -912,7 +912,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/OB8GuLz.png" />
 	</td>
 	<td colspan="6">
 	  <p>Slimes - an amalgam life-form that was developed as an alternative source of necessary materials for Obsidia Expansion.</p>
@@ -1239,7 +1239,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/qtrPiTJ.png" />
 	</td>
 	<td colspan="6">
 	  <p>A hyper-advanced slime core with configuration to grow up into Fire demon slime in 5 days. Fire demon slime ranged battle type, with increased intelligence for training.</p>
@@ -1365,7 +1365,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/pPTt2lk.png" />
 	</td>
 	<td colspan="6">
 	  <p>Slimes - an amalgam life-form that was developed as an alternative source of necessary materials for Obsidia Expansion.</p>
@@ -1692,7 +1692,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/YP8YmNQ.png" />
 	</td>
 	<td colspan="6">
 	  <p>A hyper-advanced slime core with configuration to grow up into EMP demon slime in 5 days. EMP demon slime ranged battle type, with increased intelligence for training.</p>
@@ -1815,10 +1815,13 @@
 ---
 
 ## Toxic demon slime
+> [!IMPORTANT]
+> Required: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Biotech DLC
+
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/fXQO4HY.png" />
 	</td>
 	<td colspan="6">
 	  <p>Slimes - an amalgam life-form that was developed as an alternative source of necessary materials for Obsidia Expansion.</p>
@@ -2145,7 +2148,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/pNoqGol.png" />
 	</td>
 	<td colspan="6">
 	  <p>A hyper-advanced slime core with configuration to grow up into Toxic demon slime in 5 days. Toxic demon slime ranged battle type, with increased intelligence for training.</p>
