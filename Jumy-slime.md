@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/v1z1ynI.png" />
 	</td>
 	<td colspan="6">
 	  <p>Slimes - an amalgam life-form that was developed as an alternative source of necessary materials for Obsidia Expansion.</p>
@@ -97,7 +97,7 @@
 	  <p><b>Diet</b></p>
 	</td>
 	<td>
-	  <p>carnivorous, OvivoreAnimal</p>
+	  <p>carnivorous, ovivorous</p>
 	</td>
 	<td>
 	  <p><b>Hunger Rate</b></p>
@@ -277,7 +277,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/5fp25l0.png" />
 	</td>
 	<td colspan="6">
 	  <p>A hyper-advanced slime core with configuration to grow up into Jumy slime in 5 days. Jumy slime produces 30 Jumy Berries every 10 days.</p>
