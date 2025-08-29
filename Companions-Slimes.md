@@ -6,7 +6,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/j6T2jgp.png" />
 	</td>
 	<td colspan="6">
 	  <p>Slimes - an amalgam life-form that was developed as an alternative source of necessary materials for Obsidia Expansion.</p>
@@ -280,7 +280,7 @@ Psychic connection with a companion slime that increasing working skills.
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/YHTZYS4.png" />
 	</td>
 	<td colspan="6">
 	  <p>A hyper-advanced slime core with configuration to grow up into Worker companion slime in 5 days. Worker companion slime special type, that has developed an ability to enhance working skills of anyone they bond with.</p>
@@ -405,7 +405,7 @@ Psychic connection with a companion slime that increasing working skills.
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/3aBvBN8.png" />
 	</td>
 	<td colspan="6">
 	  <p>Slimes - an amalgam life-form that was developed as an alternative source of necessary materials for Obsidia Expansion.</p>
@@ -679,7 +679,7 @@ Psychic connection with a companion slime that increasing combat skills.
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/kVaCUa4.png" />
 	</td>
 	<td colspan="6">
 	  <p>A hyper-advanced slime core with configuration to grow up into Battle companion slime in 5 days. Battle companion slime special type, that has developed an ability to enhance combat skills of anyone they bond with.</p>
@@ -801,10 +801,13 @@ Psychic connection with a companion slime that increasing combat skills.
 ---
 
 ## <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Anima companion slime
+> [!IMPORTANT]
+> Required: <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Royalty DLC
+
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/vCi1cyT.png" />
 	</td>
 	<td colspan="6">
 	  <p>Slimes - an amalgam life-form that was developed as an alternative source of necessary materials for Obsidia Expansion.</p>
@@ -1078,7 +1081,7 @@ Psychic connection with a companion slime that increasing psychic powers.
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/Ki8Kqdz.png" />
 	</td>
 	<td colspan="6">
 	  <p>A hyper-advanced slime core with configuration to grow up into Anima companion slime in 7 days. Anima companion slime special type, that has developed an ability to enhance psychic powers of anyone they bond with.</p>
