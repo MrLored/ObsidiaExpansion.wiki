@@ -210,6 +210,10 @@
 > [!WARNING]
 > Fallen Legion can spawn <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Fallen-Legion-Guard#fallen-legion-guard">Fallen Legion Guards</a>, creating up to 3 at a time. Each guard requires 1 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#syntherius-of-sin">Syntherius of Sin</a> to produce. The Fallen Legion is initialized with 35x Syntherius of Sin. If the Fallen Legion is killed before the Fallen Legion Guards, they all die immediately.
 
+> [!CAUTION]
+> - If you’re reading this, you’ve found 1 of 3 chances to leave your mark on Obsidia Expansion! How to enter (Rules): - DM me on [Steam](https://steamcommunity.com/id/lored/) and include this code: C5RL-X9YD. - You can write in English, Ukrainian, or Russian. - One entry per person (multiple messages or using multiple accounts will be disqualified).  
+> - Reward: - You’ll name a future trophy weapon, choose its weapon type, and be credited in a unique mini-story in that weapon’s description. - No offensive names or descriptions will be accepted.
+
 ## Fallen Legion Spear
 <table>  
   <tr>
