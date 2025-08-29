@@ -1,11 +1,11 @@
 # Waste slime
 > [!IMPORTANT]
-> Mod required: Vanilla Expanded Framework
+> Mod required: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Biotech DLC and Vanilla Expanded Framework
 
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/mEAZr3z.png" />
 	</td>
 	<td colspan="6">
 	  <p>Slimes - an amalgam life-form that was developed as an alternative source of necessary materials for Obsidia Expansion.</p>
@@ -260,7 +260,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/ztZeuuv.png" />
 	</td>
 	<td colspan="6">
 	  <p>A hyper-advanced slime core with configuration to grow up into Waste slime in 5 days. Waste slime special type, that has developed for eating Toxic wastepacks.</p>
