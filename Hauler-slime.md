@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/C55elp4.png" />
 	</td>
 	<td colspan="6">
 	  <p>Slimes - an amalgam life-form that was developed as an alternative source of necessary materials for Obsidia Expansion.</p>
@@ -257,7 +257,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/QgMR9ot.png" />
 	</td>
 	<td colspan="6">
 	  <p>A hyper-advanced slime core with configuration to grow up into Hauler slime in 5 days. Hauler slime pack type, with high intelligence and exceptional carrying capacity.</p>
