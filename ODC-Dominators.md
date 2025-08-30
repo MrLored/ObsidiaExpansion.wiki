@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/QWEP2d7.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium-sized armored combat mechanoid. The Dominator series is a modern combat mechanoid designed to sow death and destruction on the battlefield.</p>
@@ -267,7 +267,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/zHZ4V5z.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium-sized heavy armored combat mechanoid. The Dominator series is a modern combat mechanoid designed to sow death and destruction on the battlefield.</p>
@@ -531,7 +531,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/84WijXG.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed heavy ODC Blade Launcher for use by mechanoids.</p>
