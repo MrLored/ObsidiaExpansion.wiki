@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/8uySJlp.png" />
 	</td>
 	<td colspan="6">
 	  <p>Highly modified medium-sized heavy armored combat mechanoid. The Dominator series is a modern combat mechanoid designed to sow death and destruction on the battlefield.</p>
@@ -226,7 +226,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/aLRfoEQ.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed OMG Shotgun for use by mechanoids.</p>
@@ -379,7 +379,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/BID66Pl.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed OMG Sniper Rifle for use by mechanoids.</p>
@@ -532,7 +532,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/y24aVBZ.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed OMG Minigun for use by mechanoids.</p>
