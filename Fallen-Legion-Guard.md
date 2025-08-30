@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/LOilbPV.png" />
 	</td>
 	<td colspan="6">
 	  <p>An ultra-tech and ultra-armored medium-sized mechanoid with a built-in mech gestator. Fed with appropriate resources, the Fallen Legion Guard can form small Fallen Legion Drones combat mechs. Fallen Legion Guard are deployable combat mechanoid usually manufactured inside an ultra-tech Fallen Legion mech. They are mounted with non-rechargeable power source.</p>
@@ -214,7 +214,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/RStQlXI.png" />
 	</td>
 	<td colspan="6">
 	  <p>A gun-spear designed for the Fallen Legion Guard. Specially modified weapon charged with Fire and EMP damages.</p>
