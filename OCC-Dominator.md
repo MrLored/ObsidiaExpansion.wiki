@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/9HBUnzd.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium-sized heavy armored combat mechanoid. The Dominator series is a modern combat mechanoid designed to sow death and destruction on the battlefield.</p>
@@ -266,7 +266,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/GAjZxLN.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed OCC Drill for use by mechanoids. Slow weapon are designed to destroy structures.</p>
