@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/0GrHIQL.png" />
 	</td>
 	<td colspan="6">
 	  <p>Chaos Lord is a prototype based on the Dominator, a medium-sized well-armored mechanoid. Originally designed as a combat mechandroid, tests revealed significantly improved results, leading to their use as assassins. Additionally, they can use the enhanced abilities of the Dominators.</p>
@@ -267,7 +267,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/bBrMIo1.png" />
 	</td>
 	<td colspan="6">
 	  <p>Unique Rifle specially designed for the Chaos Lord.</p>
