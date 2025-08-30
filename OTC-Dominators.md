@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/cWDOKsL.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium-sized well armored combat mechanoid. The Dominator series is a modern combat mechanoid designed to sow death and destruction on the battlefield.</p>
@@ -266,7 +266,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/5vNWaex.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed OTC Multi-Cannon for use by mechanoids. Balanced weapon with Acid charges.</p>
@@ -412,7 +412,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/cWDOKsL.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium-sized well armored combat mechanoid. The Dominator series is a modern combat mechanoid designed to sow death and destruction on the battlefield.</p>
@@ -676,7 +676,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/Ajz2fne.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed OTC Multi-Cannon for use by mechanoids. Balanced weapon with Cryo charges.</p>
@@ -822,7 +822,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/cWDOKsL.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium-sized well armored combat mechanoid. The Dominator series is a modern combat mechanoid designed to sow death and destruction on the battlefield.</p>
@@ -1086,7 +1086,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/uCToCLE.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed OTC Multi-Cannon for use by mechanoids. Balanced weapon with Fire charges.</p>
@@ -1232,7 +1232,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/cWDOKsL.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium-sized well armored combat mechanoid. The Dominator series is a modern combat mechanoid designed to sow death and destruction on the battlefield.</p>
@@ -1496,7 +1496,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/RJ426yt.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed OTC Multi-Cannon for use by mechanoids. Balanced weapon with EMP charges.</p>
