@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/mTx2IGX.png" />
 	</td>
 	<td colspan="6">
 	  <p>An ultra-tech, ultra-armored, fortress-sized mechanoid with a built-in mech gestator. Fed with appropriate resources, the Fallen Legion can form medium Fallen Legion Guards combat mechs. Fallen Legion is a unknown development model based on the Dominator. Designed for suppression of enemies and total control of the battlefield.</p>
@@ -218,7 +218,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/ITsk0lQ.png" />
 	</td>
 	<td colspan="6">
 	  <p>An incredibly powerful gun-spear designed for the Fallen Legion. Specially modified weapon charged with Fire and EMP damages.</p>
@@ -366,10 +366,7 @@
 ## Legion beam turret
 <table>  
   <tr>
-    <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
-	</td>
-	<td colspan="6">
+	<td colspan="8">
 	  <p>A small charge blaster turret designed for use on a the Fallen Legion.</p>
 	</td>
   </tr>
