@@ -1,4 +1,4 @@
-# Fallen Legion Drone
+[# Fallen Legion Drone
 <table>
   <tr>
     <td colspan="2">
@@ -207,4 +207,4 @@
 > Dead Fallen Legion Drone may be shredded for: 2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
 
 > [!WARNING]
-> On death, Fallen Legion Drone explode, doing **10 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Blast</a> damage** in a **3.9 tiles radius**.
+> On death, Fallen Legion Drone explode, doing **10 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Blast</a> damage** in a **3.9 tiles radius**.](https://i.imgur.com/VmhnNuw.png)
