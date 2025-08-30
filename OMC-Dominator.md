@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/oUtSARF.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium-sized well armored combat mechanoid. The Dominator series is a modern combat mechanoid designed to sow death and destruction on the battlefield.</p>
@@ -266,7 +266,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/iydgrD2.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed OMC Auto Shotgun for use by mechanoids. Rapid-fire and multiple-charge weapons with reduced damage.</p>
