@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/I8LppUy.png" />
 	</td>
 	<td colspan="6">
 	  <p>An ultra-tech and ultra-heavy mech with a built-in mech gestator. Fed with appropriate resources, the Crimson Arachna can form small Crimson Arachna Drones combat mechs within its massive carapace and deploy them into combat.</p>
@@ -275,7 +275,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/5OdYIdN.png" />
 	</td>
 	<td colspan="6">
 	  <p>A small, deployable combat mechanoid usually manufactured inside an ultra-heavy Crimson Arachna mech. Crimson Arachna Drone are expendable melee fighters designed to swarm-attack enemies. They are mounted with non-rechargeable power source.</p>
