@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/oEahPJv.png" />
 	</td>
 	<td colspan="6">
 	  <p>No one expected doom to come in a flowerpot. The digital artist, known online as @LNS_OWL for her adorable illustrations, once bought a charming little succulent set from a group of wandering traders. At first, it was just a bit of greenery to brighten her windowsill. But soon, tiny sprouts began appearing—everywhere. She kept repotting them, one by one, into new pots. Season after season, the pots multiplied, slowly overtaking shelves, desks, and every sunlit surface. Now her cozy studio is a labyrinth of leafy tenants… and the plants are still looking for more space.</p>
@@ -125,7 +125,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/OMpNpkE.png" />
 	</td>
 	<td colspan="6">
 	  <p>This creeping grass is spread by the flower’s roots—quietly, steadily—like it's helping its potted brethren colonize everything soft and green. By the time you notice it, your home is no longer yours—it’s their.</p>
