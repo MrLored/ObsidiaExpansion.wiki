@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/Qc0dl9j.png" />
 	</td>
 	<td colspan="6">
 	  <p>Obsidias mid-size crystal crop that yields silk net that is both difficult to tear and soft to the touch. These are used to make mooncloth.</p>
@@ -158,7 +158,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/elB7Ls0.png" />
 	</td>
 	<td colspan="6">
 	  <p>Small Obsidias plant inside which grows handfuls tasty and sweet berries.</p>
@@ -303,7 +303,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/ERCutqr.png" />
 	</td>
 	<td colspan="6">
 	  <p>Small toxin-adapted Obsidias plant inside which grows handfuls tasty and sweet berries. It can only grow in polluted areas.</p>
@@ -453,7 +453,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/rMZ3iyo.png" />
 	</td>
 	<td colspan="6">
 	  <p>An artificially bred medium Obsidias plant inside which grows handfuls tasty and sweet berries.</p>
@@ -604,7 +604,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/VexXeoE.png" />
 	</td>
 	<td colspan="6">
 	  <p>An artificially bred medium toxin-adapted Obsidias plant inside which grows handfuls tasty and sweet berries. It can only grow in polluted areas.</p>
@@ -760,7 +760,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/2lj9K09.png" />
 	</td>
 	<td colspan="6">
 	  <p>Genetically modified Obsidias mushrooms. Produces a small amount of chemfuel.</p>
@@ -907,7 +907,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/j4rkC8R.png" />
 	</td>
 	<td colspan="6">
 	  <p>An artificially bred symbiosis of tree and mycelium. Doesn't grow very fast, but can be an excellent source of raw fungus.</p>
