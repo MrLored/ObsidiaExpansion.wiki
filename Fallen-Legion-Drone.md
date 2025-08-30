@@ -1,8 +1,8 @@
-[# Fallen Legion Drone
+# Fallen Legion Drone
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/VmhnNuw.png" />
 	</td>
 	<td colspan="6">
 	  <p>A small, deployable combat mechanoid usually manufactured inside an ultra-tech Fallen Legion Guard mech. Fallen Legion Drone are expendable melee fighters designed to swarm-attack enemies. They are mounted with non-rechargeable power source.</p>
@@ -207,4 +207,4 @@
 > Dead Fallen Legion Drone may be shredded for: 2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a> and 2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>
 
 > [!WARNING]
-> On death, Fallen Legion Drone explode, doing **10 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Blast</a> damage** in a **3.9 tiles radius**.](https://i.imgur.com/VmhnNuw.png)
+> On death, Fallen Legion Drone explode, doing **10 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Blast</a> damage** in a **3.9 tiles radius**.
