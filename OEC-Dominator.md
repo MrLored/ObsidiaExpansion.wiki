@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/I8kvniD.png" />
 	</td>
 	<td colspan="6">
 	  <p>A medium-sized armored combat mechanoid. The Dominator series is a modern combat mechanoid designed to sow death and destruction on the battlefield.</p>
@@ -266,7 +266,7 @@
 <table>  
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/j6BoMBA.png" />
 	</td>
 	<td colspan="6">
 	  <p>Reconstructed OEC Bow for use by mechanoids. Extremely armor-piercing and equipped with a melee blade.</p>
