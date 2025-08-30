@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/JoZxxQQ.png" />
 	</td>
 	<td colspan="6">
 	  <p>Beautiful dark flowers of the Obsidias Lotus.</p>
@@ -113,11 +113,13 @@
   </tr>
 </table>
 
+---
+
 ## Sunny Lotus
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/qZvp715.png" />
 	</td>
 	<td colspan="6">
 	  <p>Beautiful light flowers of the Obsidias Lotus.</p>
@@ -234,7 +236,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/1tqTIic.png" />
 	</td>
 	<td colspan="6">
 	  <p>Outlandish blue flower of Obsidias Belladonna. Can be used as a night light.</p>
@@ -353,11 +355,13 @@
   </tr>
 </table>
 
+---
+
 ## Coral belladonna
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/j68B5N7.png" />
 	</td>
 	<td colspan="6">
 	  <p>Outlandish pink flower of Obsidias Belladonna. Can be used as a night light.</p>
@@ -476,11 +480,13 @@
   </tr>
 </table>
 
+---
+
 ## Alpine belladonna
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/AZYNaCJ.png" />
 	</td>
 	<td colspan="6">
 	  <p>Outlandish yellow flower of Obsidias Belladonna. Can be used as a night light.</p>
@@ -599,11 +605,13 @@
   </tr>
 </table>
 
+---
+
 ## Oasis belladonna
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/1FJTlkH.png" />
 	</td>
 	<td colspan="6">
 	  <p>Outlandish green flower of Obsidias Belladonna. Can be used as a night light.</p>
@@ -722,11 +730,13 @@
   </tr>
 </table>
 
+---
+
 ## Bloody belladonna
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/JV03hCW.png" />
 	</td>
 	<td colspan="6">
 	  <p>Gloomy red flower of Obsidias Belladonna. Can be used as a night light.</p>
