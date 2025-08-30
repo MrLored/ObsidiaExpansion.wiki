@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/lBrh6mI.png" />
 	</td>
 	<td colspan="6">
 	  <p>A fast-growing vines that grows in Obsidias dense groves. Iglolia can be harvested for a wood-like material. The plant itself is not beautiful.</p>
@@ -158,7 +158,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="blob:https://imgur.com/e0072124-967e-43b7-b701-ca678195583e" />
 	</td>
 	<td colspan="6">
 	  <p>Huge Obsidias mushrooms that yield unique wood. This wood is more durable and less flammable.</p>
@@ -321,7 +321,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/9D7k2hc.png" />
 	</td>
 	<td colspan="6">
 	  <p>According to ancient legends, these trees grow in the burial places of ancient dragon-like creatures that inhabited Obsidia long before people appeared there. Very rare and valuable Obsidias tree of medium size. This tree yields a small amount of very valuable, durable and beautiful wood.</p>
@@ -484,7 +484,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/JcDAgR3.png" />
 	</td>
 	<td colspan="6">
 	  <p>Strange and previously underestimated plant from Obsidias. Syntherius crystals grow inside the tree. Previously, it was used in jewelry, but after further exploring the possibilities of this plant, it became a key element in the production of Obsidia.</p>
@@ -656,7 +656,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/BrABHZX.png" />
 	</td>
 	<td colspan="6">
 	  <p>Obsidias long-growing crystal tree bearing pearlapples. Pearlapple fruits used as a meat substitute.</p>
@@ -818,7 +818,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/DCeHVQn.png" />
 	</td>
 	<td colspan="6">
 	  <p>Obsidias long-growing toxin-adapted crystal tree bearing pearlpeach. Pearlpeach fruits used as a meat substitute. It can only grow in polluted areas.</p>
