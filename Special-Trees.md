@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/8uDXyia.png" />
 	</td>
 	<td colspan="6">
 	  <p>A large alien tree with a fast growing and extensive root system. Over time, the roots break through to the surface and may contain Syntherius or a pod with EGO seed. The tree emits dangerous toxic particles from which it is impossible to defend itself, which makes the EGO tree very dangerous.</p>
@@ -167,7 +167,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/ZxHhRnh.png" />
 	</td>
 	<td colspan="6">
 	  <p>A large root has broken through to the surface and contains Syntherius. It is part of the EGO tree's extensive root system.</p>
@@ -310,7 +310,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
+	  <img src="https://i.imgur.com/mhFYnFB.png" />
 	</td>
 	<td colspan="6">
 	  <p>A large root has broken through to the surface and contains EGO pod with seed. It is part of the EGO tree's extensive root system.</p>
