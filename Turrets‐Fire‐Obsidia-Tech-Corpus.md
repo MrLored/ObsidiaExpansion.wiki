@@ -514,7 +514,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="v" />
+	  <img src="https://i.imgur.com/YuEb0gO.png" />
 	</td>
 	<td colspan="6">
 	  <p>An automatic OTC Fire Grenade Launcher-equipped turret. Requires obsidia ammo kit as fuel. Its dumb AI brain can't be directly controlled, so beware of friendly fire.</p>
