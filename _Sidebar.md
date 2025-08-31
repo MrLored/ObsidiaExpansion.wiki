@@ -42,7 +42,7 @@
   - [Production](https://github.com/MrLored/ObsidiaExpansion/wiki/Production)
     - [Farming](https://github.com/MrLored/ObsidiaExpansion/wiki/Farming)
   - [Power](https://github.com/MrLored/ObsidiaExpansion/wiki/Power)
-  - Security
+  - [Security](https://github.com/MrLored/ObsidiaExpansion/wiki/Security)
   - [Structure](https://github.com/MrLored/ObsidiaExpansion/wiki/Structure)
   - [Floors](https://github.com/MrLored/ObsidiaExpansion/wiki/Floors)
   - [Furniture](https://github.com/MrLored/ObsidiaExpansion/wiki/Furniture)
