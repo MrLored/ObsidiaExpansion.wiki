@@ -57,7 +57,7 @@
   - Anomaly DLC
     - [Containment](https://github.com/MrLored/ObsidiaExpansion/wiki/Containment)
   - Odyssey DLC
-    - Gravship  
+    - [Gravship](https://github.com/MrLored/ObsidiaExpansion/wiki/Gravship)  
 - **Lifeforms**
   - Flora
     - [Decorative](https://github.com/MrLored/ObsidiaExpansion/wiki/Decorative)
