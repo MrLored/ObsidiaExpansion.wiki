@@ -343,7 +343,3 @@
 
 > [!NOTE]
 > Obtained through standard ways: Trade or Quests
-
-> [!CAUTION]
-> - If you’re reading this, you’ve found 1 of 3 chances to leave your mark on Obsidia Expansion! How to enter (Rules): - DM me on [Steam](https://steamcommunity.com/id/lored/) and include this code: H7QK-2M9A. - You can write in English, Ukrainian, or Russian. - One entry per person (multiple messages or using multiple accounts will be disqualified).  
-> - Reward: - You’ll name a future trophy weapon, choose its weapon type, and be credited in a unique mini-story in that weapon’s description. - No offensive names or descriptions will be accepted.
