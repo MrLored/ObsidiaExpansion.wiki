@@ -579,10 +579,6 @@
   </tr>
 </table>
 
-> [!CAUTION]
-> - If you’re reading this, you’ve found 1 of 3 chances to leave your mark on Obsidia Expansion! How to enter (Rules): - DM me on [Steam](https://steamcommunity.com/id/lored/) and include this code: V4ZT-G8N3. - You can write in English, Ukrainian, or Russian. - One entry per person (multiple messages or using multiple accounts will be disqualified).  
-> - Reward: - You’ll name a future trophy weapon, choose its weapon type, and be credited in a unique mini-story in that weapon’s description. - No offensive names or descriptions will be accepted.
-
 ---
 
 # <img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" />Ghoul body prosthetic - Crusader's Drive
