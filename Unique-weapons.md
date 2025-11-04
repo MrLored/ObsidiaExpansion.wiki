@@ -1,5 +1,6 @@
 > [!IMPORTANT]
-> All Unique Weapon Traits content is only available with <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Odyssey DLC.  
+> - Mod required: Obsidia Expansion - Living Arsenal
+> - All Unique Weapon Traits content is only available with <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Odyssey DLC.  
 
 **Unique Weapon Traits** – powerful modifications found only on rare and extraordinary weapons within Obsidia Expansion. Unlike standard armaments, these weapons possess distinct attributes that alter their performance, behavior, or effects in combat.
 
