@@ -1,6 +1,6 @@
 > [!IMPORTANT]
-> Mod required: Obsidia Expansion - Living Arsenal
-> All Persona Traits content is only available with <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Royalty DLC.  
+> - Mod required: Obsidia Expansion - Living Arsenal
+> - All Persona Traits content is only available with <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Royalty DLC.  
 
 **Persona Traits** – unique sentient imprints bound to advanced weapons within Obsidia Expansion. These traits shape the weapon’s behavior and its connection to the wielder, granting powerful benefits or unpredictable drawbacks depending on their alignment.
 
