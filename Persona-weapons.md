@@ -1678,6 +1678,7 @@ Each persona weapon forms a neural link with its user, reacting to emotions, act
 	  <p><b>Effects</b></p>
 	</td>
 	<td colspan="4">
+	  <p>After a kill, stacking up to 5 times:</p>
 	  <ul>
 		<li>$\color{Green}{\textsf{Move Speed: +0.07 - +0.35}}$</li>
 	  </ul>
@@ -1707,6 +1708,7 @@ Each persona weapon forms a neural link with its user, reacting to emotions, act
 	  <p><b>Effects</b></p>
 	</td>
 	<td colspan="4">
+	  <p>After a kill, stacking up to 5 times:</p>
 	  <ul>
 		<li>$\color{Green}{\textsf{Melee Damage Factor: +7\% - +35\%}}$</li>
 	  </ul>
@@ -1736,6 +1738,7 @@ Each persona weapon forms a neural link with its user, reacting to emotions, act
 	  <p><b>Effects</b></p>
 	</td>
 	<td colspan="4">
+	  <p>After taking damage, stacking up to 5 times:</p>
 	  <ul>
 		<li>$\color{Green}{\textsf{Armor - Sharp: +7\% - +35\%}}$</li>
 		<li>$\color{Green}{\textsf{Armor - Blunt: +7\% - +35\%}}$</li>
@@ -1768,6 +1771,7 @@ Each persona weapon forms a neural link with its user, reacting to emotions, act
 	</td>
 	<td colspan="4">
 	  <ul>
+		<p>After taking damage, stacking up to 5 times:</p>
 		<li>$\color{Green}{\textsf{Injury Healing Factor: x150\% - x350\%}}$</li>
 	  </ul>
 	</td>
