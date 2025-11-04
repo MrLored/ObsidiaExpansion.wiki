@@ -10,6 +10,8 @@
   - [Apparel](https://github.com/MrLored/ObsidiaExpansion/wiki/Apparel)
   - [Melee Weapons](https://github.com/MrLored/ObsidiaExpansion/wiki/Melee-Weapons)
   - [Ranged Weapons](https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged-Weapons)
+  - [Persona weapons](https://github.com/MrLored/ObsidiaExpansion/wiki/Persona-weapons)
+  - [Unique weapons](https://github.com/MrLored/ObsidiaExpansion/wiki/Unique-weapons)
   - [Utility](https://github.com/MrLored/ObsidiaExpansion/wiki/Utility)
 - **[Artificial body parts](https://github.com/MrLored/ObsidiaExpansion/wiki/Artificial-body-parts)**
   - [Prosthetics](https://github.com/MrLored/ObsidiaExpansion/wiki/Prosthetics)
