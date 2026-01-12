@@ -331,7 +331,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Impaler</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Military-Corpus#impaler">Impaler</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -559,7 +559,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Impaler MK-II</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Military-Corpus#impaler-mk-ii">Impaler MK-II</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1017,7 +1017,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Hellscream</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Military-Corpus#hellscream">Hellscream</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1245,7 +1245,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Hellscream MK-II</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Military-Corpus#hellscream-mk-ii">Hellscream MK-II</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1378,7 +1378,8 @@
 	  <img src="https://i.imgur.com/pryTbad.png" />
 	</td>
 	<td colspan="6">
-	  <p>Regular Revolver used by OMC Soldiers. Rapid-fire and multiple-charge weapons with reduced damage. It's remanufactured weapon based on OEC Revolver.</p>
+	  <p>Regular Revolver used by OMC Soldiers. Rapid-fire and multiple-charge weapons with reduced damage.</p>
+	  <p>It's remanufactured weapon based on OEC Revolver.</p>
 	</td>
   </tr>
   <tr>
@@ -1608,7 +1609,8 @@
 	  <img src="https://i.imgur.com/pryTbad.png" />
 	</td>
 	<td colspan="6">
-	  <p>Modified Revolver used by OMC Officers. Rapid-fire and multiple-charge weapons with reduced damage. It's remanufactured weapon based on OEC Revolver.</p>
+	  <p>Modified Revolver used by OMC Officers. Rapid-fire and multiple-charge weapons with reduced damage.</p>
+	  <p>It's remanufactured weapon based on OEC Revolver.</p>
 	</td>
   </tr>
   <tr>
@@ -1704,7 +1706,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Merciless</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Military-Corpus#merciless">Merciless</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1837,7 +1839,8 @@
 	  <img src="https://i.imgur.com/pryTbad.png" />
 	</td>
 	<td colspan="6">
-	  <p>Paragon Modified Revolver used by OMC Officers. Rapid-fire and multiple-charge weapons with reduced damage. It's remanufactured weapon based on OEC Revolver.</p>
+	  <p>Paragon Modified Revolver used by OMC Officers. Rapid-fire and multiple-charge weapons with reduced damage.</p>
+	  <p>It's remanufactured weapon based on OEC Revolver.</p>
 	</td>
   </tr>
   <tr>
@@ -1933,7 +1936,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Merciless MK-II</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Military-Corpus#merciless-mk-ii">Merciless MK-II</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -2391,7 +2394,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Striker</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Military-Corpus#striker">Striker</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -2620,7 +2623,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Striker MK-II</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Military-Corpus#striker-mk-ii">Striker MK-II</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -3078,7 +3081,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Doom</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Military-Corpus#doom">Doom</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -3307,7 +3310,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Doom MK-II</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Military-Corpus#doom-mk-ii">Doom MK-II</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -3765,7 +3768,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Skullmasher</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Military-Corpus#skullmasher">Skullmasher</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -3994,7 +3997,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Skullmasher MK-II</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Military-Corpus#skullmasher-mk-ii">Skullmasher MK-II</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -4126,7 +4129,8 @@
 	  <img src="https://i.imgur.com/pryTbad.png" />
 	</td>
 	<td colspan="6">
-	  <p>Regular Rocket Launcher used by OMC Soldiers. Rapid-fire and multiple-charge weapons with reduced damage. It's remanufactured weapon based on OCC Rocket Launcher.</p>
+	  <p>Regular Rocket Launcher used by OMC Soldiers. Rapid-fire and multiple-charge weapons with reduced damage.</p>
+	  <p>It's remanufactured weapon based on OCC Rocket Launcher.</p>
 	</td>
   </tr>
   <tr>
@@ -4359,7 +4363,8 @@
 	  <img src="https://i.imgur.com/pryTbad.png" />
 	</td>
 	<td colspan="6">
-	  <p>Modified Rocket Launcher used by OMC Officers. Rapid-fire and multiple-charge weapons with reduced damage. It's remanufactured weapon based on OCC Rocket Launcher.</p>
+	  <p>Modified Rocket Launcher used by OMC Officers. Rapid-fire and multiple-charge weapons with reduced damage.</p>
+	  <p>It's remanufactured weapon based on OCC Rocket Launcher.</p>
 	</td>
   </tr>
   <tr>
@@ -4455,7 +4460,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Giant's Bane</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Military-Corpus#giants-bane">Giant's Bane</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -4585,7 +4590,8 @@
 	  <img src="https://i.imgur.com/pryTbad.png" />
 	</td>
 	<td colspan="6">
-	  <p>Paragon Modified Rocket Launcher used by OMC Officers. Rapid-fire and multiple-charge weapons with reduced damage. It's remanufactured weapon based on OCC Rocket Launcher.</p>
+	  <p>Paragon Modified Rocket Launcher used by OMC Officers. Rapid-fire and multiple-charge weapons with reduced damage.</p>
+	  <p>It's remanufactured weapon based on OCC Rocket Launcher.</p>
 	</td>
   </tr>
   <tr>
@@ -4681,7 +4687,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Giant's Bane MK-II</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Military-Corpus#giants-bane-mk-ii">Giant's Bane MK-II</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
