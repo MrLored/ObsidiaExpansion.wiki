@@ -456,7 +456,7 @@
 
 ---
 
-# Paragon Impaler MK-II
+# <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Paragon Impaler MK-II
 <table>
   <tr>
     <td colspan="2">
@@ -1142,7 +1142,7 @@
 
 ---
 
-# Paragon Hellscream MK-II
+# <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Paragon Hellscream MK-II
 <table>
   <tr>
     <td colspan="2">
@@ -1832,7 +1832,7 @@
 
 ---
 
-# Paragon Merciless MK-II
+# <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Paragon Merciless MK-II
 <table>
   <tr>
     <td colspan="2">
@@ -2520,7 +2520,7 @@
 
 ---
 
-# Paragon Striker MK-II
+# <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Paragon Striker MK-II
 <table>
   <tr>
     <td colspan="2">
@@ -3207,7 +3207,7 @@
 
 ---
 
-# Paragon Doom MK-II
+# <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Paragon Doom MK-II
 <table>
   <tr>
     <td colspan="2">
@@ -3894,7 +3894,7 @@
 
 ---
 
-# Paragon Skullmasher MK-II
+# <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Paragon Skullmasher MK-II
 <table>
   <tr>
     <td colspan="2">
@@ -4583,7 +4583,7 @@
 
 ---
 
-# Paragon Giant's Bane MK-II
+# <img src="https://rimworldwiki.com/images/thumb/7/7b/OdysseyIcon.png/16px-OdysseyIcon.png" />Paragon Giant's Bane MK-II
 <table>
   <tr>
     <td colspan="2">
