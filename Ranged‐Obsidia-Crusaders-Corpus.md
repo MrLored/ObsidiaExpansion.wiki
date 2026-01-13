@@ -337,7 +337,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Hornet</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Crusaders-Corpus#hornet">Hornet</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -565,7 +565,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Reforged Hornet</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Crusaders-Corpus#reforged-hornet">Reforged Hornet</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1029,7 +1029,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Cerberus</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Crusaders-Corpus#cerberus">Cerberus</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1257,7 +1257,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Reforged Cerberus</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Crusaders-Corpus#reforged-cerberus">Reforged Cerberus</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1718,7 +1718,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Hydra</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Crusaders-Corpus#hydra">Hydra</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1943,7 +1943,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Reforged Hydra</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Crusaders-Corpus#reforged-hydra">Reforged Hydra</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -2401,7 +2401,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Chimera</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Crusaders-Corpus#chimera">Chimera</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -2626,7 +2626,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Reforged Chimera</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Crusaders-Corpus#reforged-chimera">Reforged Chimera</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -3084,7 +3084,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Behemoth</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Crusaders-Corpus#behemoth">Behemoth</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -3309,7 +3309,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Reforged Behemoth</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Crusaders-Corpus#reforged-behemoth">Reforged Behemoth</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -3772,7 +3772,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Scylla</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Crusaders-Corpus#scylla">Scylla</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -4001,7 +4001,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Reforged Scylla</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Crusaders-Corpus#reforged-scylla">Reforged Scylla</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -4464,7 +4464,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Wendigo</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Crusaders-Corpus#wendigo">Wendigo</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -4678,7 +4678,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Reforged Wendigo</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Crusaders-Corpus#reforged-wendigo">Reforged Wendigo</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
