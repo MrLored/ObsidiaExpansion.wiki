@@ -331,7 +331,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Celestial(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#celestialcryo">Celestial(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -559,7 +559,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Celestial Prototype(Cryo) </a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#celestial-prototypecryo">Celestial Prototype(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1017,7 +1017,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Equalizer(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#equalizercryo">Equalizer(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1245,7 +1245,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Equalizer Prototype(Cryo) </a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#equalizer-prototypecryo">Equalizer Prototype(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1703,7 +1703,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Quasar(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#quasarcryo">Quasar(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1931,7 +1931,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Quasar Prototype(Cryo) </a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#quasar-prototypecryo">Quasar Prototype(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -2392,7 +2392,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Meteor(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#meteorcryo">Meteor(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -2623,7 +2623,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Meteor Prototype(Cryo) </a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#meteor-prototypecryo">Meteor Prototype(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -3085,7 +3085,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Destructo(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#destructocryo">Destructo(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -3314,7 +3314,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Destructo Prototype(Cryo) </a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#destructo-prototypecryo">Destructo Prototype(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -3775,7 +3775,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Nova(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#novacryo">Nova(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -4004,7 +4004,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Nova Prototype(Cryo) </a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#nova-prototypecryo">Nova Prototype(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -4129,6 +4129,234 @@
 
 ---
 
+# Pulsar(Cryo)
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/pryTbad.png" />
+	</td>
+	<td colspan="6">
+	  <p>Regular Multi-Cannon used by OTC Mechanics. Balanced weapon with Cryo charges.</p>
+	  <p>It's remanufactured weapon based on OCC Multi-Cannon.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Weapons</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>1770</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>9.5 kg</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>150</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Mode</b></p>
+	</td>
+	<td>
+	  <p>Ranged</p>
+	</td>
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>True</p>
+	</td>
+	<td colspan="4" />
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-weapon-workbench">Obsidia weapon workbench</a></p>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>OE - Cross Technologies</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>50000</p>
+	</td>
+	<td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>General Labor Speed</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="7">
+	  <ul>
+		<li>Crafting: 10+</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p>Resources to make</p>
+	</td>
+	<td colspan="7">
+	  <ul>
+	    <li>100x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
+		<li>100x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
+		<li>4x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Mooncloth</a></li>
+		<li>14x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Effect:</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <ul>
+		<li>$\color{Red}{\textsf{Move Speed: -0.2}}$</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Ranged Combat:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Range</b></p>
+	</td>
+	<td>
+	  <p>20.9 tiles</p>
+	</td>
+	<td>
+	  <p><b>Accuracy</b></p>
+	</td>
+	<td>
+	  <p>30% - 50% - 35% - 30%</p>
+	</td>	
+	<td>
+	  <p><b>Damage</b></p>
+	</td>
+	<td>
+	  <p>15 (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Cryo</a>)</p>
+	</td>
+	<td>
+	  <p><b>Burst Count</b></p>
+	</td>
+	<td>
+	  <p>4 (per burst)</p>
+	</td>
+  </tr>
+  <tr>	
+	<td>
+	  <p><b>Armor penetration</b></p>
+	</td>
+	<td>
+	  <p>15%</p>
+	</td>
+	<td>
+	  <p><b>Stopping power</b></p>
+	</td>
+	<td>
+	  <p>1.5</p>
+	</td>
+	<td>
+	  <p><b>Warm-Up</b></p>
+	</td>
+	<td>
+	  <p>2.0 seconds</p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
+	</td>
+	<td>
+	  <p>1.8 seconds</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Velocity</b></p>
+	</td>
+	<td>
+	  <p>75 (m/s)</p>
+	</td>
+	<td colspan="6" />
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Melee Combat:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Attack name</b></p>
+	</td>
+	<td>
+	  <p><b>Power</b></p>
+	</td>
+	<td>
+	  <p><b>Armor penetration</b></p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
+	</td>
+	<td colspan="4" />
+  </tr>
+  <tr>
+	<td>
+	  <p>barrels</p>
+	</td>
+	<td>
+	  <p>20 dmg (Poke / Blunt)</p>
+	</td>
+	<td>
+	  <p>13%</p>
+	</td>
+	<td>
+	  <p>2.5 seconds</p>
+	</td>
+	<td colspan="4" />
+  </tr>
+</table>
+
+---
+
 # Pulsar Prototype(Cryo) 
 <table>
   <tr>
@@ -4233,7 +4461,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Pulsar(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#pulsarcryo">Pulsar(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -4459,7 +4687,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Pulsar Prototype(Cryo) </a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#pulsar-prototypecryo">Pulsar Prototype(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -4907,7 +5135,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Nimbus(Cryo)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#nimbuscryo">Nimbus(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -5127,7 +5355,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Nimbus Prototype(Cryo) </a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Cryo%E2%80%90Obsidia-Tech-Corpus#nimbus-prototypecryo">Nimbus Prototype(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -5236,234 +5464,6 @@
 	</td>
 	<td>
 	  <p>1.5 seconds</p>
-	</td>
-	<td colspan="4" />
-  </tr>
-</table>
-
----
-
-# Pulsar(Cryo)
-<table>
-  <tr>
-    <td colspan="2">
-	  <img src="https://i.imgur.com/pryTbad.png" />
-	</td>
-	<td colspan="6">
-	  <p>Regular Multi-Cannon used by OTC Mechanics. Balanced weapon with Cryo charges.</p>
-	  <p>It's remanufactured weapon based on OCC Multi-Cannon.</p>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Base Stats:</p>
-	</td>
-  </tr>
-  <tr>
-    <td>
-	  <p><b>Type</b></p>
-	</td>
-	<td>
-	  <p>Weapons</p>
-	</td>
-	<td>
-	  <p><b>Market Value</b></p>
-	</td>
-	<td>
-	  <p>1770</p>
-	</td>
-	<td>
-	  <p><b>Mass</b></p>
-	</td>
-	<td>
-	  <p>9.5 kg</p>
-	</td>
-	<td>
-	  <p><b>HP</b></p>
-	</td>
-	<td>
-	  <p>150</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Mode</b></p>
-	</td>
-	<td>
-	  <p>Ranged</p>
-	</td>
-	<td>
-	  <p><b>Could have Quality</b></p>
-	</td>
-	<td>
-	  <p>True</p>
-	</td>
-	<td colspan="4" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Creation:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Crafted At</b></p>
-	</td>
-	<td>
-	  <p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-weapon-workbench">Obsidia weapon workbench</a></p>
-	</td>
-	<td>
-	  <p><b>Required Researches</b></p>
-	</td>
-	<td>
-	  <p>OE - Cross Technologies</p>
-	</td>
-	<td>
-	  <p><b>Work To Make</b></p>
-	</td>
-	<td>
-	  <p>50000</p>
-	</td>
-	<td>
-	  <p><b>Work Speed Stat</b></p>
-	</td>
-	<td>
-	  <p>General Labor Speed</p>
-	</td>
-  </tr>
-  <tr>
-    <td>
-	  <p>Skills to make</p>
-	</td>
-	<td colspan="7">
-	  <ul>
-		<li>Crafting: 10+</li>
-	  </ul>
-	</td>
-  </tr>
-  <tr>
-    <td>
-	  <p>Resources to make</p>
-	</td>
-	<td colspan="7">
-	  <ul>
-	    <li>100x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a></li>
-		<li>100x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#mythril">Mythril</a></li>
-		<li>4x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Mooncloth</a></li>
-		<li>14x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
-	  </ul>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Effect:</p>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <ul>
-		<li>$\color{Red}{\textsf{Move Speed: -0.2}}$</li>
-	  </ul>
-	</td>
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Ranged Combat:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Range</b></p>
-	</td>
-	<td>
-	  <p>20.9 tiles</p>
-	</td>
-	<td>
-	  <p><b>Accuracy</b></p>
-	</td>
-	<td>
-	  <p>30% - 50% - 35% - 30%</p>
-	</td>	
-	<td>
-	  <p><b>Damage</b></p>
-	</td>
-	<td>
-	  <p>15 (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Cryo</a>)</p>
-	</td>
-	<td>
-	  <p><b>Burst Count</b></p>
-	</td>
-	<td>
-	  <p>4 (per burst)</p>
-	</td>
-  </tr>
-  <tr>	
-	<td>
-	  <p><b>Armor penetration</b></p>
-	</td>
-	<td>
-	  <p>15%</p>
-	</td>
-	<td>
-	  <p><b>Stopping power</b></p>
-	</td>
-	<td>
-	  <p>1.5</p>
-	</td>
-	<td>
-	  <p><b>Warm-Up</b></p>
-	</td>
-	<td>
-	  <p>2.0 seconds</p>
-	</td>
-	<td>
-	  <p><b>Cooldown</b></p>
-	</td>
-	<td>
-	  <p>1.8 seconds</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Velocity</b></p>
-	</td>
-	<td>
-	  <p>75 (m/s)</p>
-	</td>
-	<td colspan="6" />
-  </tr>
-  <tr>
-	<td colspan="8">
-	  <p>Melee Combat:</p>
-	</td>
-  </tr>
-  <tr>
-	<td>
-	  <p><b>Attack name</b></p>
-	</td>
-	<td>
-	  <p><b>Power</b></p>
-	</td>
-	<td>
-	  <p><b>Armor penetration</b></p>
-	</td>
-	<td>
-	  <p><b>Cooldown</b></p>
-	</td>
-	<td colspan="4" />
-  </tr>
-  <tr>
-	<td>
-	  <p>barrels</p>
-	</td>
-	<td>
-	  <p>20 dmg (Poke / Blunt)</p>
-	</td>
-	<td>
-	  <p>13%</p>
-	</td>
-	<td>
-	  <p>2.5 seconds</p>
 	</td>
 	<td colspan="4" />
   </tr>
