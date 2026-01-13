@@ -331,7 +331,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Celestial(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#celestialfire">Celestial(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -559,7 +559,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Celestial Prototype(Fire) </a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#celestial-prototypefire">Celestial Prototype(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1017,7 +1017,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Equalizer(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#equalizerfire">Equalizer(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1245,7 +1245,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Equalizer Prototype(Fire) </a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#equalizer-prototypefire">Equalizer Prototype(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1703,7 +1703,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Quasar(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#quasarfire">Quasar(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1931,7 +1931,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Quasar Prototype(Fire) </a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#quasar-prototypefire">Quasar Prototype(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -2392,7 +2392,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Meteor(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#meteorfire">Meteor(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -2623,7 +2623,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Meteor Prototype(Fire) </a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#meteor-prototypefire">Meteor Prototype(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -3085,7 +3085,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Destructo(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#destructofire">Destructo(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -3314,7 +3314,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Destructo Prototype(Fire) </a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#destructo-prototypefire">Destructo Prototype(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -3775,7 +3775,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Nova(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#novafire">Nova(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -4004,7 +4004,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Nova Prototype(Fire) </a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#nova-prototypefire">Nova Prototype(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -4461,7 +4461,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Pulsar(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#pulsarfire">Pulsar(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -4687,7 +4687,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Pulsar Prototype(Fire) </a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#pulsar-prototypefire">Pulsar Prototype(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -5135,7 +5135,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Nimbus(Fire)</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#nimbusfire">Nimbus(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -5355,7 +5355,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Textile#mooncloth">Nimbus Prototype(Fire) </a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Fire%E2%80%90Obsidia-Tech-Corpus#nimbus-prototypefire">Nimbus Prototype(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
