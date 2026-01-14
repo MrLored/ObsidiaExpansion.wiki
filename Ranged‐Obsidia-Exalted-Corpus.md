@@ -344,7 +344,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Peacemaker</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Exalted-Corpus#peacemaker">Peacemaker</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -585,7 +585,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Exalted Peacemaker</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Exalted-Corpus#exalted-peacemaker">Exalted Peacemaker</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1069,7 +1069,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Redeemer</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Exalted-Corpus#redeemer">Redeemer</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -1310,7 +1310,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Exalted Redeemer</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Exalted-Corpus#exalted-redeemer">Exalted Redeemer</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1794,7 +1794,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Judgement</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Exalted-Corpus#judgement">Judgement</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -2035,7 +2035,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Exalted Judgement</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Exalted-Corpus#exalted-judgement">Exalted Judgement</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -2519,7 +2519,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Pride</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Exalted-Corpus#pride">Pride</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -2760,7 +2760,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Exalted Pride</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Exalted-Corpus#exalted-pride">Exalted Pride</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -3246,7 +3246,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Verdict</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Exalted-Corpus#verdict">Verdict</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -3488,7 +3488,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Exalted Verdict</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Exalted-Corpus#exalted-verdict">Exalted Verdict</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -3960,7 +3960,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Unchained</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Exalted-Corpus#unchained">Unchained</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#modernization-kit">Modernization kit</a></li>
 	  </ul>
 	</td>
@@ -4188,7 +4188,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Exalted Unchained</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Exalted-Corpus#exalted-unchained">Exalted Unchained</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
