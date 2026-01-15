@@ -344,7 +344,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Silentsong</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Crimson-Arachna-Cult#silentsong">Silentsong</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -828,7 +828,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Heartstriker</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Crimson-Arachna-Cult#heartstriker">Heartstriker</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1312,7 +1312,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Echo</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Crimson-Arachna-Cult#echo">Echo</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1797,7 +1797,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Grieving</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Crimson-Arachna-Cult#grieving">Grieving</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -2283,7 +2283,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Widowmaker</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Crimson-Arachna-Cult#widowmaker">Widowmaker</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -2754,7 +2754,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="LINK">Blackout</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Crimson-Arachna-Cult#blackout">Blackout</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
