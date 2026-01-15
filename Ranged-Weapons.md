@@ -11,5 +11,5 @@
 - **Obsidia Drifter Clans** ([Regular](https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans) • Trophy)
 - **Crimson Arachna Cult** ([Regular](https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Crimson-Arachna-Cult) • Trophy)
 - **Obsidia Mercenary Gangs** ([Regular](https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Mercenary-Gangs) • Trophy)
-- **Obsidia Empire Sins** (Regular • Trophy)
-- **Engineered Growth Organism** (Regular • Trophy)
+- **Obsidia Empire Sins** ([Regular](https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Empire-Sins) • Trophy)
+- **Engineered Growth Organism** ([Regular](https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Engineered-Growth-Organism) • Trophy)
