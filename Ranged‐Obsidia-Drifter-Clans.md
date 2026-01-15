@@ -331,7 +331,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Purpose</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#purpose">Purpose</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -559,7 +559,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Purpose</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#purpose">Purpose</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -787,7 +787,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Purpose</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#purpose">Purpose</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -799,7 +799,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Trespasser - Emergent</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#trespasser---emergent">Trespasser - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1027,7 +1027,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Trespasser - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#trespasser---emergent">Trespasser - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -1256,7 +1256,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Trespasser - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#trespasser---emergent">Trespasser - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -1268,7 +1268,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Trespasser - Apex(Acid)</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#trespasser---apexacid">Trespasser - Apex(Acid)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1497,7 +1497,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Trespasser - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#trespasser---emergent">Trespasser - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -1726,7 +1726,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Trespasser - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#trespasser---emergent">Trespasser - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -1738,7 +1738,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Trespasser - Apex(Cryo)</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#trespasser---apexcryo">Trespasser - Apex(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -1967,7 +1967,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Trespasser - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#trespasser---emergent">Trespasser - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -2196,7 +2196,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Trespasser - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#trespasser---emergent">Trespasser - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -2208,7 +2208,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Trespasser - Apex(Fire)</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#trespasser---apexfire">Trespasser - Apex(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -2438,7 +2438,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Trespasser - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#trespasser---emergent">Trespasser - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -2668,7 +2668,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Trespasser - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#trespasser---emergent">Trespasser - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -2680,7 +2680,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Trespasser - Apex(EMP)</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#trespasser---apexemp">Trespasser - Apex(EMP)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -2909,7 +2909,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Purpose</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#purpose">Purpose</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -3137,7 +3137,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Purpose</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#purpose">Purpose</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -3149,7 +3149,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Misfit - Emergent</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#misfit---emergent">Misfit - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -3377,7 +3377,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Misfit - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#misfit---emergent">Misfit - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -3605,7 +3605,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Misfit - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#misfit---emergent">Misfit - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -3617,7 +3617,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Misfit - Apex</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#misfit---apex">Misfit - Apex</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -4075,7 +4075,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Inheritance</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#inheritance">Inheritance</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -4303,7 +4303,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Inheritance</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#inheritance">Inheritance</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -4531,7 +4531,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Inheritance</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#inheritance">Inheritance</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -4543,7 +4543,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Conspirator - Emergent</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#conspirator---emergent">Conspirator - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -4771,7 +4771,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Conspirator - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#conspirator---emergent">Conspirator - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -5000,7 +5000,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Conspirator - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#conspirator---emergent">Conspirator - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -5012,7 +5012,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Conspirator - Apex(Acid)</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#conspirator---apexacid">Conspirator - Apex(Acid)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -5241,7 +5241,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Conspirator - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#conspirator---emergent">Conspirator - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -5470,7 +5470,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Conspirator - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#conspirator---emergent">Conspirator - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -5482,7 +5482,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Conspirator - Apex(Cryo)</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#conspirator---apexcryo">Conspirator - Apex(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -5711,7 +5711,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Conspirator - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#conspirator---emergent">Conspirator - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -5940,7 +5940,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Conspirator - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#conspirator---emergent">Conspirator - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -5952,7 +5952,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Conspirator - Apex(Fire)</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#conspirator---apexfire">Conspirator - Apex(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -6182,7 +6182,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Conspirator - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#conspirator---emergent">Conspirator - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -6412,7 +6412,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Conspirator - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#conspirator---emergent">Conspirator - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -6424,7 +6424,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Conspirator - Apex(EMP)</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#conspirator---apexemp">Conspirator - Apex(EMP)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -6653,7 +6653,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Inheritance</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#inheritance">Inheritance</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -6881,7 +6881,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Inheritance</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#inheritance">Inheritance</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -6893,7 +6893,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Thoughtless - Emergent</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#thoughtless---emergent">Thoughtless - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -7121,7 +7121,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Thoughtless - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#thoughtless---emergent">Thoughtless - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -7349,7 +7349,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Thoughtless - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#thoughtless---emergent">Thoughtless - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -7361,7 +7361,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Thoughtless - Apex</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#thoughtless---apex">Thoughtless - Apex</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -7589,7 +7589,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Inheritance</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#inheritance">Inheritance</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -7817,7 +7817,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Inheritance</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#inheritance">Inheritance</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -7829,7 +7829,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Smuggler - Emergent</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#smuggler---emergent">Smuggler - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -8057,7 +8057,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Smuggler - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#smuggler---emergent">Smuggler - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -8285,7 +8285,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Smuggler - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#smuggler---emergent">Smuggler - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -8297,7 +8297,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Smuggler - Apex</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#smuggler---apex">Smuggler - Apex</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -8759,7 +8759,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Boomshooter - Emergent</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#boomshooter---emergent">Boomshooter - Emergent</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -8990,7 +8990,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Boomshooter - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#boomshooter---emergent">Boomshooter - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -9223,7 +9223,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Boomshooter - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#boomshooter---emergent">Boomshooter - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -9235,7 +9235,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Boomshooter - Apex(Acid)</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#boomshooter---apexacid">Boomshooter - Apex(Acid)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -9467,7 +9467,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Boomshooter - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#boomshooter---emergent">Boomshooter - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -9700,7 +9700,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Boomshooter - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#boomshooter---emergent">Boomshooter - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -9712,7 +9712,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Boomshooter - Apex(Cryo)</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#boomshooter---apexcryo">Boomshooter - Apex(Cryo)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -9944,7 +9944,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Boomshooter - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#boomshooter---emergent">Boomshooter - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -10177,7 +10177,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Boomshooter - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#boomshooter---emergent">Boomshooter - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -10189,7 +10189,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Boomshooter - Apex(Fire)</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#boomshooter---apexfire">Boomshooter - Apex(Fire)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
@@ -10422,7 +10422,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Boomshooter - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#boomshooter---emergent">Boomshooter - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 	  </ul>
 	</td>
@@ -10656,7 +10656,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-	    <li>1x <a href="Link">Boomshooter - Emergent</a></li>
+	    <li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#boomshooter---emergent">Boomshooter - Emergent</a></li>
 		<li>2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#drifters-kit">Drifters kit</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
@@ -10668,7 +10668,7 @@
 	</td>
 	<td colspan="7">
 	  <ul>
-		<li>1x <a href="Link">Boomshooter - Apex(EMP)</a></li>
+		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Drifter-Clans#boomshooter---apexemp">Boomshooter - Apex(EMP)</a></li>
 		<li>1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Crafted-resources#armament-kit">Armament kit</a></li>
 	  </ul>
 	</td>
