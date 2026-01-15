@@ -247,7 +247,7 @@
 </table>
 
 > [!IMPORTANT]
-> Nanofire has unique abilities: <a href="Link">Ignite</a>
+> Nanofire has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Mercenary-Gangs#ignite">Ignite</a>
 
 ---
 
@@ -500,7 +500,7 @@
 </table>
 
 > [!IMPORTANT]
-> Datashot has unique abilities: <a href="Link">Ignite</a>
+> Datashot has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Mercenary-Gangs#ignite">Ignite</a>
 
 ---
 
@@ -753,7 +753,7 @@
 </table>
 
 > [!IMPORTANT]
-> Bytecrusher has unique abilities: <a href="Link">Burner</a>
+> Bytecrusher has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Mercenary-Gangs#burner">Burner</a>
 
 ---
 
@@ -1006,7 +1006,7 @@
 </table>
 
 > [!IMPORTANT]
-> Etherstrike has unique abilities: <a href="Link">Burner</a>
+> Etherstrike has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Mercenary-Gangs#burner">Burner</a>
 
 ---
 
@@ -1244,7 +1244,7 @@
 </table>
 
 > [!IMPORTANT]
-> Void Shredder has unique abilities: <a href="Link">Inferno</a>
+> Void Shredder has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Mercenary-Gangs#inferno">Inferno</a>
 
 ---
 
@@ -1497,7 +1497,7 @@
 </table>
 
 > [!IMPORTANT]
-> Optic//Destructo has unique abilities: <a href="Link">Burner</a>
+> Optic//Destructo has unique abilities: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Mercenary-Gangs#burner">Burner</a>
 
 ---
 
