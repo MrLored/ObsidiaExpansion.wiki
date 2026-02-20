@@ -70,7 +70,7 @@ If you successfully defeat all enemies at the site, you will receive a reward, a
 
 ---
 
-## Hunted Messenger (Royalty DLC req.)
+## <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Hunted Messenger
 A panicked courier from the Obsidia Empire seeks refuge in your colony while being hunted by deadly pursuers.
 
 ### Overview
@@ -86,7 +86,7 @@ After several in-game hours, a shuttle is dispatched to extract the courier. It 
 
 ---
 
-## Hunted Agent (Royalty DLC req.)
+## <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" />Hunted Agent
 A desperate agent from the Obsidia Mercenary Gangs seeks refuge while being hunted by enemies.
 
 ### Overview
@@ -94,10 +94,36 @@ In this quest, a fleeing agent from the Obsidia Mercenary Gangs arrives at your 
 
 Not long after their arrival, a raid is triggered by a permanent enemy faction. These attackers are specifically after the agent and will do whatever it takes to capture or kill them. You’ll have a short window of time to prepare for the assault, so immediate action is vital.
 
-Once enough time has passed, a shuttle will land to extract the agent. You must ensure the agent reaches the shuttle safely. Any failure to protect them—whether through death, arrest, mental break, organ harvesting, or simply failing to board the shuttle-will result in the mission failing and a loss of goodwill with their faction.
+Once enough time has passed, a shuttle will land to extract the agent. You must ensure the agent reaches the shuttle safely. Any failure to protect them-whether through death, arrest, mental break, organ harvesting, or simply failing to board the shuttle-will result in the mission failing and a loss of goodwill with their faction.
 
 The quest has a limited acceptance window, typically between 1 and 5 in-game days. Once accepted, the stakes are high, but so are the rewards for a successful defense and safe extraction.
 
 ### Possible Rewards
 * Guaranteed +5 <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Royal-Titles#obsidia-mercenary-gangs">Royal Favor</a> from the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Factions#obsidia-mercenary-gangs">Obsidia Mercenary Gangs</a>
 * Goodwill increase with the asker faction
+
+---
+
+## <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /><img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" />Test of Authority
+
+This quest is issued by the Obsidia Empire, framed as a formal directive rather than a request. Your colony is selected to serve as a controlled focal point, drawing hostile attention as part of a broader imperial maneuver. Acceptance signals your willingness to demonstrate discipline, endurance, and loyalty under sustained pressure.
+
+Once accepted, your settlement will be targeted by 2 to 5 consecutive waves of attacks from the Chaos Slime Horde, arriving after short delays. The objective is not annihilation, but endurance - you must withstand the assaults and keep the enemy fully engaged for the duration of the operation.
+
+After the final wave concludes, the Empire acknowledges your performance. If all attacks are endured successfully, royal favor and development rewards are granted shortly afterward, and the quest concludes automatically.
+
+### Possible Rewards
+* Guaranteed +8(For every wave of enemies) <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Royal-Titles#obsidia-empire">Royal Favor</a> from the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Factions#obsidia-empire">Obsidia Empire</a>
+
+---
+
+## <img src="https://rimworldwiki.com/images/thumb/4/41/RoyaltyIcon.png/16px-RoyaltyIcon.png" /><img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" />Trouble for Hire
+
+This quest originates from the Obsidia Mercenary Gangs and takes the form of a paid contract. Your colony is hired to act as a loud and disposable distraction, pulling hostile forces away from ongoing mercenary operations elsewhere. No explanations are offered - only expectations.
+
+Upon acceptance, your settlement will face 2 to 5 waves of attacks from the Chaos Slime Horde, spaced out over time. The task is considered successful as long as the enemy pressure is sustained and their attention remains fixed on your position.
+
+Once the final assault has passed, payment is issued based on the scale of the engagement. If your colony survives the contract intact, rewards are delivered soon after, and the job is marked complete.
+
+### Possible Rewards
+* Guaranteed +8(For every wave of enemies) <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Royal-Titles#obsidia-mercenary-gangs">Royal Favor</a> from the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Factions#obsidia-mercenary-gangs">Obsidia Mercenary Gangs</a>
