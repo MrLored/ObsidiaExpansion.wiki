@@ -702,3 +702,74 @@
 > [!NOTE]
 > - Obtained through standard ways: Trade or Quests
 > - Obtained through killing bosses: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" /><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Fallen-Legion">Fallen Legion</a>
+
+---
+
+# <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Ascendant core
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/18VUbqx.png" />
+	</td>
+	<td colspan="6">
+	  <p>A forbidden masterpiece personally engineered by the Imperatrix, this core serves as the central catalyst of her secret project. When implanted into an ordinary citizen, it forcibly restructures the host into a Dark Crusader - a soulless, obedient war-construct shaped to fulfill the Empire’s will without hesitation or doubt.</p>
+	  <p>Despite its immense significance, the core remains exceptionally fragile. If carefully removed from a fallen Dark Crusader, it can be reused as the heart-unit for reanimating human corpses into basic mechanized servants known as Necroframes.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Exotic item</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>985</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>5</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>0.32 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>25</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>2.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>25%</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+</table>
+
+> [!NOTE]
+> - Obtained through standard ways: Trade or Quests
+> - Obtained through killing: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" /><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Fallen-Legion">Dark Crusader</a>
