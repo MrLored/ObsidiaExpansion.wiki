@@ -980,3 +980,127 @@
 	</td>
   </tr>
 </table>
+
+---
+
+# <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Sealed Corpse
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/bPciWoZ.png" />
+	</td>
+	<td colspan="6">
+	  <p>A sealed human corpse, carefully preserved for storage or future processing.\n\nIt can be unsealed to extract usable human remains.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Crafted resources</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>225</p>
+	</td>
+	<td>
+	  <p><b>Stack Limit</b></p>
+	</td>
+	<td>
+	  <p>10</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>25 kg</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>125</p>
+	</td>
+	<td>
+	  <p><b>Deterioration Rate</b></p>
+	</td>
+	<td>
+	  <p>0.0</p>
+	</td>
+	<td>
+	  <p><b>Flammability</b></p>
+	</td>
+	<td>
+	  <p>45%</p>
+	</td>
+	<td colspan="2" />
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Creation:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Crafted At</b></p>
+	</td>
+	<td>
+	  <ul>
+	    <li><p>Fabrication Bench</p></li>
+		<li><p><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Production#obsidia-synthesis-printer">Obsidia synthesis printer</a></p></li>
+	  </ul>
+	</td>
+	<td>
+	  <p><b>Required Researches</b></p>
+	</td>
+	<td>
+	  <p>Fabrication</p>
+	</td>
+	<td>
+	  <p><b>Work To Make</b></p>
+	</td>
+	<td>
+	  <p>5000</p>
+	</td>
+	<td>
+	  <p><b>Work Speed Stat</b></p>
+	</td>
+	<td>
+	  <p>General Labor Speed</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p>Skills to make</p>
+	</td>
+	<td colspan="7">
+	  <ul>
+		<li>Crafting: 5+</li>
+	  </ul>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p>Resources to make</p>
+	</td>
+	<td colspan="7">
+	  <ul>
+	    <li>10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a></li>
+		<li>1x Human Corpse</li>
+	  </ul>
+	</td>
+  </tr>
+</table>
+
+> [!NOTE]
+> Unsealed to obtain: 100x Human meat, 50x Human leather and 1x <img src="https://rimworldwiki.com/images/thumb/9/94/IdeologyIcon.png/16px-IdeologyIcon.png" />Skull
