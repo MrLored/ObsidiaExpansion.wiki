@@ -1,7 +1,7 @@
 ## Obsidia Empire
 ![Obsidia Empire](https://i.imgur.com/C9oYz0B.png)
 
-An ultratech colonists society from Obsidia planet, organized along military lines. They lived for thousands of years in their home solar system, researching and using the rarest materials in their technologies. But having reached a peak in researchment, it was time for them to leave their homeworld and begin a galactic expansion!
+An ultratech colonists society from Obsidia planet, organized along military lines. They lived for thousands of years in their home solar system, researching and using the rarest materials in their technologies. But having reached a peak in researchment, it was time for them to leave their homeworld and begin a galactic expansion!   
 They also reject the rest of the factions, and in order to open trade, you must first gain their trust.
 
 ## Obsidia Drifter Clans
@@ -19,13 +19,13 @@ Their goal is to restore order by bringing prosperity and direction to the viole
 ### Obsidia Pilgrim Clan
 ![Obsidia Pilgrim Clan](https://i.imgur.com/kuWTUqW.png)
 
-Obsidia Pilgrim Clan embody the cold vacuum of space - heartless and bent on taking anything left unprotected. Driven by profits.
+Obsidia Pilgrim Clan embody the cold vacuum of space - heartless and bent on taking anything left unprotected. Driven by profits.   
 Their goal is to enrich themselves by trading with hi-tech neighbors.
 
 ## Crimson Arachna Cult
 ![Crimson Arachna Cult](https://i.imgur.com/UZcATUH.png)
 
-The ancient and dangerous cult of Obsidia, worshiping Arachnas as deities, was completely exterminated many centuries ago... But Crimson Arachna Cult survived, the surviving followers hid in the dark depths and shadows of the streets, step by step putting down the roots of their influence on Obsidia and its colonies. Having absorbed enough influence, power and technology, the cult again revealed itself to the world in order to exterminate all the infidels!
+The ancient and dangerous cult of Obsidia, worshiping Arachnas as deities, was completely exterminated many centuries ago... But Crimson Arachna Cult survived, the surviving followers hid in the dark depths and shadows of the streets, step by step putting down the roots of their influence on Obsidia and its colonies. Having absorbed enough influence, power and technology, the cult again revealed itself to the world in order to exterminate all the infidels!   
 The cult completely rejects any relationship, other than hostility, with other factions.
 
 ## Obsidia Mercenary Gangs
@@ -41,5 +41,5 @@ This group of the chosen ones, they saved, protected and inspired the entire Emp
 ## <img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" />Chaos Slime Horde
 ![Chaos Slime Horde](https://i.imgur.com/udZO5FM.png)
 
-Chaos Slimes have begun to coalesce into massive, writhing masses, wandering across the planet in seemingly mindless marches. These towering hordes dominate everything in their path, though their erratic behavior defies any known logic.
+Chaos Slimes have begun to coalesce into massive, writhing masses, wandering across the planet in seemingly mindless marches. These towering hordes dominate everything in their path, though their erratic behavior defies any known logic.   
 The reason for their strange actions remains unknown - perhaps it is simply the nature of Chaos Slimes. However, some eyewitnesses claim to have seen humans walking among the slimes unharmed, as if the creatures recognize them or purposefully avoid them.
