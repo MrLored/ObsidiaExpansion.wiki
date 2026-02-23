@@ -38,7 +38,7 @@ The Obsidia Mercenary Gangs were once the elite force of the Obsidia Empire Hero
 
 This group of the chosen ones, they saved, protected and inspired the entire Empire, they were a true sword and an unshakable shield for everyone - Obsidia Empire Heroes... But they were called so before, now they are forgotten, rejected and abandoned by their own Empire and the people for whom they did everything - Eidolons... They no longer bathe in the rays of their own glory, but having gained hatred they have found a new goal - themselves.
 
-## Chaos Slime Horde
+## <img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" />Chaos Slime Horde
 ![Chaos Slime Horde](https://i.imgur.com/udZO5FM.png)
 
 Chaos Slimes have begun to coalesce into massive, writhing masses, wandering across the planet in seemingly mindless marches. These towering hordes dominate everything in their path, though their erratic behavior defies any known logic.
