@@ -36,8 +36,8 @@ Once accepted, a random threat will arrive at your colony after a short delay(1 
 * A standard raid from a permanent enemy faction
 * A raid from the <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Factions#crimson-arachna-cult">Crimson Arachna Cult</a>
 * A manhunter animal pack
-* A mechanoid cluster(Biotech required)
-* A raid by the Horax Cult(Anomaly required)
+* <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />A mechanoid cluster
+* <img src="https://rimworldwiki.com/images/thumb/3/32/AnomalyIcon.png/16px-AnomalyIcon.png" />A raid by the Horax Cult
 
 The quest has a time-limited window for acceptance(between 2 and 8 days). After the threat is triggered and handled, rewards will be granted shortly afterward.
 
