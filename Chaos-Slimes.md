@@ -1349,7 +1349,7 @@
 	  <p><b>Mass</b></p>
 	</td>
 	<td>
-	  <p>120 kg</p>
+	  <p>66 kg</p>
 	</td>
 	<td>
 	  <p><b>Toxic Resistance</b></p>
@@ -1531,8 +1531,8 @@
 </table>
 
 > [!IMPORTANT]
-> Phantom Chaos Slime are ambush predators, entering a map invisible to both pawns and the player, and remain so until they get close to a target.
-> Phantom Chaos Slime has unique abilities: Chaos Slime Jump
+> - Phantom Chaos Slime are ambush predators, entering a map invisible to both pawns and the player, and remain so until they get close to a target.
+> - Phantom Chaos Slime has unique abilities: Chaos Slime Jump
 
 > [!NOTE]
 > If killed, may drop: 0-5x Shard, 0-1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and 0-5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
@@ -1610,7 +1610,7 @@
 	  <p><b>Mass</b></p>
 	</td>
 	<td>
-	  <p>120 kg</p>
+	  <p>66 kg</p>
 	</td>
 	<td>
 	  <p><b>Toxic Resistance</b></p>
@@ -1868,7 +1868,7 @@
 	  <p><b>Mass</b></p>
 	</td>
 	<td>
-	  <p>120 kg</p>
+	  <p>135 kg</p>
 	</td>
 	<td>
 	  <p><b>Toxic Resistance</b></p>
@@ -2125,7 +2125,7 @@
 	  <p><b>Mass</b></p>
 	</td>
 	<td>
-	  <p>120 kg</p>
+	  <p>195 kg</p>
 	</td>
 	<td>
 	  <p><b>Toxic Resistance</b></p>
@@ -2310,7 +2310,7 @@
 > If killed, may drop: 0-1x Shard, 0-1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and 0-25x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
 
 > [!CAUTION]
-> If killed, divide into: 5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#super-badass-chaos-slime">Super Badass chaos slime</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#badass-chaos-slime">Goliath chaos slime</a>
+> If killed, divide into: 5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#super-badass-chaos-slime">Super Badass chaos slime</a>, <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#goliath-chaos-slime">Goliath chaos slime</a>
 
 ---
 
@@ -2382,7 +2382,7 @@
 	  <p><b>Mass</b></p>
 	</td>
 	<td>
-	  <p>120 kg</p>
+	  <p>33 kg</p>
 	</td>
 	<td>
 	  <p><b>Toxic Resistance</b></p>
@@ -2564,8 +2564,8 @@
 </table>
 
 > [!IMPORTANT]
-> On death, Volcanic Chaos Slime explode, doing <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Blast</a> damage in a **6-tile radius**.
-> Volcanic Chaos Slime has unique abilities: Chaos Slime Jump
+> - On death, Volcanic Chaos Slime explode, doing <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Blast</a> damage in a **6-tile radius**.
+> - Volcanic Chaos Slime has unique abilities: Chaos Slime Jump
 
 > [!NOTE]
 > If killed, may drop: 0-10x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
@@ -2640,7 +2640,7 @@
 	  <p><b>Mass</b></p>
 	</td>
 	<td>
-	  <p>120 kg</p>
+	  <p>99 kg</p>
 	</td>
 	<td>
 	  <p><b>Toxic Resistance</b></p>
@@ -2894,14 +2894,14 @@
 </table>
 
 > [!IMPORTANT]
-> On death, Volcanic Chaos Slime explode, doing <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Blast</a> damage in a **4-tile radius**.
-> Volcanic Chaos Slime has unique abilities: Chaos Slime Jump
+> - On death, Volcanic Chaos Slime explode, doing <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Blast</a> damage in a **4-tile radius**.
+> - Volcanic Chaos Slime has unique abilities: Chaos Slime Jump
 
 > [!NOTE]
 > If killed, may drop: 0-1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and 0-15x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
 
 > [!CAUTION]
-> If killed, divide into: 4x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#super-badass-chaos-slime">Volcanic Chaos Slime</a>
+> If killed, divide into: 4x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#volcanic-chaos-slime">Volcanic Chaos Slime</a>
 
 ---
 
@@ -3308,7 +3308,7 @@
 </table>
 
 > [!IMPORTANT]
-> Upon appearing, Demotivator Chaos Slime spreads the **<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Chaos slime supremacy</a>** effect across the entire map.
+> Upon appearing, Demotivator Chaos Slime spreads the **<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Chaos-Slimes#chaos-slime-supremacy">Chaos slime supremacy</a>** effect across the entire map.
 
 > [!NOTE]
 > If killed, may drop: 0-5x Shard, 0-1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#slime-heart-unconf">Slime heart (Unconf.)</a> and 0-50x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
