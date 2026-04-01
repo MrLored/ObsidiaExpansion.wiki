@@ -139,3 +139,5 @@
 
 > [!TIP]
 > Can be used to plant special: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Special-Trees#ego-tree">EGO tree</a>
+
+# Nullium
