@@ -772,4 +772,4 @@
 
 > [!NOTE]
 > - Obtained through standard ways: Trade or Quests
-> - Obtained through killing: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" />Dark Crusader
+> - Obtained through killing: <img src="https://rimworldwiki.com/images/thumb/7/73/BiotechIcon.png/16px-BiotechIcon.png" /><a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dark-Crusader">Dark Crusader</a>
