@@ -215,8 +215,8 @@
 </table>
 
 > [!IMPORTANT]
-> - Dark Crusader armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Empire">Dark Crusaders Weapons</a>  
-> - Dark Crusaders are linked through a shared <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Necroframe#necroframe-worklink">Crusader Warlink</a>. The more units connected to this network, the stronger their collective effect becomes.
+> - Dark Crusader armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dark-Crusader#dark-crusaders-weapons">Dark Crusaders Weapons</a>  
+> - Dark Crusaders are linked through a shared <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dark-Crusader#crusader-warlink">Crusader Warlink</a>. The more units connected to this network, the stronger their collective effect becomes.
 
 > [!TIP]
 > Dead Dark Crusader may be shredded for: 20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a>, 20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>, 4x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#compressed-syntherius">Compressed syntherius</a> and 2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#nullium">Nullium</a>
