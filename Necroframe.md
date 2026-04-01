@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td colspan="2">
-	  <img src="https://i.imgur.com/oDfNpTs.png" />
+	  <img src="https://i.imgur.com/YOxVAdY.png" />
 	</td>
 	<td colspan="6">
 	  <p>A simple mechanized servant created by installing an Ascendant Core into a prepared human corpse. A Necroframe is a stripped-down, utilitarian frame capable of performing a wide range of basic tasks with unwavering obedience.</p>
@@ -255,7 +255,7 @@
 > - Necroframes will automatically perform Construction, Crafting, Hauling, Mining, Smithing, Tailoring, Plant Cutting, Growing, Cleaning, Cooking, Hauling, Doctor, Firefighter and other tasks. They cannot be manually controlled, except when drafted for combat. They have an effective skill of 16 across these tasks, with a Global Work Speed of 120%.
 > - Melee Armed Necroframe armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Melee%E2%80%90Obsidia-Empire">Melee Proto Weapons</a>
 > - Ranged Armed Necroframe armed with one of these weapons: <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Empire">Ranged Proto Weapons</a>  
-> - Necroframes are linked through a shared <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Ranged%E2%80%90Obsidia-Empire">Necroframe Worklink</a>. The more units connected to this network, the stronger their collective effect becomes.
+> - Necroframes are linked through a shared <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Necroframe#necroframe-worklink">Necroframe Worklink</a>. The more units connected to this network, the stronger their collective effect becomes.
 
 > [!TIP]
 > Dead Necroframe may be shredded for: 5x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#obsidian">Obsidian</a> and 2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#syntherius">Syntherius</a>
@@ -264,15 +264,15 @@
 A utilitarian network that connects active Necroframes into a shared task-mesh, improving their movement efficiency and collective work output. Productivity rises significantly as more Necroframes join the link.  
 <table>
   <tr>
-	<td>
-	  <p>Level</p>
-	</td>
+	<td />
 	<td colspan="2">
 	  <p>Effect</p>
 	</td>
   </tr>
   <tr>
-	<td />
+	<td>
+	  <p>Level</p>
+	</td>
 	<td>
 	  <p>Move Speed:</p>
 	</td>
