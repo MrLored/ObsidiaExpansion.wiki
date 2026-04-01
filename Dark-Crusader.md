@@ -219,7 +219,7 @@
 > - Dark Crusaders are linked through a shared <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Dark-Crusader#crusader-warlink">Crusader Warlink</a>. The more units connected to this network, the stronger their collective effect becomes.
 
 > [!TIP]
-> Dead Dark Crusader may be shredded for: 20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a>, 20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>, 4x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#compressed-syntherius">Compressed syntherius</a> and 2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#nullium">Nullium</a>
+> Dead Dark Crusader may be shredded for: 20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a>, 20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>, 4x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#compressed-syntherius">Compressed syntherius</a>, 2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#nullium">Nullium</a> and 1x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#ascendant-core">Ascendant core</a>
 
 ## Dark Crusaders Weapons
 ### Dark Shikigami
