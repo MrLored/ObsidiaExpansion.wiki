@@ -222,7 +222,729 @@
 > Dead Dark Crusader may be shredded for: 20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#empyrium">Empyrium</a>, 20x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Metal#orichalcum">Orichalcum</a>, 4x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Exotic-items#compressed-syntherius">Compressed syntherius</a> and 2x <a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Material#nullium">Nullium</a>
 
 ## Dark Crusaders Weapons
+### Dark Shikigami
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/lERol2n.png" />
+	</td>
+	<td colspan="6">
+	  <p>Refabricated Longsword for use by Dark Crusaders.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Weapons</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>2000</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>20 kg</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>150</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Mode</b></p>
+	</td>
+	<td>
+	  <p>Melee</p>
+	</td>
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>False</p>
+	</td>
+	<td colspan="4" />
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Melee Combat:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Attack name</b></p>
+	</td>
+	<td>
+	  <p><b>Power</b></p>
+	</td>
+	<td>
+	  <p><b>Armor penetration</b></p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
+	</td>
+	<td colspan="4" />
+  </tr>
+  <tr>
+	<td>
+	  <p>handle</p>
+	</td>
+	<td>
+	  <p>25 dmg (Blunt)</p>
+	</td>
+	<td>
+	  <p>25%</p>
+	</td>
+	<td>
+	  <p>3 seconds</p>
+	</td>
+	<td colspan="4" />
+  </tr>
+  <tr>
+	<td>
+	  <p>point</p>
+	</td>
+	<td>
+	  <p>45 dmg (Stab)</p>
+	</td>
+	<td>
+	  <p>50%</p>
+	</td>
+	<td>
+	  <p>3 seconds</p>
+	</td>
+	<td colspan="4" />
+  </tr>
+  <tr>
+	<td>
+	  <p>edge</p>
+	</td>
+	<td>
+	  <p>45 dmg (Cut)</p>
+	</td>
+	<td>
+	  <p>50%</p>
+	</td>
+	<td>
+	  <p>3 seconds</p>
+	</td>
+	<td colspan="4" />
+  </tr>
+</table>
 
+### Dark Datacrush
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/gcw9Btn.png" />
+	</td>
+	<td colspan="6">
+	  <p>Refabricated Battle Axe for use by Dark Crusaders.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Weapons</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>2000</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>20 kg</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>150</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Mode</b></p>
+	</td>
+	<td>
+	  <p>Melee</p>
+	</td>
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>False</p>
+	</td>
+	<td colspan="4" />
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Melee Combat:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Attack name</b></p>
+	</td>
+	<td>
+	  <p><b>Power</b></p>
+	</td>
+	<td>
+	  <p><b>Armor penetration</b></p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
+	</td>
+	<td colspan="4" />
+  </tr>
+  <tr>
+	<td>
+	  <p>handle</p>
+	</td>
+	<td>
+	  <p>25 dmg (Blunt)</p>
+	</td>
+	<td>
+	  <p>25%</p>
+	</td>
+	<td>
+	  <p>3 seconds</p>
+	</td>
+	<td colspan="4" />
+  </tr>
+  <tr>
+	<td>
+	  <p>edge</p>
+	</td>
+	<td>
+	  <p>45 dmg (Cut)</p>
+	</td>
+	<td>
+	  <p>50%</p>
+	</td>
+	<td>
+	  <p>3 seconds</p>
+	</td>
+	<td colspan="4" />
+  </tr>
+  <tr>
+	<td>
+	  <p>head</p>
+	</td>
+	<td>
+	  <p>45 dmg (Blunt)</p>
+	  <p>5 dmg (Stun)</p>
+	</td>
+	<td>
+	  <p>35%</p>
+	</td>
+	<td>
+	  <p>3 seconds</p>
+	</td>
+	<td colspan="4" />
+  </tr>
+</table>
+
+### Dark Hydra
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/E0wfgtP.png" />
+	</td>
+	<td colspan="6">
+	  <p>Refabricated Minigun for use by Dark Crusaders.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Weapons</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>2000</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>20 kg</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>150</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Mode</b></p>
+	</td>
+	<td>
+	  <p>Ranged</p>
+	</td>
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>False</p>
+	</td>
+	<td colspan="4" />
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Ranged Combat:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Range</b></p>
+	</td>
+	<td>
+	  <p>20.9 tiles</p>
+	</td>
+	<td>
+	  <p><b>Accuracy</b></p>
+	</td>
+	<td>
+	  <p>50% - 70% - 65% - 50%</p>
+	</td>	
+	<td>
+	  <p><b>Damage</b></p>
+	</td>
+	<td>
+	  <p>12 dmg (Bullet)</p>
+	</td>
+	<td>
+	  <p><b>Burst Count</b></p>
+	</td>
+	<td>
+	  <p>10 (per burst)</p>
+	</td>
+  </tr>
+  <tr>	
+	<td>
+	  <p><b>Armor penetration</b></p>
+	</td>
+	<td>
+	  <p>40%</p>
+	</td>
+	<td>
+	  <p><b>Stopping power</b></p>
+	</td>
+	<td>
+	  <p>0.5</p>
+	</td>
+	<td>
+	  <p><b>Warm-Up</b></p>
+	</td>
+	<td>
+	  <p>4.5 seconds</p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
+	</td>
+	<td>
+	  <p>2.0 seconds</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Velocity</b></p>
+	</td>
+	<td>
+	  <p>70 (m/s)</p>
+	</td>
+	<td colspan="6" />
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Melee Combat:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Attack name</b></p>
+	</td>
+	<td>
+	  <p><b>Power</b></p>
+	</td>
+	<td>
+	  <p><b>Armor penetration</b></p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
+	</td>
+	<td colspan="4" />
+  </tr>
+  <tr>
+	<td>
+	  <p>barrels</p>
+	</td>
+	<td>
+	  <p>16 dmg (Poke / Blunt)</p>
+	</td>
+	<td>
+	  <p>40%</p>
+	</td>
+	<td>
+	  <p>2 seconds</p>
+	</td>
+	<td colspan="4" />
+  </tr>
+</table>
+
+### Dark Judgement
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/tMAM1lt.png" />
+	</td>
+	<td colspan="6">
+	  <p>Refabricated Sniper Rifle for use by Dark Crusaders.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Weapons</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>2000</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>20 kg</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>150</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Mode</b></p>
+	</td>
+	<td>
+	  <p>Ranged</p>
+	</td>
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>False</p>
+	</td>
+	<td colspan="4" />
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Ranged Combat:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Range</b></p>
+	</td>
+	<td>
+	  <p>58.9 tiles</p>
+	</td>
+	<td>
+	  <p><b>Accuracy</b></p>
+	</td>
+	<td>
+	  <p>85% - 110% - 115% - 120%</p>
+	</td>	
+	<td>
+	  <p><b>Damage</b></p>
+	</td>
+	<td>
+	  <p>30 dmg (Bullet)</p>
+	</td>
+	<td>
+	  <p><b>Burst Count</b></p>
+	</td>
+	<td>
+	  <p>1 (per burst)</p>
+	</td>
+  </tr>
+  <tr>	
+	<td>
+	  <p><b>Armor penetration</b></p>
+	</td>
+	<td>
+	  <p>50%</p>
+	</td>
+	<td>
+	  <p><b>Stopping power</b></p>
+	</td>
+	<td>
+	  <p>1.5</p>
+	</td>
+	<td>
+	  <p><b>Warm-Up</b></p>
+	</td>
+	<td>
+	  <p>2.5 seconds</p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
+	</td>
+	<td>
+	  <p>3.0 seconds</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Velocity</b></p>
+	</td>
+	<td>
+	  <p>120 (m/s)</p>
+	</td>
+	<td colspan="6" />
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Melee Combat:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Attack name</b></p>
+	</td>
+	<td>
+	  <p><b>Power</b></p>
+	</td>
+	<td>
+	  <p><b>Armor penetration</b></p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
+	</td>
+	<td colspan="4" />
+  </tr>
+  <tr>
+	<td>
+	  <p>barrel</p>
+	</td>
+	<td>
+	  <p>16 dmg (Poke / Blunt)</p>
+	</td>
+	<td>
+	  <p>40%</p>
+	</td>
+	<td>
+	  <p>2 seconds</p>
+	</td>
+	<td colspan="4" />
+  </tr>
+</table>
+
+### Dark Giant's Bane
+<table>
+  <tr>
+    <td colspan="2">
+	  <img src="https://i.imgur.com/5kGBHPg.png" />
+	</td>
+	<td colspan="6">
+	  <p>Refabricated Rocket Launcher for use by Dark Crusaders.</p>
+	</td>
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Base Stats:</p>
+	</td>
+  </tr>
+  <tr>
+    <td>
+	  <p><b>Type</b></p>
+	</td>
+	<td>
+	  <p>Weapons</p>
+	</td>
+	<td>
+	  <p><b>Market Value</b></p>
+	</td>
+	<td>
+	  <p>2000</p>
+	</td>
+	<td>
+	  <p><b>Mass</b></p>
+	</td>
+	<td>
+	  <p>20 kg</p>
+	</td>
+	<td>
+	  <p><b>HP</b></p>
+	</td>
+	<td>
+	  <p>150</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Mode</b></p>
+	</td>
+	<td>
+	  <p>Ranged</p>
+	</td>
+	<td>
+	  <p><b>Could have Quality</b></p>
+	</td>
+	<td>
+	  <p>False</p>
+	</td>
+	<td colspan="4" />
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Ranged Combat:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Range</b></p>
+	</td>
+	<td>
+	  <p>29.9 tiles</p>
+	</td>
+	<td>
+	  <p><b>Miss Radius</b></p>
+	</td>
+	<td>
+	  <p>5.9 tiles</p>
+	</td>
+	<td>
+	  <p><b>Damage</b></p>
+	</td>
+	<td>
+	  <p>8 dmg (<a href="https://github.com/MrLored/ObsidiaExpansion/wiki/Damage-Types#damage-types">Blast</a>)</p>
+	</td>
+	<td>
+	  <p><b>Burst Count</b></p>
+	</td>
+	<td>
+	  <p>8 (per burst)</p>
+	</td>
+  </tr>
+  <tr>	
+	<td>
+	  <p><b>Armor penetration</b></p>
+	</td>
+	<td>
+	  <p>35%</p>
+	</td>
+	<td>
+	  <p><b>Stopping power</b></p>
+	</td>
+	<td>
+	  <p>1.5</p>
+	</td>
+	<td>
+	  <p><b>Warm-Up</b></p>
+	</td>
+	<td>
+	  <p>2.5 seconds</p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
+	</td>
+	<td>
+	  <p>12.5 seconds</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Velocity</b></p>
+	</td>
+	<td>
+	  <p>55 (m/s)</p>
+	</td>
+	<td colspan="6" />
+  </tr>
+  <tr>
+	<td colspan="8">
+	  <p>Melee Combat:</p>
+	</td>
+  </tr>
+  <tr>
+	<td>
+	  <p><b>Attack name</b></p>
+	</td>
+	<td>
+	  <p><b>Power</b></p>
+	</td>
+	<td>
+	  <p><b>Armor penetration</b></p>
+	</td>
+	<td>
+	  <p><b>Cooldown</b></p>
+	</td>
+	<td colspan="4" />
+  </tr>
+  <tr>
+	<td>
+	  <p>barrel</p>
+	</td>
+	<td>
+	  <p>16 dmg (Poke / Blunt)</p>
+	</td>
+	<td>
+	  <p>40%</p>
+	</td>
+	<td>
+	  <p>2 seconds</p>
+	</td>
+	<td colspan="4" />
+  </tr>
+</table>
 
 ## Crusader Warlink
 A combat-focused network binding all nearby Dark Crusaders into a unified assault cluster, enhancing their speed, coordination, and close-combat efficiency. The more Crusaders linked, the stronger the war-synchronization becomes.  
