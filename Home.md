@@ -9,6 +9,6 @@ This wiki is regularly updated and expanded, providing details on mechanics, lor
 
 # Credits
 
-**Lored** — [Steam](https://steamcommunity.com/id/lored/) — Solo developer and author of the **Obsidia Expansion** mod series. Creates the concepts, writes all code, designs the gameplay systems, and produces in-game artwork.
+**Lored** - [Steam](https://steamcommunity.com/id/lored/) - Solo developer and author of the **Obsidia Expansion** mod series. Creates the concepts, writes all code, designs the gameplay systems, and produces in-game artwork.
 
-**LNS_OWL** — [Steam](https://steamcommunity.com/id/LNSOWL) — [Instagram](https://www.instagram.com/lns_owl/) — Digital artist who created the character illustrations featured in mod previews and promotional visuals.
+**LNS_OWL** - [Steam](https://steamcommunity.com/id/LNSOWL) - [Instagram](https://www.instagram.com/lns_owl/) - Digital artist who created the character illustrations featured in mod previews and promotional visuals.
